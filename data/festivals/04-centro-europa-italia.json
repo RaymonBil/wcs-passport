@@ -1,185 +1,5 @@
 [
   {
-    "slug": "augsburg-westie-station",
-    "name": "Augsburg Westie Station",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Alemania",
-    "countryCode": "DE",
-    "cityId": "augsburgo",
-    "venue": "Hep Cat Club, Augsburgo",
-    "coords": [
-      48.3705,
-      10.8978
-    ],
-    "start": "2026-10-22",
-    "end": "2026-10-25",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "boutique",
-    "tags": [
-      "street style",
-      "escuela",
-      "aforo limitado"
-    ],
-    "beginner": 3,
-    "costLevel": 2,
-    "soldOut": true,
-    "prices": [
-      {
-        "label": "Pases",
-        "value": "Full y parciales vía DanceApp. AGOTADO (lista de espera)."
-      }
-    ],
-    "priceYear": "2026",
-    "website": "https://hepcatclub.com/",
-    "summary": {
-      "es": "Evento WSDC con estética «street style» en una escuela de swing de Augsburgo.",
-      "en": "Street-style WSDC event at a swing dance school in Augsburg."
-    },
-    "description": "La Westie Station se define como un evento de West Coast Swing «street style» y es WSDC Registry. Se celebra en el Hep Cat Club, una escuela de swing con mucha personalidad. La edición 2026 está agotada.",
-    "highlights": [
-      "Estilo urbano y ambiente de club.",
-      "Formato cercano.",
-      "A 40 minutos de Múnich."
-    ],
-    "levanteTip": "Agotado este año: apúntalo para octubre de 2027 y compra en cuanto abran.",
-    "access": "Tren Múnich–Augsburgo (≈ 30–45 min) y tranvía o a pie.",
-    "sources": [
-      "https://www.festivalsindeutschland.de/festival/augsburg-westie-station",
-      "https://danceapp.net/en-us/events/145-Augsburg_Westie_Station_2026/"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "project-switch",
-    "name": "Project Switch",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Alemania",
-    "countryCode": "DE",
-    "cityId": "munich",
-    "venue": "Tumblingerstraße 34a, Múnich",
-    "coords": [
-      48.1236,
-      11.5532
-    ],
-    "start": "2026-11-27",
-    "end": "2026-11-29",
-    "dateStatus": "confirmed",
-    "wsdc": "none",
-    "size": "boutique",
-    "tags": [
-      "cambio de rol",
-      "switch",
-      "formato original"
-    ],
-    "beginner": 3,
-    "costLevel": 2,
-    "prices": [
-      {
-        "label": "Full Pass",
-        "value": "149 € early (hasta 31/08) · 169 € normal"
-      },
-      {
-        "label": "Party Pass",
-        "value": "59 € early · 79 € normal"
-      }
-    ],
-    "priceYear": "2026",
-    "priceRefEUR": 169,
-    "website": "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D",
-    "teachers": [
-      "Clem & Evi"
-    ],
-    "summary": {
-      "es": "El evento del cambio de rol: aprende a bailar tu segundo rol con Clem & Evi y compite en equipos que rotan.",
-      "en": "The role-switching event: learn your second role with Clem & Evi and compete in rotating teams."
-    },
-    "description": "Project Switch está dedicado al «switch» (bailar ambos roles). Tiene dos tracks: Switch, con los básicos en tu segundo rol, y Switch++, con cambio de rol avanzado. Su competición estrella es original: te inscribes solo, te asignan a un grupo de cuatro y compites en equipo mientras las parejas rotan, los roles cambian y te «roban» en mitad de la canción.",
-    "highlights": [
-      "Único evento centrado en el doble rol.",
-      "Competición por equipos de cuatro.",
-      "Mercadillos navideños de Múnich recién abiertos."
-    ],
-    "levanteTip": "Si eres follower y quieres aprender a llevar (o al revés), no hay mejor sitio. No da puntos WSDC.",
-    "access": "Metro U3/U6 o S-Bahn hasta la zona de Schlachthof/Poccistraße.",
-    "sources": [
-      "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "berlin-swing-revolution",
-    "name": "Berlin Swing Revolution",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Alemania",
-    "countryCode": "DE",
-    "cityId": "berlin",
-    "venue": "Werk36, Berlín",
-    "coords": [
-      52.5163,
-      13.4545
-    ],
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "dateStatus": "confirmed",
-    "dateNote": "Facebook indica hasta el 14 de diciembre.",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": [
-      "Navidad",
-      "capital",
-      "workshops"
-    ],
-    "beginner": 3,
-    "costLevel": 3,
-    "prices": [
-      {
-        "label": "Full Pass",
-        "value": "180 € / 200 € según entradas vendidas (7 h por niveles + 2 h todos los niveles + 3 fiestas + competiciones)"
-      },
-      {
-        "label": "All-Star Pass",
-        "value": "90 € / 100 €"
-      },
-      {
-        "label": "Pre-party jueves",
-        "value": "15 € (con workshop)"
-      },
-      {
-        "label": "Fiesta del domingo",
-        "value": "15 € (abierta al público)"
-      },
-      {
-        "label": "Jack & Jill WSDC",
-        "value": "17 € anticipada · 20 € en el evento"
-      }
-    ],
-    "priceYear": "2026",
-    "priceRefEUR": 190,
-    "priceNote": "No hay Party Pass completo. La fiesta del domingo sí está abierta al público.",
-    "website": "https://berlinswingrevolution.com/",
-    "summary": {
-      "es": "WSDC en Berlín en plena temporada de mercadillos navideños, con 9 horas de workshops.",
-      "en": "WSDC event in Berlin during Christmas-market season, with 9 hours of workshops."
-    },
-    "description": "Berlin Swing Revolution reúne 7 horas de workshops por niveles, 2 horas de clases para todos los niveles, tres fiestas y competiciones WSDC en Werk36. Diciembre en Berlín significa Glühwein y mercadillos en cada barrio.",
-    "highlights": [
-      "9 h de workshops en total.",
-      "Mercadillos navideños berlineses.",
-      "Fiesta del domingo abierta al público."
-    ],
-    "levanteTip": "Desde Alicante hay vuelos directos a Berlín. Es un evento caro para quien va solo a bailar: si no vas a tomar clases, plantéate solo la fiesta del domingo.",
-    "access": "Transporte público de Berlín (S-Bahn y U-Bahn). Desde BER, ≈ 40 min.",
-    "sources": [
-      "https://berlinswingrevolution.com/registration/index.en.html",
-      "https://www.yourdancebuddy.com/events/berlin-swing-revolution-2026"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "slug": "swingvester",
     "name": "SwingVester",
     "edition": "2026–27",
@@ -187,7 +7,7 @@
     "country": "Austria",
     "countryCode": "AT",
     "cityId": "wels",
-    "venue": "Tanzschule Hippmann, Pollheimerstraße 7, Wels (≈ 2.000 m² en 7 salas)",
+    "venue": "Wels (Austria)",
     "coords": [
       48.1597,
       14.0283
@@ -247,9 +67,57 @@
     "sources": [
       "https://www.swingvester.com/event-info/",
       "https://www.swingvester.com/tickets/",
-      "https://www.swingvester.com/event-info/faq/"
+      "https://www.swingvester.com/event-info/faq/",
+      "https://www.oberoesterreich.at/oesterreich-veranstaltung/detail/430270053/swingvester.html?type=2026"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "West Coast Swing Austria (contacto: Roland Hamm)"
+  },
+  {
+    "slug": "cologne-calling",
+    "name": "Cologne Calling WCS",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "colonia",
+    "coords": [
+      50.9375,
+      6.9603
+    ],
+    "start": "2027-01-14",
+    "end": "2027-01-17",
+    "dateStatus": "confirmed",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Hotel Leonardo Royal Köln, Dürener Straße 287",
+    "organizer": "Fabian, László y Judith (organizan también Westie Spring Thing y SwingIn Bonn)",
+    "teachers": [
+      "João & Savana",
+      "Maxence & Virginie",
+      "Olivier & Virginie",
+      "Daniel & Lauren"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web sin año indicado.",
+    "website": "https://colognecallingwcs.com",
+    "summary": {
+      "es": "Evento WSDC Trial en Colonia, en el Hotel Leonardo Royal.",
+      "en": "WSDC Trial event in Cologne at the Leonardo Royal hotel."
+    },
+    "sources": [
+      "https://colognecallingwcs.com",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "swingtzerland",
@@ -289,7 +157,7 @@
     ],
     "priceYear": "2024 (referencia)",
     "priceRefEUR": 225,
-    "website": "http://www.swingtzerland.ch/",
+    "website": "https://swingtzerland.com/",
     "summary": {
       "es": "El clásico suizo de alta gama en Zúrich: nivel altísimo, organización impecable y precios a juego.",
       "en": "The upscale Swiss classic in Zurich: very high level, flawless organisation and prices to match."
@@ -304,9 +172,11 @@
     "access": "Tren desde el aeropuerto de Zúrich al centro (≈ 12 min).",
     "sources": [
       "http://www.swingtzerland.ch/index_ger.php",
-      "https://www.yourdancebuddy.com/events/swingtzerland-2027"
+      "https://www.yourdancebuddy.com/events/swingtzerland-2027",
+      "https://swingtzerland.com/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "dateNote": "Los pases de 2027 están agotados; hay lista de espera."
   },
   {
     "slug": "euro-dance-festival",
@@ -370,117 +240,52 @@
       "Hoteles temáticos dentro del parque.",
       "Puedes probar otros estilos en las salas vecinas."
     ],
-    "levanteTip": "Compra solo el WCS Eventpass (99 €) si vas a por el West: el pase general es para quien también baila otros estilos. Vuela a Basilea desde Alicante o Valencia.",
+    "levanteTip": "Compra solo el WCS Eventpass (99 €) si vas a por el West: el pase general es para quien también baila otros estilos.",
     "access": "Shuttle o coche desde Basilea o Estrasburgo. Estación Ringsheim/Europa-Park.",
     "sources": [
       "https://www.euro-dance-festival.com/en/rust/wsdc/",
       "https://www.euro-dance-festival.com/en/rust/tickets-preise/",
       "https://shop.gutmann-events.de/de/edf/47.html"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Gutmann Events GmbH & Co. KG"
   },
   {
-    "slug": "german-open-wcs",
-    "name": "German Open WCS",
+    "slug": "carnival-swing-koln",
+    "name": "Carnival Swing",
     "edition": "2027",
     "region": "europa",
     "country": "Alemania",
     "countryCode": "DE",
-    "cityId": "friburgo",
-    "venue": "Ballhaus Freiburg, Leo-Wohleb-Straße",
+    "cityId": "colonia",
     "coords": [
-      47.9873,
-      7.8406
+      50.9375,
+      6.9603
     ],
-    "start": "2027-08-04",
-    "end": "2027-08-08",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
     "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "grande",
-    "tags": [
-      "verano",
-      "sede histórica",
-      "Selva Negra"
-    ],
-    "beginner": 3,
-    "costLevel": 2,
+    "wsdc": "none",
+    "tags": [],
     "prices": [
       {
-        "label": "Full Pass (2025)",
-        "value": "Desde 159 €"
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
       }
     ],
-    "priceYear": "2025 (referencia)",
-    "priceRefEUR": 159,
-    "website": "https://go-wcs.com/",
+    "priceYear": "2027",
+    "venue": "Tanzschule tanzraum Köln Zentrum, Salierring 33",
+    "dateNote": "Fechas de la venta de entradas oficial. Line-up «coming soon».",
+    "organizer": "Tanzschule tanzraum",
+    "website": "https://www.tickettailor.com/events/tanzschuletanzraum/2060010",
     "summary": {
-      "es": "El clásico alemán de verano en Friburgo: Strictly y Jack & Jill en todas las divisiones, 7 h de clases y 5 fiestas.",
-      "en": "Germany's summer classic in Freiburg: Strictly and J&J in all divisions, 7 h of workshops and 5 parties."
+      "es": "Festival social de West Coast Swing en Colonia, en pleno carnaval.",
+      "en": "Social West Coast Swing festival in Cologne during carnival."
     },
-    "description": "El German Open mantiene un perfil competitivo muy alto en pleno verano: Strictly y Jack & Jill en todas las divisiones, 7 horas de workshops y 5 fiestas en el histórico Ballhaus de Friburgo, la puerta de la Selva Negra.",
-    "highlights": [
-      "Todas las divisiones de J&J y Strictly.",
-      "5 fiestas.",
-      "Friburgo en agosto: terrazas y Selva Negra."
-    ],
-    "levanteTip": "Vuelo a Basilea (easyJet) desde Alicante o Valencia y bus a Friburgo. Agosto en Friburgo es caluroso: lleva ropa de recambio de sobra.",
-    "access": "Tranvía desde Freiburg Hbf. Desde el aeropuerto de Basilea, bus (≈ 50 min).",
     "sources": [
-      "https://go-wcs.com/"
+      "https://www.tickettailor.com/events/tanzschuletanzraum/2060010"
     ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "swingside-invitational",
-    "name": "Swingside Invitational",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Bélgica",
-    "countryCode": "BE",
-    "cityId": "lieja",
-    "venue": "Palais des Congrès de Liège",
-    "coords": [
-      50.6337,
-      5.5793
-    ],
-    "start": "2026-10-23",
-    "end": "2026-10-25",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": [
-      "100 % WCS",
-      "palacio de congresos",
-      "Benelux"
-    ],
-    "beginner": 4,
-    "costLevel": 2,
-    "prices": [
-      {
-        "label": "Full Pass (2024)",
-        "value": "Desde 150 €"
-      }
-    ],
-    "priceYear": "2024 (referencia)",
-    "priceRefEUR": 150,
-    "website": "https://www.swingside.be/festival-westcoastswing/",
-    "summary": {
-      "es": "Evento 100 % West Coast Swing en el Palacio de Congresos de Lieja.",
-      "en": "A 100% West Coast Swing event at Liège's Palais des Congrès."
-    },
-    "description": "El Swingside Invitational es el evento WSDC de la escuela Swingside de Lieja. En 2026 se traslada al Palacio de Congresos de la ciudad, junto al río Mosa.",
-    "highlights": [
-      "100 % West Coast Swing.",
-      "Sede junto al Mosa.",
-      "Bien conectado por tren desde Bruselas."
-    ],
-    "levanteTip": "Vuelo a Charleroi o Bruselas desde Alicante o Valencia y tren a Lieja. Prueba el gofre auténtico.",
-    "access": "Desde Liège-Guillemins, ≈ 15 min a pie o en bus.",
-    "sources": [
-      "https://www.swingside.be/festival-westcoastswing/",
-      "https://www.yourdancebuddy.com/events/swingside-invitational-2026"
-    ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
   },
   {
     "slug": "dutch-open-wcs",
@@ -497,8 +302,8 @@
     ],
     "start": "2027-03-11",
     "end": "2027-03-14",
-    "dateStatus": "tentative",
-    "dateNote": "La edición 2026 fue del 12 al 15 de marzo. Fechas de 2027 sin publicar.",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas publicadas en la web oficial (9.ª edición).",
     "wsdc": "registry",
     "size": "mediano",
     "tags": [
@@ -514,7 +319,7 @@
       }
     ],
     "priceYear": "—",
-    "website": "https://www.yourdancebuddy.com/events/dutch-open-west-coast-swing-2026",
+    "website": "http://www.dutchopenwcs.com",
     "summary": {
       "es": "El evento WSDC histórico de los Países Bajos, en formato hotel.",
       "en": "The Netherlands' long-running WSDC event, in hotel format."
@@ -524,12 +329,21 @@
       "Formato hotel: todo bajo el mismo techo.",
       "Cerca del aeropuerto de Eindhoven."
     ],
-    "levanteTip": "Vuelo a Eindhoven desde Alicante o Valencia y tren a Venray.",
     "access": "Tren desde Eindhoven o taxi desde el aeropuerto de Weeze.",
     "sources": [
-      "https://www.yourdancebuddy.com/events/dutch-open-west-coast-swing-2026"
+      "https://www.yourdancebuddy.com/events/dutch-open-west-coast-swing-2026",
+      "http://www.dutchopenwcs.com"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Dansschool Salsa Tipica",
+    "teachers": [
+      "Markus & Tren",
+      "Igor Pitangui & Fernanda Dubiel",
+      "Michael Kielbasa & Emilia Jaskot",
+      "Leo Nguyen & Aline Koch",
+      "Alexandre & Christelle"
+    ],
+    "teachersStatus": "confirmed"
   },
   {
     "slug": "swing-in-capital",
@@ -539,7 +353,7 @@
     "country": "Italia",
     "countryCode": "IT",
     "cityId": "roma",
-    "venue": "Hotel Capannelle ****, junto al Parque de la Vía Apia Antigua, Roma",
+    "venue": "Hotel Capannelle, Via Siderno 37, Roma",
     "coords": [
       41.8317,
       12.5631
@@ -579,12 +393,884 @@
       "Justo después de Semana Santa (Pascua es el 28 de marzo de 2027): Roma en primavera.",
       "Ciampino a 15 minutos."
     ],
-    "levanteTip": "Alicante–Roma en low cost y un Full Pass de 149 €: una de las mejores relaciones calidad-precio de la temporada. La inscripción abrió el 1 de octubre de 2026.",
+    "levanteTip": "La inscripción abrió el 1 de octubre de 2026.",
     "access": "Desde Ciampino, taxi (≈ 15 min). Desde Fiumicino, ≈ 45 min.",
     "sources": [
       "https://swingincapital.com/?locale=en"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "franconian-swing-project",
+    "name": "Franconian Swing Project",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "nuremberg",
+    "coords": [
+      49.4521,
+      11.0767
+    ],
+    "start": "2027-04-08",
+    "end": "2027-04-12",
+    "dateStatus": "confirmed",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de la web oficial; la WSDC lo lista del 8 al 11 de abril.",
+    "organizer": "Franconian Swing Events UG (haftungsbeschränkt) & Co. KG",
+    "website": "https://franconian-swing-project.de",
+    "summary": {
+      "es": "WSDC Trial en Núremberg.",
+      "en": "WSDC Trial event in Nuremberg."
+    },
+    "sources": [
+      "https://franconian-swing-project.de",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "slovenian-open",
+    "name": "Slovenian Open",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Eslovenia",
+    "countryCode": "SI",
+    "cityId": "liubliana",
+    "coords": [
+      46.0569,
+      14.5058
+    ],
+    "start": "2027-04-14",
+    "end": "2027-04-19",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC.",
+    "website": "https://slovenianopen.dance/",
+    "summary": {
+      "es": "Primer evento WSDC de Eslovenia, en Liubliana.",
+      "en": "Slovenia’s first WSDC event, in Ljubljana."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "https://slovenianopen.dance/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swingin-festival-bonn",
+    "name": "SwingIn Festival",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "bonn",
+    "coords": [
+      50.7374,
+      7.0982
+    ],
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC; la web oficial no muestra aún la edición 2027.",
+    "website": "http://www.swinginfestival.de",
+    "summary": {
+      "es": "Evento WSDC en Bonn.",
+      "en": "WSDC event in Bonn."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swing-of-music",
+    "name": "Swing of Music (SOM)",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Austria",
+    "countryCode": "AT",
+    "cityId": "wels",
+    "coords": [
+      48.1575,
+      14.0289
+    ],
+    "start": "2027-05-14",
+    "end": "2027-05-18",
+    "dateStatus": "confirmed",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Tanzschule Hippmann (Gerstlhaus), Pollheimerstraße 7, Wels",
+    "dateNote": "La web oficial da del 14 al 18 de mayo; la WSDC, del 14 al 17.",
+    "organizer": "Contacto: Roland Hamm",
+    "website": "https://www.swingofmusic.com/",
+    "summary": {
+      "es": "WSDC Trial en Wels, en la escuela Hippmann.",
+      "en": "WSDC Trial event in Wels at the Hippmann dance school."
+    },
+    "sources": [
+      "https://www.swingofmusic.com/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "spring-time-swing",
+    "name": "Spring Time Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "friburgo",
+    "coords": [
+      47.999,
+      7.8421
+    ],
+    "start": "2027-05-20",
+    "end": "2027-05-24",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "M.A.K. Studios, Kaiser-Joseph-Straße 268, Friburgo",
+    "website": "https://springtimeswing.com/",
+    "summary": {
+      "es": "WSDC Registry en Friburgo con 6 parejas de profesores.",
+      "en": "WSDC Registry event in Freiburg with 6 teacher couples."
+    },
+    "sources": [
+      "https://springtimeswing.com/",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "d-town-swing",
+    "name": "D-Town Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "dusseldorf",
+    "coords": [
+      51.2277,
+      6.7735
+    ],
+    "start": "2027-06-10",
+    "end": "2027-06-13",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "teachers": [
+      "Jordan Frisbee",
+      "Tatiana Mollmann",
+      "Maxime Zzaoui",
+      "Tori Zzaoui",
+      "Maxence Martin",
+      "Virginie Grondin",
+      "Zackary Skinner",
+      "Maddy Skinner",
+      "Ben Morris"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "Anunciados en la web para 2027, «y más por llegar». DJs: Nicolas Handschuh y Justin Petersen.",
+    "website": "http://www.d-townswing.com",
+    "summary": {
+      "es": "«80 horas non-stop» de West Coast Swing en Düsseldorf.",
+      "en": "“80 hours non-stop” West Coast Swing in Düsseldorf."
+    },
+    "sources": [
+      "http://www.d-townswing.com",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "baroque-swing",
+    "name": "BaroqueSwing Ludwigsburg",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "ludwigsburg",
+    "coords": [
+      48.8975,
+      9.1916
+    ],
+    "start": "2027-06-17",
+    "end": "2027-06-20",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Tanzsport-Akademie MonRo, Friedenstraße 88, Ludwigsburg",
+    "website": "https://baroqueswing.com/",
+    "summary": {
+      "es": "Evento Registry en Ludwigsburg, con parte al aire libre.",
+      "en": "Registry event in Ludwigsburg with an open-air part."
+    },
+    "sources": [
+      "https://baroqueswing.com/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "milan-swing-vibes",
+    "name": "Milan Swing Vibes",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Italia",
+    "countryCode": "IT",
+    "cityId": "milan",
+    "coords": [
+      45.5376,
+      9.2397
+    ],
+    "start": "2027-06-17",
+    "end": "2027-06-20",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Grand Hotel Barone di Sassj, Sesto San Giovanni (Milán)",
+    "organizer": "Tommaso, Annalisa y Juliane (dirección)",
+    "teachers": [
+      "Maxime & Torri Zzaoui",
+      "Allan Thivoz & Alexandra Branco",
+      "PJ Turner",
+      "Heejung Jung",
+      "Wayne & Aggie Powell"
+    ],
+    "teachersStatus": "confirmed",
+    "website": "https://www.msv.westcoastswingmilan.com/",
+    "summary": {
+      "es": "Evento WSDC de verano en Milán.",
+      "en": "Summer WSDC event in Milan."
+    },
+    "sources": [
+      "https://www.msv.westcoastswingmilan.com/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "neverland-swing",
+    "name": "NeverlandSwing (Dutch Swing Championships)",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Países Bajos",
+    "countryCode": "NL",
+    "cityId": "amsterdam",
+    "coords": [
+      52.3676,
+      4.9041
+    ],
+    "start": "2027-06-24",
+    "end": "2027-06-28",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "CanDance Studios, Isolatorweg 28, Ámsterdam",
+    "organizer": "PureSwing Dance",
+    "website": "http://www.neverlandswing.com",
+    "summary": {
+      "es": "Campeonato neerlandés, WSDC Registry, en Ámsterdam.",
+      "en": "Dutch championships, WSDC Registry, in Amsterdam."
+    },
+    "sources": [
+      "http://www.neverlandswing.com",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swing-valley",
+    "name": "Swing Valley",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Austria",
+    "countryCode": "AT",
+    "cityId": "bad-hofgastein",
+    "coords": [
+      47.1714,
+      13.1003
+    ],
+    "start": "2027-07-01",
+    "end": "2027-07-04",
+    "dateStatus": "confirmed",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "website": "http://swing-valley.com",
+    "summary": {
+      "es": "WSDC Trial en el valle de Gastein (Alpes de Salzburgo).",
+      "en": "WSDC Trial event in the Gastein valley (Salzburg Alps)."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/",
+      "https://bypass.gastein.com/en/experiences-events/events/top-events/tanzfest/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "summer-birthday-swing",
+    "name": "Summer Birthday Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "colonia",
+    "coords": [
+      50.9375,
+      6.9603
+    ],
+    "start": "2027-07-16",
+    "end": "2027-07-18",
+    "dateStatus": "confirmed",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según DanceApp. No figura en el calendario de la WSDC.",
+    "summary": {
+      "es": "Fin de semana de West Coast Swing en Colonia.",
+      "en": "West Coast Swing weekend in Cologne."
+    },
+    "sources": [
+      "https://danceapp.net/en-us/events/214-Summer_Birthday_Swing_2027/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swinglab-berlin",
+    "name": "SwingLab Berlin",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "berlin",
+    "coords": [
+      52.52,
+      13.405
+    ],
+    "start": "2027-07-16",
+    "end": "2027-07-19",
+    "dateStatus": "confirmed",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Vienna House by Wyndham Andel's Berlin",
+    "teachers": [
+      "Nana & João",
+      "Irina Puzanova",
+      "Florian Hamm",
+      "Dalena & Zee",
+      "Hélène Mickle",
+      "Kainoa Archer",
+      "Lotte Meier",
+      "Kaja Wierucka"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web sin año indicado.",
+    "website": "https://www.swinglab-berlin.com/",
+    "summary": {
+      "es": "WSDC Trial en Berlín (2.ª edición).",
+      "en": "WSDC Trial event in Berlin (2nd edition)."
+    },
+    "sources": [
+      "https://www.swinglab-berlin.com/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "infinite-swing",
+    "name": "Infinite Swing Munich",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "munich",
+    "coords": [
+      48.1351,
+      11.582
+    ],
+    "start": "2027-07-29",
+    "end": "2027-08-01",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "INFINITY Hotel & Conference Resort Munich",
+    "dateNote": "Fechas de la web oficial y la WSDC; DanceApp lo alarga al 2 de agosto.",
+    "organizer": "Managing Motion GmbH",
+    "teachers": [
+      "Maxence Martin & Aymeline Felmy-Martin",
+      "Semion Ovsiannikov & Maria Elizarova",
+      "Estelle Bonnaire",
+      "João Parada & Savana Barreau"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web sin año indicado.",
+    "website": "https://www.infinite-swing.com/",
+    "summary": {
+      "es": "WSDC Registry en el INFINITY Hotel de Múnich.",
+      "en": "WSDC Registry event at Munich’s INFINITY Hotel."
+    },
+    "sources": [
+      "https://www.infinite-swing.com/",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "german-open-wcs",
+    "name": "German Open WCS",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "friburgo",
+    "venue": "Ballhaus Freiburg, Leo-Wohleb-Str. 1",
+    "coords": [
+      47.9873,
+      7.8406
+    ],
+    "start": "2027-08-04",
+    "end": "2027-08-08",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "size": "grande",
+    "tags": [
+      "verano",
+      "sede histórica",
+      "Selva Negra"
+    ],
+    "beginner": 3,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Full Pass (2025)",
+        "value": "Desde 159 €"
+      }
+    ],
+    "priceYear": "2025 (referencia)",
+    "priceRefEUR": 159,
+    "website": "https://go-wcs.com/",
+    "summary": {
+      "es": "El clásico alemán de verano en Friburgo: Strictly y Jack & Jill en todas las divisiones, 7 h de clases y 5 fiestas.",
+      "en": "Germany's summer classic in Freiburg: Strictly and J&J in all divisions, 7 h of workshops and 5 parties."
+    },
+    "description": "El German Open mantiene un perfil competitivo muy alto en pleno verano: Strictly y Jack & Jill en todas las divisiones, 7 horas de workshops y 5 fiestas en el histórico Ballhaus de Friburgo, la puerta de la Selva Negra.",
+    "highlights": [
+      "Todas las divisiones de J&J y Strictly.",
+      "5 fiestas.",
+      "Friburgo en agosto: terrazas y Selva Negra."
+    ],
+    "levanteTip": "Agosto en Friburgo es caluroso: lleva ropa de recambio de sobra.",
+    "access": "Tranvía desde Freiburg Hbf. Desde el aeropuerto de Basilea, bus (≈ 50 min).",
+    "sources": [
+      "https://go-wcs.com/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "manneken-swing",
+    "name": "Manneken Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Bélgica",
+    "countryCode": "BE",
+    "cityId": "bruselas",
+    "coords": [
+      50.8503,
+      4.3517
+    ],
+    "start": "2027-08-19",
+    "end": "2027-08-23",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "website": "https://www.mannekenswing.com",
+    "summary": {
+      "es": "Evento WSDC en Bruselas.",
+      "en": "WSDC event in Brussels."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/",
+      "https://www.mannekenswing.com"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swing-creation-hamburg",
+    "name": "Swing Creation Hamburg",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "hamburgo",
+    "coords": [
+      53.5511,
+      9.9937
+    ],
+    "start": "2027-08-26",
+    "end": "2027-08-29",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Warehouse Studios, Kehrwieder 5, Hamburgo",
+    "dateNote": "Fechas según la WSDC y la web, que aún las marca como «coming soon».",
+    "organizer": "Swing Creation Hamburg",
+    "teachers": [
+      "Fiete"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "Único nombre anunciado; el resto del equipo se revelará más adelante.",
+    "website": "https://www.hamburgswing.dance",
+    "summary": {
+      "es": "WSDC Registry en Hamburgo.",
+      "en": "WSDC Registry event in Hamburg."
+    },
+    "sources": [
+      "https://www.hamburgswing.dance",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "bavarian-open",
+    "name": "Bavarian Open WCS Championships",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "munich",
+    "coords": [
+      48.1351,
+      11.582
+    ],
+    "start": "2027-09-09",
+    "end": "2027-09-12",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Alte Kongresshalle, Múnich",
+    "organizer": "German Swing Dance Club e.V.",
+    "website": "https://bavarianopen.com",
+    "summary": {
+      "es": "Campeonato WSDC en Múnich, en la Alte Kongresshalle.",
+      "en": "WSDC championship in Munich at the Alte Kongresshalle."
+    },
+    "sources": [
+      "https://bavarianopen.com",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "wcsparty-vienna",
+    "name": "WCSParty",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Austria",
+    "countryCode": "AT",
+    "cityId": "viena",
+    "coords": [
+      48.2082,
+      16.3738
+    ],
+    "start": "2027-09-16",
+    "end": "2027-09-19",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "17–20 sep 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing en Viena.",
+      "en": "West Coast Swing event in Vienna."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "cologne-swing-weekend",
+    "name": "Cologne Swing Weekend",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "colonia",
+    "coords": [
+      50.9375,
+      6.9603
+    ],
+    "start": "2027-09-17",
+    "end": "2027-09-19",
+    "dateStatus": "tentative",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Tanzschule tanzraum Köln Zentrum, Salierring 33",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "18–20 sep 2026",
+    "organizer": "Tanzschule tanzraum",
+    "teachers": [
+      "Giulia Rusch",
+      "Florian Gräbe & Michelle Braun",
+      "Maria Niedzialek",
+      "Kainoa Archer",
+      "Hanna & Jérôme",
+      "Judith Buschfeld & Laszlo Tarkanyi",
+      "Nina Winkler & Michael Kiss",
+      "Alua Kuchukova & Jenni Rothfuss",
+      "Karo & Patrick Jagla"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Line-up de la edición 2026.",
+    "website": "https://www.tickettailor.com/events/tanzschuletanzraum/2288019",
+    "summary": {
+      "es": "Festival social de West Coast Swing en Colonia.",
+      "en": "Social West Coast Swing festival in Cologne."
+    },
+    "sources": [
+      "https://www.tickettailor.com/events/tanzschuletanzraum/2288019"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "karlsruhe-wcs-festival",
+    "name": "West Coast Swing Karlsruhe Festival",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "karlsruhe",
+    "coords": [
+      49.0069,
+      8.4037
+    ],
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "dateStatus": "confirmed",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según DanceApp. No figura en el calendario de la WSDC.",
+    "summary": {
+      "es": "Festival de West Coast Swing en Karlsruhe.",
+      "en": "West Coast Swing festival in Karlsruhe."
+    },
+    "sources": [
+      "https://danceapp.net/en-us/events/225-West_Coast_Swing_Karlsruhe_Festival_2027/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "river-swing-nights",
+    "name": "River Swing Nights",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "dresde",
+    "coords": [
+      51.0504,
+      13.7373
+    ],
+    "start": "2027-09-30",
+    "end": "2027-10-04",
+    "dateStatus": "tentative",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "1–5 oct 2026",
+    "summary": {
+      "es": "WSDC Trial en Dresde.",
+      "en": "WSDC Trial event in Dresden."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "friendship-swing",
+    "name": "Friendship Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "spiesen-elversberg",
+    "coords": [
+      49.3167,
+      7.1333
+    ],
+    "start": "2027-10-08",
+    "end": "2027-10-10",
+    "dateStatus": "confirmed",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según DanceApp. No figura en el calendario de la WSDC.",
+    "summary": {
+      "es": "Fin de semana de West Coast Swing en el Sarre (Alemania).",
+      "en": "West Coast Swing weekend in Saarland, Germany."
+    },
+    "sources": [
+      "https://danceapp.net/en-us/events/219-Friendship_Swing_2027/"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "milan-modern-swing",
@@ -601,8 +1287,8 @@
     ],
     "start": "2027-10-14",
     "end": "2027-10-17",
-    "dateStatus": "tentative",
-    "dateNote": "La edición 2026 fue del 15 al 18 de octubre. Fechas de 2027 sin publicar.",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC.",
     "wsdc": "registry",
     "size": "mediano",
     "tags": [
@@ -629,11 +1315,403 @@
       "Milán, capital del diseño.",
       "Vuelos baratos a Bérgamo y Malpensa."
     ],
-    "levanteTip": "Alicante–Bérgamo es una ruta low cost muy habitual. Cierra la temporada aquí.",
     "access": "Metro M1 hasta Sesto.",
     "sources": [
-      "https://www.westcoastswingmilan.com/milanmodernswing/"
+      "https://www.westcoastswingmilan.com/milanmodernswing/",
+      "https://www.worldsdc.com/events/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "wcs-festival-dusseldorf",
+    "name": "WCS Festival Düsseldorf",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "dusseldorf",
+    "coords": [
+      51.2277,
+      6.7735
+    ],
+    "start": "2027-10-14",
+    "end": "2027-10-17",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "La web oficial da del 14 al 17 de octubre; la WSDC, del 15 al 17.",
+    "teachers": [
+      "John Lindo",
+      "Paul Warden & Coleen Man",
+      "Giulia Rusch",
+      "Marina Motronenko",
+      "Ludovic Pelegrin",
+      "Florian Simon & Stella Schletterer",
+      "Mejrem Imer"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "Anunciados en la web para 2027. DJ: Justin Petersen.",
+    "website": "https://www.wcs-festival.de/",
+    "summary": {
+      "es": "Festival WSDC de otoño en Düsseldorf.",
+      "en": "Autumn WSDC festival in Düsseldorf."
+    },
+    "sources": [
+      "https://www.wcs-festival.de/",
+      "https://www.worldsdc.com/events/",
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "augsburg-westie-station",
+    "name": "Augsburg Westie Station",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "augsburgo",
+    "venue": "Hep Cat Club, Viktoriastraße 3B, Augsburgo",
+    "coords": [
+      48.3705,
+      10.8978
+    ],
+    "start": "2027-10-21",
+    "end": "2027-10-24",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "size": "boutique",
+    "tags": [
+      "street style",
+      "escuela",
+      "aforo limitado"
+    ],
+    "beginner": 3,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Pases",
+        "value": "Full y parciales vía DanceApp. AGOTADO (lista de espera)."
+      }
+    ],
+    "priceYear": "2026",
+    "website": "https://www.augsburgwestiestation.com/home",
+    "summary": {
+      "es": "Evento WSDC con estética «street style» en una escuela de swing de Augsburgo.",
+      "en": "Street-style WSDC event at a swing dance school in Augsburg."
+    },
+    "description": "La Westie Station se define como un evento de West Coast Swing «street style» y es WSDC Registry. Se celebra en el Hep Cat Club, una escuela de swing con mucha personalidad. La edición 2026 está agotada.",
+    "highlights": [
+      "Estilo urbano y ambiente de club.",
+      "Formato cercano.",
+      "A 40 minutos de Múnich."
+    ],
+    "access": "Tren Múnich–Augsburgo (≈ 30–45 min) y tranvía o a pie.",
+    "sources": [
+      "https://www.festivalsindeutschland.de/festival/augsburg-westie-station",
+      "https://danceapp.net/en-us/events/145-Augsburg_Westie_Station_2026/",
+      "https://www.augsburgwestiestation.com/home",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01",
+    "dateNote": "«Save the date» publicado en la web oficial y en la WSDC.",
+    "organizer": "Hep Cat Club GmbH",
+    "teachers": [
+      "João Parada & Savana Barreau",
+      "Irina Puzanova",
+      "Michael Kielbasa",
+      "Daniel Pavlov & Lauren Jones"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Equipo de la edición 2026."
+  },
+  {
+    "slug": "swingside-invitational",
+    "name": "Swingside Invitational",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Bélgica",
+    "countryCode": "BE",
+    "cityId": "lieja",
+    "venue": "Palais des Congrès de Liège",
+    "coords": [
+      50.6337,
+      5.5793
+    ],
+    "start": "2027-10-22",
+    "end": "2027-10-24",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "100 % WCS",
+      "palacio de congresos",
+      "Benelux"
+    ],
+    "beginner": 4,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Full Pass (2024)",
+        "value": "Desde 150 €"
+      }
+    ],
+    "priceYear": "2024 (referencia)",
+    "priceRefEUR": 150,
+    "website": "http://www.swingside-invitational.com",
+    "summary": {
+      "es": "Evento 100 % West Coast Swing en el Palacio de Congresos de Lieja.",
+      "en": "A 100% West Coast Swing event at Liège's Palais des Congrès."
+    },
+    "description": "El Swingside Invitational es el evento WSDC de la escuela Swingside de Lieja. En 2026 se traslada al Palacio de Congresos de la ciudad, junto al río Mosa.",
+    "highlights": [
+      "100 % West Coast Swing.",
+      "Sede junto al Mosa.",
+      "Bien conectado por tren desde Bruselas."
+    ],
+    "levanteTip": "Prueba el gofre auténtico.",
+    "access": "Desde Liège-Guillemins, ≈ 15 min a pie o en bus.",
+    "sources": [
+      "https://www.swingside.be/festival-westcoastswing/",
+      "https://www.yourdancebuddy.com/events/swingside-invitational-2026",
+      "http://www.swingside-invitational.com",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01",
+    "dateNote": "Fechas publicadas en la web oficial («SSI Act 12») y en la WSDC.",
+    "teachers": [
+      "Olivier & Virginie Massart",
+      "Kyle FitzGerald & Melodie Paletta",
+      "Arnaud Perga",
+      "Marina Motronenko",
+      "Miguel Ortega & Maïna Vila Cobarsi",
+      "Teddy Sanchez & Dianéva Poirson"
+    ],
+    "teachersStatus": "confirmed"
+  },
+  {
+    "slug": "project-switch",
+    "name": "Project Switch",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "munich",
+    "venue": "Tumblingerstraße 34a, Múnich",
+    "coords": [
+      48.1236,
+      11.5532
+    ],
+    "start": "2027-11-26",
+    "end": "2027-11-28",
+    "dateStatus": "tentative",
+    "wsdc": "none",
+    "size": "boutique",
+    "tags": [
+      "cambio de rol",
+      "switch",
+      "formato original"
+    ],
+    "beginner": 3,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Full Pass",
+        "value": "149 € early (hasta 31/08) · 169 € normal"
+      },
+      {
+        "label": "Party Pass",
+        "value": "59 € early · 79 € normal"
+      }
+    ],
+    "priceYear": "2026",
+    "priceRefEUR": 169,
+    "website": "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D",
+    "teachers": [
+      "Clem & Evi"
+    ],
+    "summary": {
+      "es": "El evento del cambio de rol: aprende a bailar tu segundo rol con Clem & Evi y compite en equipos que rotan.",
+      "en": "The role-switching event: learn your second role with Clem & Evi and compete in rotating teams."
+    },
+    "description": "Project Switch está dedicado al «switch» (bailar ambos roles). Tiene dos tracks: Switch, con los básicos en tu segundo rol, y Switch++, con cambio de rol avanzado. Su competición estrella es original: te inscribes solo, te asignan a un grupo de cuatro y compites en equipo mientras las parejas rotan, los roles cambian y te «roban» en mitad de la canción.",
+    "highlights": [
+      "Único evento centrado en el doble rol.",
+      "Competición por equipos de cuatro.",
+      "Mercadillos navideños de Múnich recién abiertos."
+    ],
+    "levanteTip": "Si eres follower y quieres aprender a llevar (o al revés), no hay mejor sitio. No da puntos WSDC.",
+    "access": "Metro U3/U6 o S-Bahn hasta la zona de Schlachthof/Poccistraße.",
+    "sources": [
+      "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "27–29 nov 2026",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Edición 2026."
+  },
+  {
+    "slug": "berlin-swing-revolution",
+    "name": "Berlin Swing Revolution",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "berlin",
+    "venue": "Werk36, Berlín",
+    "coords": [
+      52.5163,
+      13.4545
+    ],
+    "start": "2027-12-09",
+    "end": "2027-12-12",
+    "dateStatus": "tentative",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026 (según la WSDC).",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "Navidad",
+      "capital",
+      "workshops"
+    ],
+    "beginner": 3,
+    "costLevel": 3,
+    "prices": [
+      {
+        "label": "Full Pass",
+        "value": "180 € / 200 € según entradas vendidas (7 h por niveles + 2 h todos los niveles + 3 fiestas + competiciones)"
+      },
+      {
+        "label": "All-Star Pass",
+        "value": "90 € / 100 €"
+      },
+      {
+        "label": "Pre-party jueves",
+        "value": "15 € (con workshop)"
+      },
+      {
+        "label": "Fiesta del domingo",
+        "value": "15 € (abierta al público)"
+      },
+      {
+        "label": "Jack & Jill WSDC",
+        "value": "17 € anticipada · 20 € en el evento"
+      }
+    ],
+    "priceYear": "2026",
+    "priceRefEUR": 190,
+    "priceNote": "No hay Party Pass completo. La fiesta del domingo sí está abierta al público.",
+    "website": "https://berlinswingrevolution.com/",
+    "summary": {
+      "es": "WSDC en Berlín en plena temporada de mercadillos navideños, con 9 horas de workshops.",
+      "en": "WSDC event in Berlin during Christmas-market season, with 9 hours of workshops."
+    },
+    "description": "Berlin Swing Revolution reúne 7 horas de workshops por niveles, 2 horas de clases para todos los niveles, tres fiestas y competiciones WSDC en Werk36. Diciembre en Berlín significa Glühwein y mercadillos en cada barrio.",
+    "highlights": [
+      "9 h de workshops en total.",
+      "Mercadillos navideños berlineses.",
+      "Fiesta del domingo abierta al público."
+    ],
+    "levanteTip": "Es un evento caro para quien va solo a bailar: si no vas a tomar clases, plantéate solo la fiesta del domingo.",
+    "access": "Transporte público de Berlín (S-Bahn y U-Bahn). Desde BER, ≈ 40 min.",
+    "sources": [
+      "https://berlinswingrevolution.com/registration/index.en.html",
+      "https://www.yourdancebuddy.com/events/berlin-swing-revolution-2026"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "10–13 dic 2026"
+  },
+  {
+    "slug": "swiss-open",
+    "name": "Swiss Open WCS",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suiza",
+    "countryCode": "CH",
+    "cityId": "ginebra",
+    "coords": [
+      46.2044,
+      6.1432
+    ],
+    "start": "2027-12-17",
+    "end": "2027-12-19",
+    "dateStatus": "tentative",
+    "wsdc": "trial",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Hilton Geneva Hotel & Conference Centre",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "18–20 dic 2026",
+    "organizer": "Ludovic Pelegrin, Alexandre Peducasse, Denise Richardet y Team Swiss Open",
+    "teachers": [
+      "Alexandre & Christelle",
+      "Daniel & Lauren",
+      "Paul & Coleen",
+      "Olivier & Virginie",
+      "Ludovic & Karin"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Line-up de la edición 2026.",
+    "website": "http://www.swissopenwcs.ch",
+    "summary": {
+      "es": "WSDC Trial en el Hilton del aeropuerto de Ginebra.",
+      "en": "WSDC Trial event at the Hilton by Geneva airport."
+    },
+    "sources": [
+      "http://www.swissopenwcs.ch",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swingvester-2027",
+    "name": "SwingVester",
+    "edition": "2027–28",
+    "region": "europa",
+    "country": "Austria",
+    "countryCode": "AT",
+    "cityId": "wels",
+    "coords": [
+      48.1575,
+      14.0289
+    ],
+    "start": "2027-12-30",
+    "end": "2028-01-04",
+    "dateStatus": "tentative",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027–28",
+    "dateNote": "Fechas de la edición 2027–28 sin publicar; mostramos las mismas fechas de fin de año que en 2026–27.",
+    "prevEdition": "30 dic 2026 – 4 ene 2027",
+    "organizer": "West Coast Swing Austria (contacto: Roland Hamm)",
+    "website": "https://www.swingvester.com/",
+    "summary": {
+      "es": "Fin de año WSDC en Wels (Austria).",
+      "en": "WSDC New Year event in Wels, Austria."
+    },
+    "sources": [
+      "https://www.swingvester.com/"
+    ],
+    "verified": "2026-12-01"
   }
 ]

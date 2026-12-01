@@ -1,235 +1,39 @@
 [
   {
-    "slug": "scandinavian-open-snow",
-    "name": "Scandinavian Open WCS «SNOW»",
-    "edition": "2026",
+    "slug": "westie-gala",
+    "name": "Westie Gala",
+    "edition": "2026–27",
     "region": "europa",
     "country": "Suecia",
     "countryCode": "SE",
     "cityId": "estocolmo",
-    "venue": "Quality Hotel Strawberry Arena, Estocolmo (Solna)",
-    "coords": [59.3727, 18.0005],
-    "start": "2026-10-28",
-    "end": "2026-11-01",
+    "coords": [
+      59.3293,
+      18.0686
+    ],
+    "start": "2026-12-31",
+    "end": "2027-01-03",
     "dateStatus": "confirmed",
-    "dateNote": "Algunos listados lo alargan hasta el 2 de noviembre.",
-    "wsdc": "registry",
-    "size": "grande",
-    "tags": ["hotel", "nivel nórdico", "otoño"],
-    "beginner": 3,
-    "costLevel": 3,
+    "wsdc": "listed",
+    "tags": [],
     "prices": [
-      { "label": "Full Pass (2025)", "value": "Desde 2.000 SEK (tarifa «Blizzard Bird»), con tramos que suben" }
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
     ],
-    "priceYear": "2025 (referencia)",
-    "priceRefEUR": 175,
-    "website": "https://snowcs.se/",
+    "priceYear": "2026–27",
+    "dateNote": "Fechas según el calendario oficial de la WSDC.",
+    "website": "http://www.westiegala.com",
     "summary": {
-      "es": "El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdico altísimo.",
-      "en": "Sweden's big WSDC event at a Stockholm arena hotel: top Nordic level."
+      "es": "Edición de Nochevieja en Estocolmo con competiciones oficiales WSDC.",
+      "en": "New Year edition in Stockholm with official WSDC competitions."
     },
-    "description": "SNOW es el Scandinavian Open, el gran evento WSDC de Suecia, uno de los países con más nivel de WCS de Europa. Se celebra en el Quality Hotel junto al Strawberry Arena de Solna, en el área norte de Estocolmo.",
-    "highlights": [
-      "Nivel de baile nórdico, de los más altos de Europa.",
-      "Formato hotel.",
-      "Estocolmo, la ciudad de las 14 islas."
-    ],
-    "levanteTip": "Desde Alicante suele haber vuelo directo a Estocolmo (Norwegian/SAS). Prepárate para pagar precios nórdicos en comida y bebida.",
-    "access": "Desde Arlanda, tren o bus a Solna/Stockholm City y metro o pendeltåg hasta la zona del Strawberry Arena.",
     "sources": [
-      "https://snowcs.se/register/",
-      "https://www.yourdancebuddy.com/events/scandinavian-open-wcs-snow-2026"
+      "https://www.worldsdc.com/events/",
+      "http://www.westiegala.com"
     ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "warsaw-halloween-swing",
-    "name": "Warsaw Halloween Swing",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Polonia",
-    "countryCode": "PL",
-    "cityId": "varsovia",
-    "venue": "The Westin Warsaw",
-    "coords": [52.2337, 20.9963],
-    "start": "2026-10-29",
-    "end": "2026-11-02",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "grande",
-    "tags": ["disfraces", "Halloween", "hotel", "inscripción en pareja"],
-    "beginner": 3,
-    "costLevel": 1,
-    "prices": [
-      { "label": "Full Pass", "value": "840 zł por persona (solo inscripción en pareja)" },
-      { "label": "Party & Comp Pass", "value": "525 zł por persona (en pareja)" },
-      { "label": "Party Pass", "value": "300 zł" },
-      { "label": "Fri-tensive", "value": "320 zł anticipado · 380 zł en puerta" },
-      { "label": "En puerta (si no se agota)", "value": "150 € Party Pass · 230 € Full Pass" }
-    ],
-    "priceYear": "2026",
-    "priceRefEUR": 195,
-    "priceNote": "Se paga la tarifa vigente en el momento del pago, no la del registro. Hay que pagar en 5 días o pasas a lista de espera.",
-    "website": "https://warsawhalloweenswing.com/",
-    "summary": {
-      "es": "11.º aniversario de la fiesta de disfraces más grande del WCS europeo, en el Westin de Varsovia.",
-      "en": "The 11th 'AnniverScary' of European WCS's biggest costume party, at the Westin Warsaw."
-    },
-    "description": "El Warsaw Halloween Swing celebra en 2026 su 11.º «AnniverScary»: un evento WSDC con workshops, competiciones y las fiestas de viernes, sábado y domingo, con la noche de disfraces como plato fuerte. La inscripción del Full Pass es solo en pareja (leader + follower).",
-    "highlights": [
-      "La fiesta de disfraces del año.",
-      "Precios polacos muy competitivos.",
-      "Hotel de cinco estrellas en el centro de Varsovia."
-    ],
-    "levanteTip": "Busca pareja de inscripción en el grupo de WhatsApp: el Full Pass solo se vende en pareja. Prepara el disfraz con tiempo, aquí se lo toman muy en serio.",
-    "access": "Desde Chopin, taxi o tren al centro (≈ 25 min). Desde Modlin, bus o tren (≈ 50 min).",
-    "sources": [
-      "https://warsawhalloweenswing.com/booking/",
-      "https://warsawhalloweenswing.com/"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "autumn-swing-challenge",
-    "name": "Autumn Swing Challenge",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Hungría",
-    "countryCode": "HU",
-    "cityId": "budapest",
-    "venue": "Aquincum Hotel Budapest",
-    "coords": [47.5486, 19.0466],
-    "start": "2026-11-13",
-    "end": "2026-11-15",
-    "dateStatus": "confirmed",
-    "dateNote": "Pre-party el jueves 12. Algunos listados lo alargan al lunes 16.",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": ["Rising Star Tour", "hotel", "termas"],
-    "beginner": 3,
-    "costLevel": 2,
-    "prices": [
-      { "label": "Workshop Pass", "value": "160 € · 180 € · 190 € según tramo" },
-      { "label": "Party Pass", "value": "120 € · 130 € · 140 €" },
-      { "label": "All-Star Pass", "value": "Gratis para las 6 primeras parejas" },
-      { "label": "Hotel", "value": "134 € (2 pers.) · 118 € (1 pers.) por noche con desayuno" }
-    ],
-    "priceYear": "2026",
-    "priceRefEUR": 180,
-    "website": "https://www.asc-budapest.com/",
-    "teachers": [
-      "Joao Parada & Savana Barreau",
-      "Kyle FitzGerald & Mélodie Paletta",
-      "Miguel Ortega & Irina Puzanova",
-      "Ludovic Pelegrin & Coleen Man",
-      "Philipp & Ekaterina Wolff"
-    ],
-    "summary": {
-      "es": "El WSDC otoñal de Budapest, con división Rising Star y un cartel de profesores de lujo.",
-      "en": "Budapest's autumn WSDC event, with a Rising Star division and a stellar line-up."
-    },
-    "description": "Autumn Swing Challenge es el «hermano pequeño» de BudaFest, pero con un cartel de profesores de primer nivel. Forma parte del Rising Star Tour, con su división oficial, y tiene competiciones para divertirse y sumar puntos WSDC en el hotel Aquincum, con balneario propio.",
-    "highlights": [
-      "Profesores top a precio razonable.",
-      "División Rising Star.",
-      "Hotel con balneario termal."
-    ],
-    "levanteTip": "Una forma más asequible y menos masiva de conocer Budapest que BudaFest. Desde Alicante hay vuelos directos.",
-    "access": "Desde el aeropuerto, taxi (≈ 35 min) o bus 100E + HÉV hasta Árpád híd.",
-    "sources": [
-      "https://westiehub.dance/events/autumn-swing-challenge-2026",
-      "https://thedanceatlas.com/events/autumn-swing-challenge-2026-wsdc-rising-star-tour-event/131787"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "winter-white",
-    "name": "Winter White WCS",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Noruega",
-    "countryCode": "NO",
-    "cityId": "oslo",
-    "venue": "Scandic Oslo Airport, Ravinevegen 15, Gardermoen (sede nueva)",
-    "coords": [60.1958, 11.1006],
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "boutique",
-    "tags": ["íntimo", "invierno", "aeropuerto"],
-    "beginner": 4,
-    "costLevel": 3,
-    "prices": [
-      { "label": "Full Pass (2023)", "value": "Desde 1.500 NOK" },
-      { "label": "Hotel (con desayuno)", "value": "1.150 NOK individual · 1.350 NOK doble · 1.680 NOK triple · 1.980 NOK cuádruple por noche" }
-    ],
-    "priceYear": "2023 (referencia)",
-    "priceRefEUR": 130,
-    "priceNote": "Las tarifas de hotel del evento estuvieron disponibles hasta el 20 de septiembre de 2026.",
-    "website": "https://www.winterwhite.no/",
-    "summary": {
-      "es": "Evento WSDC íntimo y acogedor en Noruega, junto al aeropuerto de Oslo.",
-      "en": "A cosy, intimate WSDC event in Norway, next to Oslo airport."
-    },
-    "description": "Winter White se define como un evento «cozy» e íntimo. Es WSDC desde 2014 y en 2026 estrena sede en el hotel Scandic del aeropuerto de Oslo-Gardermoen. Diciembre noruego: nieve, velas y pista llena.",
-    "highlights": [
-      "Ambiente íntimo y acogedor.",
-      "Hotel en el mismo aeropuerto.",
-      "Experiencia invernal nórdica."
-    ],
-    "levanteTip": "Desde Alicante suele haber vuelo directo a Oslo (Norwegian). Ropa de invierno de verdad: fuera se está bajo cero.",
-    "access": "Lanzadera del hotel o a pie desde la terminal de Oslo-Gardermoen.",
-    "sources": [
-      "https://www.winterwhite.no/hotel",
-      "https://danceapp.net/en-us/events/147-Winter_White_2026/"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "santa-swing",
-    "name": "Santa Swing",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Polonia",
-    "countryCode": "PL",
-    "cityId": "cracovia",
-    "venue": "Galaxy Hotel ****, junto al Vístula, Cracovia",
-    "coords": [50.0477, 19.9371],
-    "start": "2026-12-10",
-    "end": "2026-12-14",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": ["Navidad", "mercadillo navideño", "hotel"],
-    "beginner": 3,
-    "costLevel": 1,
-    "soldOut": true,
-    "prices": [
-      { "label": "Full Pass", "value": "790 PLN / 190 € early · 860 PLN / 210 € normal · 930 PLN / 230 € late" },
-      { "label": "Party Pass", "value": "500 PLN / 120 €" }
-    ],
-    "priceYear": "2026",
-    "priceRefEUR": 230,
-    "priceNote": "Varios listados lo marcan como AGOTADO. Las cancelaciones desde el 1 de octubre no se reembolsan.",
-    "website": "https://www.santaswing.pl/",
-    "summary": {
-      "es": "WSDC navideño en Cracovia, organizado por Skalski Dance en un hotel junto al Vístula.",
-      "en": "Christmas-themed WSDC event in Kraków by Skalski Dance, at a hotel on the Vistula."
-    },
-    "description": "Santa Swing es el evento navideño del circuito: un WSDC Registry en el Galaxy Hotel, a orillas del Vístula, organizado por la escuela Skalski Dance. De día, mercadillo navideño en la plaza del mercado; de noche, social.",
-    "highlights": [
-      "Ambiente navideño en una de las ciudades más bonitas de Europa.",
-      "Mercadillo de Navidad del Rynek.",
-      "Precios polacos."
-    ],
-    "levanteTip": "Probablemente agotado este año. Apunta King Swing (marzo, misma ciudad) como alternativa, y para Santa Swing 2027 compra en julio, cuando sale el early bird.",
-    "access": "Desde el aeropuerto KRK, tren al centro (≈ 20 min) y taxi o tranvía.",
-    "sources": [
-      "https://www.santaswing.pl/prices/",
-      "https://westiehub.dance/events/santa-swing-2026"
-    ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
   },
   {
     "slug": "budafest",
@@ -239,22 +43,45 @@
     "country": "Hungría",
     "countryCode": "HU",
     "cityId": "budapest",
-    "venue": "Hotel InterContinental Budapest (algunas clases en la Academia Húngara de Ciencias)",
-    "coords": [47.4977, 19.0479],
+    "venue": "Hotel InterContinental Budapest (clases también en la Academia Húngara de Ciencias)",
+    "coords": [
+      47.4977,
+      19.0479
+    ],
     "start": "2027-01-05",
     "end": "2027-01-10",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "masivo",
-    "tags": ["el más grande de Europa", "nivel All-Star", "maratón social", "Danubio"],
+    "tags": [
+      "el más grande de Europa",
+      "nivel All-Star",
+      "maratón social",
+      "Danubio"
+    ],
     "beginner": 2,
     "costLevel": 3,
     "prices": [
-      { "label": "Party Pass (late)", "value": "165 €" },
-      { "label": "Workshop Pass vie–dom (late)", "value": "230 € (agotado en la última consulta)" },
-      { "label": "Focus Workshop mar–mié (late)", "value": "200 € (agotado)" },
-      { "label": "Social Marathon mié–jue (late)", "value": "110 € (agotado)" },
-      { "label": "All-Star Pass", "value": "130 € con juzgar · 180 € sin juzgar" }
+      {
+        "label": "Party Pass (late)",
+        "value": "165 €"
+      },
+      {
+        "label": "Workshop Pass vie–dom (late)",
+        "value": "230 € (agotado en la última consulta)"
+      },
+      {
+        "label": "Focus Workshop mar–mié (late)",
+        "value": "200 € (agotado)"
+      },
+      {
+        "label": "Social Marathon mié–jue (late)",
+        "value": "110 € (agotado)"
+      },
+      {
+        "label": "All-Star Pass",
+        "value": "130 € con juzgar · 180 € sin juzgar"
+      }
     ],
     "priceYear": "2027",
     "priceRefEUR": 230,
@@ -271,13 +98,104 @@
       "Maratón social y días de Focus Workshops.",
       "Balnearios termales para recuperar las piernas."
     ],
-    "levanteTip": "Para tu primera vez, mejor como espectador y bailarín social: las preliminares de Newcomer y Novice son masivas. Vuelo directo desde Alicante y un baño en el Széchenyi obligatorio.",
+    "levanteTip": "Para tu primera vez, mejor como espectador y bailarín social: las preliminares de Newcomer y Novice son masivas.",
     "access": "Desde el aeropuerto, bus 100E al centro (≈ 35 min) o taxi. El hotel está junto al Puente de las Cadenas.",
     "sources": [
       "https://wcs-budafest.com/",
       "https://wcs-budafest.com/tickets/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "teachers": [
+      "Jordan Frisbee & Tatiana Mollmann",
+      "Thibault & Nicole Ramirez",
+      "Jakub Jakoubek & Emeline Rochefeuille",
+      "Sean & Alyssa McKeever",
+      "Semion Ovsiannikov & Maria Elizarova",
+      "João Parada & Savana Barreau",
+      "Ben Morris & Emily Huang",
+      "Robert Royston (Social Marathon)"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "«Featured Instructors» de la web de la edición XVI (2027)."
+  },
+  {
+    "slug": "cosmic-connection",
+    "name": "The Cosmic Connection",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Noruega",
+    "countryCode": "NO",
+    "cityId": "oslo",
+    "coords": [
+      59.9139,
+      10.7522
+    ],
+    "start": "2027-01-22",
+    "end": "2027-01-25",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "website": "http://www.thecosmic.dance",
+    "summary": {
+      "es": "Fin de semana de West Coast Swing en Oslo, incluido en el calendario de la WSDC.",
+      "en": "West Coast Swing weekend in Oslo, listed on the WSDC calendar."
+    },
+    "sources": [
+      "http://www.thecosmic.dance",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "swing-and-snow",
+    "name": "Swing & Snow",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Rusia",
+    "countryCode": "RU",
+    "cityId": "san-petersburgo",
+    "coords": [
+      59.9311,
+      30.3609
+    ],
+    "start": "2027-02-03",
+    "end": "2027-02-07",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "La web oficial da del 3 al 7 de febrero; la WSDC, del 4 al 7.",
+    "teachers": [
+      "Irina Puzanova",
+      "Andrey Navolotsky",
+      "Ilmira Galieva",
+      "Artur Radzikhovsky"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web oficial sin año indicado (nombres transcritos del ruso).",
+    "website": "http://swingandsnow.ru",
+    "summary": {
+      "es": "Weekend de invierno de San Petersburgo (15.ª edición), WSDC Registry.",
+      "en": "Saint Petersburg winter weekend (15th edition), WSDC Registry."
+    },
+    "sources": [
+      "http://swingandsnow.ru",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "prague-alchemy-swing",
@@ -288,21 +206,43 @@
     "countryCode": "CZ",
     "cityId": "praga",
     "venue": "Praga (sede en la web oficial)",
-    "coords": [50.0755, 14.4378],
+    "coords": [
+      50.0755,
+      14.4378
+    ],
     "start": "2027-02-19",
     "end": "2027-02-21",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["Praga", "invierno", "intensivo"],
+    "tags": [
+      "Praga",
+      "invierno",
+      "intensivo"
+    ],
     "beginner": 3,
     "costLevel": 2,
     "prices": [
-      { "label": "Full Pass (2026)", "value": "165 € (hasta agosto) → 205 € (última tarifa)" },
-      { "label": "Party Pass (2026)", "value": "150 €" },
-      { "label": "All-Star Pass (2026)", "value": "90 €" },
-      { "label": "Intensivo / pre-party", "value": "80 € / 15 €" },
-      { "label": "Competición", "value": "20 € por división" }
+      {
+        "label": "Full Pass (2026)",
+        "value": "165 € (hasta agosto) → 205 € (última tarifa)"
+      },
+      {
+        "label": "Party Pass (2026)",
+        "value": "150 €"
+      },
+      {
+        "label": "All-Star Pass (2026)",
+        "value": "90 €"
+      },
+      {
+        "label": "Intensivo / pre-party",
+        "value": "80 € / 15 €"
+      },
+      {
+        "label": "Competición",
+        "value": "20 € por división"
+      }
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 205,
@@ -326,6 +266,42 @@
     "verified": "2026-10-18"
   },
   {
+    "slug": "valentine-swing",
+    "name": "Valentine Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "estocolmo",
+    "coords": [
+      59.3293,
+      18.0686
+    ],
+    "start": "2027-02-19",
+    "end": "2027-02-22",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas y ciudad (Estocolmo) según la WSDC. La edición 2026 se celebró en Gävle (scoring.dance): confirma la sede en la web oficial.",
+    "website": "http://www.valentineswing.dance",
+    "summary": {
+      "es": "Evento WSDC de San Valentín en Suecia.",
+      "en": "Valentine’s WSDC event in Sweden."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
     "slug": "winter-coast-swing",
     "name": "Winter Coast Swing",
     "edition": "2027",
@@ -333,18 +309,29 @@
     "country": "Finlandia",
     "countryCode": "FI",
     "cityId": "leppavirta",
-    "venue": "Sport & Spa Hotel Vesileppis, Leppävirta (pista de 450 m²)",
-    "coords": [62.4911, 27.7867],
+    "venue": "Sport & Spa Hotel Vesileppis, Leppävirta",
+    "coords": [
+      62.4911,
+      27.7867
+    ],
     "start": "2027-02-25",
     "end": "2027-02-28",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "boutique",
-    "tags": ["spa", "nieve", "todo en un edificio", "experiencia única"],
+    "tags": [
+      "spa",
+      "nieve",
+      "todo en un edificio",
+      "experiencia única"
+    ],
     "beginner": 4,
     "costLevel": 2,
     "prices": [
-      { "label": "Pases", "value": "Desconocido. Consulta wintercoastswing.com" }
+      {
+        "label": "Pases",
+        "value": "Desconocido. Consulta wintercoastswing.com"
+      }
     ],
     "priceYear": "2027",
     "website": "https://www.wintercoastswing.com/",
@@ -364,7 +351,82 @@
       "https://www.wintercoastswing.com/",
       "https://www.vesileppis.fi/en/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "norway-westie-fest",
+    "name": "Norway Westie Fest",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Noruega",
+    "countryCode": "NO",
+    "cityId": "trondheim",
+    "coords": [
+      63.4573,
+      10.924
+    ],
+    "start": "2027-03-04",
+    "end": "2027-03-08",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Quality Airport Hotel Værnes, Stjørdal",
+    "dateNote": "La web oficial da del 4 al 8 de marzo; la WSDC y DanceApp, del 5 al 8.",
+    "website": "https://www.norwaywestiefest.com/",
+    "summary": {
+      "es": "Evento WSDC junto al aeropuerto de Trondheim.",
+      "en": "WSDC event next to Trondheim airport."
+    },
+    "sources": [
+      "https://www.norwaywestiefest.com/",
+      "https://www.worldsdc.com/events/",
+      "https://danceapp.net/en-us/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "westie-spring-thing",
+    "name": "Westie Spring Thing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Hungría",
+    "countryCode": "HU",
+    "cityId": "budapest",
+    "coords": [
+      47.4979,
+      19.0402
+    ],
+    "start": "2027-03-11",
+    "end": "2027-03-14",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de la web oficial y la WSDC; DanceApp lo alarga al 15 de marzo.",
+    "organizer": "László Tárkányi (director del evento)",
+    "website": "https://westiespringthing.com",
+    "summary": {
+      "es": "WSDC Registry de primavera en Budapest.",
+      "en": "Spring WSDC Registry event in Budapest."
+    },
+    "sources": [
+      "https://westiespringthing.com",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "king-swing",
@@ -375,18 +437,31 @@
     "countryCode": "PL",
     "cityId": "cracovia",
     "venue": "Qubus Hotel Kraków",
-    "coords": [50.0469, 19.9479],
+    "coords": [
+      50.0469,
+      19.9479
+    ],
     "start": "2027-03-18",
     "end": "2027-03-22",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["asequible", "energía joven", "hotel"],
+    "tags": [
+      "asequible",
+      "energía joven",
+      "hotel"
+    ],
     "beginner": 4,
     "costLevel": 1,
     "prices": [
-      { "label": "Full Pass (2025)", "value": "Desde 125 €" },
-      { "label": "Hotel Qubus (edición anterior)", "value": "Desde 220 zł (≈ 52 €) sin desayuno" }
+      {
+        "label": "Full Pass (2025)",
+        "value": "Desde 125 €"
+      },
+      {
+        "label": "Hotel Qubus (edición anterior)",
+        "value": "Desde 220 zł (≈ 52 €) sin desayuno"
+      }
     ],
     "priceYear": "2025 (referencia)",
     "priceRefEUR": 125,
@@ -401,13 +476,166 @@
       "Alojamiento y comida muy asequibles.",
       "Cracovia, joya medieval."
     ],
-    "levanteTip": "Nuestra opción internacional recomendada para empezar a competir con poco presupuesto. Alicante–Cracovia directo con Ryanair.",
+    "levanteTip": "Nuestra opción internacional recomendada para empezar a competir con poco presupuesto.",
     "access": "Desde el aeropuerto, tren al centro (≈ 20 min) y unos minutos a pie o en taxi.",
     "sources": [
       "https://www.yourdancebuddy.com/events/king-swing-2027",
       "https://oazis.app/en/event/king-swing"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Skalski Dance School",
+    "dateNote": "Fechas de la web oficial y la WSDC. scoring.dance lo lista del 19 al 23 de marzo."
+  },
+  {
+    "slug": "arctic-westie-fest",
+    "name": "Arctic Westie Fest",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Noruega",
+    "countryCode": "NO",
+    "cityId": "tromso",
+    "coords": [
+      69.6492,
+      18.9553
+    ],
+    "start": "2027-03-31",
+    "end": "2027-04-05",
+    "dateStatus": "confirmed",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Scandic Ishavshotel, Tromsø",
+    "dateNote": "Fechas de la ficha oficial en DanceApp. No aparece en el calendario de la WSDC: confirma en la web si habrá puntos.",
+    "website": "https://www.arcticwestiefest.no",
+    "summary": {
+      "es": "El evento de West Coast Swing más al norte: Tromsø, bajo la aurora boreal.",
+      "en": "The northernmost West Coast Swing event: Tromsø, under the northern lights."
+    },
+    "sources": [
+      "https://danceapp.net/events/196/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "honey-fest",
+    "name": "Honey Fest",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Rusia",
+    "countryCode": "RU",
+    "cityId": "ufa",
+    "coords": [
+      54.7388,
+      55.9721
+    ],
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC (su web es un canal de Telegram).",
+    "website": "https://t.me/honeyfest",
+    "summary": {
+      "es": "Evento WSDC en Ufá (Rusia).",
+      "en": "WSDC event in Ufa, Russia."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "nordic-wcs-championships",
+    "name": "Nordic WCS Championships",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "estocolmo",
+    "coords": [
+      59.3293,
+      18.0686
+    ],
+    "start": "2027-04-29",
+    "end": "2027-05-03",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC.",
+    "website": "http://www.nordicwcschamps.com",
+    "summary": {
+      "es": "El primer evento WSDC de Escandinavia, en Estocolmo.",
+      "en": "Scandinavia’s first WSDC event, in Stockholm."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "http://www.nordicwcschamps.com"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "hungarian-open",
+    "name": "Hungarian Open",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Hungría",
+    "countryCode": "HU",
+    "cityId": "budapest",
+    "coords": [
+      47.4979,
+      19.0402
+    ],
+    "start": "2027-05-28",
+    "end": "2027-05-30",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC; la web oficial aún muestra la edición 2026 (22–24 de mayo).",
+    "teachers": [
+      "João Parada & Savana Barreau",
+      "Byron Brunerie & Maïna Vila Cobarsi",
+      "Daniel Pavlov & Lauren Jones",
+      "Miguel Ortega & Karin Kakun"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Equipo de la edición 2026.",
+    "website": "https://wcs-ho.com/",
+    "summary": {
+      "es": "Evento WSDC de primavera en Budapest.",
+      "en": "Spring WSDC event in Budapest."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "https://wcs-ho.com/"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "baltic-swing",
@@ -418,19 +646,33 @@
     "countryCode": "PL",
     "cityId": "gdansk",
     "venue": "Gdańsk (sede en la web oficial)",
-    "coords": [54.352, 18.6466],
+    "coords": [
+      54.352,
+      18.6466
+    ],
     "start": "2027-06-10",
     "end": "2027-06-14",
     "dateStatus": "confirmed",
-    "dateNote": "Fechas según la WSDC y DanceApp. Una ficha menciona Gdynia: confirma la sede.",
+    "dateNote": "Fechas según la WSDC. La web oficial aún muestra la edición 2026 (11–15 de junio).",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["verano", "Báltico", "vacaciones", "inscripción en pareja"],
+    "tags": [
+      "verano",
+      "Báltico",
+      "vacaciones",
+      "inscripción en pareja"
+    ],
     "beginner": 4,
     "costLevel": 1,
     "prices": [
-      { "label": "Full Pass (2026)", "value": "840 zł por persona (inscripción en pareja)" },
-      { "label": "Full Pass (2025)", "value": "780 zł" }
+      {
+        "label": "Full Pass (2026)",
+        "value": "840 zł por persona (inscripción en pareja)"
+      },
+      {
+        "label": "Full Pass (2025)",
+        "value": "780 zł"
+      }
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 195,
@@ -445,13 +687,284 @@
       "Noches muy cortas: el sol casi no se pone.",
       "Playas de Sopot muy cerca."
     ],
-    "levanteTip": "Busca pareja de inscripción con tiempo. Mira vuelos directos a Gdańsk desde Alicante en temporada.",
+    "levanteTip": "Busca pareja de inscripción con tiempo.",
     "access": "Desde el aeropuerto de Gdańsk, tren SKM o taxi al centro (≈ 25 min).",
     "sources": [
       "https://www.balticswing.com/",
       "https://danceapp.net/fr-fr/events/199/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Wayne & Aggi (Baltic Swing)",
+    "teachers": [
+      "Daniel Pavlov & Lauren Jones",
+      "Sean McKeever & Alyssa Glanville",
+      "Jakub Jakoubek & Emeline Rochefeuille",
+      "PJ Turner & Agnieszka Powell"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Pro Team de la edición 2026."
+  },
+  {
+    "slug": "saunaswing",
+    "name": "SaunaSwing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Finlandia",
+    "countryCode": "FI",
+    "cityId": "ikaalinen",
+    "coords": [
+      61.7697,
+      23.0681
+    ],
+    "start": "2027-07-01",
+    "end": "2027-07-04",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "2–5 jul 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing de verano en Ikaalinen (Finlandia).",
+      "en": "Summer West Coast Swing event in Ikaalinen, Finland."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "rock-the-barn",
+    "name": "Rock the Barn",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "umea",
+    "coords": [
+      63.8258,
+      20.263
+    ],
+    "start": "2027-07-22",
+    "end": "2027-07-25",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Profesorado «secreto por ahora», según la web.",
+    "website": "https://rockthebarn.se",
+    "summary": {
+      "es": "Evento WSDC en el norte de Suecia, en Gräsmyr (cerca de Umeå).",
+      "en": "WSDC event in northern Sweden, in Gräsmyr near Umeå."
+    },
+    "sources": [
+      "https://rockthebarn.se",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "wcs-nights-spb",
+    "name": "St. Petersburg WCS Nights",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Rusia",
+    "countryCode": "RU",
+    "cityId": "san-petersburgo",
+    "coords": [
+      59.9311,
+      30.3609
+    ],
+    "start": "2027-07-22",
+    "end": "2027-07-25",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "AZIMUT City Hotel, Lermontovsky Prospekt 43/1",
+    "dateNote": "Fechas según la WSDC; la web oficial aún muestra la edición 2026 (23–26 de julio).",
+    "teachers": [
+      "Semyon Ovsyannikov",
+      "Maria Elizarova",
+      "Irina Puzanova",
+      "Pavel Katunin",
+      "Irina Popovichenko",
+      "Alexander Pchelkin",
+      "Maria Arkhondopulo",
+      "Ilmira Galieva",
+      "Ekaterina Grigorieva"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web sin año indicado.",
+    "website": "http://wcsnights.ru",
+    "summary": {
+      "es": "Evento de verano en San Petersburgo.",
+      "en": "Summer event in Saint Petersburg."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "http://wcsnights.ru"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "warsaw-summer-nights",
+    "name": "Warsaw Summer Nights Westival",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Polonia",
+    "countryCode": "PL",
+    "cityId": "varsovia",
+    "coords": [
+      52.2297,
+      21.0122
+    ],
+    "start": "2027-07-29",
+    "end": "2027-08-02",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC.",
+    "website": "https://www.summernightswestival.com",
+    "summary": {
+      "es": "Evento WSDC de verano en Varsovia.",
+      "en": "Summer WSDC event in Warsaw."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "grand-party-sofia",
+    "name": "Grand Party Sofia (GPS)",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Bulgaria",
+    "countryCode": "BG",
+    "cityId": "sofia",
+    "coords": [
+      42.6977,
+      23.3219
+    ],
+    "start": "2027-08-12",
+    "end": "2027-08-16",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC.",
+    "website": "https://wcs-gps.com/",
+    "summary": {
+      "es": "Evento WSDC de verano en Sofía.",
+      "en": "Summer WSDC event in Sofia."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "uptown-swing",
+    "name": "UpTown Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "estocolmo",
+    "coords": [
+      59.3293,
+      18.0686
+    ],
+    "start": "2027-08-12",
+    "end": "2027-08-15",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas según la WSDC.",
+    "website": "http://www.uptownswing.se",
+    "summary": {
+      "es": "Evento de agosto en Estocolmo con 7 competiciones oficiales WSDC.",
+      "en": "August event in Stockholm with 7 official WSDC competitions."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/",
+      "http://www.uptownswing.se"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "wcs-magyar-kupa",
+    "name": "WCS Magyar Kupa",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Hungría",
+    "countryCode": "HU",
+    "cityId": "budapest",
+    "coords": [
+      47.4979,
+      19.0402
+    ],
+    "start": "2027-08-29",
+    "end": "2027-08-30",
+    "dateStatus": "tentative",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos los mismos días de la semana que en 2026.",
+    "prevEdition": "30–31 ago 2026",
+    "summary": {
+      "es": "Copa húngara de West Coast Swing (competición de dos días).",
+      "en": "Hungarian West Coast Swing cup (two-day competition)."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "finnfest",
@@ -462,18 +975,27 @@
     "countryCode": "FI",
     "cityId": "helsinki",
     "venue": "Helsinki Congress Paasitorni (sede 2026)",
-    "coords": [60.1794, 24.9535],
-    "start": "2027-09-16",
-    "end": "2027-09-19",
-    "dateStatus": "tentative",
-    "dateNote": "La edición 2026 fue del 17 al 20 de septiembre. Fechas de 2027 sin publicar.",
+    "coords": [
+      60.1794,
+      24.9535
+    ],
+    "start": "2027-09-17",
+    "end": "2027-09-20",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC.",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["capital nórdica", "edificio histórico"],
+    "tags": [
+      "capital nórdica",
+      "edificio histórico"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Pases", "value": "Desconocido" }
+      {
+        "label": "Pases",
+        "value": "Desconocido"
+      }
     ],
     "priceYear": "—",
     "website": "https://finnfest.fi/",
@@ -489,8 +1011,83 @@
     ],
     "levanteTip": "Combina la pista con una sauna en Löyly.",
     "access": "Metro o tranvía desde el centro (Hakaniemi).",
-    "sources": ["https://finnfest.fi/"],
-    "verified": "2026-10-18"
+    "sources": [
+      "https://finnfest.fi/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "mooseland-swing",
+    "name": "Mooseland Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "ostersund",
+    "coords": [
+      63.1792,
+      14.6357
+    ],
+    "start": "2027-09-30",
+    "end": "2027-10-04",
+    "dateStatus": "confirmed",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Hotell Gamla Teatern, Östersund",
+    "dateNote": "Fechas de la web oficial. La inscripción abre el 15 de abril a las 19:00 CET.",
+    "website": "http://www.mooselandswing.com",
+    "summary": {
+      "es": "Evento WSDC en Östersund, en el Hotell Gamla Teatern.",
+      "en": "WSDC event in Östersund at Hotell Gamla Teatern."
+    },
+    "sources": [
+      "http://www.mooselandswing.com",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "westie-harbor",
+    "name": "Westie Harbor",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "gotemburgo",
+    "coords": [
+      57.7089,
+      11.9746
+    ],
+    "start": "2027-09-30",
+    "end": "2027-10-04",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "1–5 oct 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing en Gotemburgo.",
+      "en": "West Coast Swing event in Gothenburg."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "norwegian-open-wcs",
@@ -501,18 +1098,28 @@
     "countryCode": "NO",
     "cityId": "hamar",
     "venue": "Scandic Hamar, Vangsveien 121 (sede 2025–2026)",
-    "coords": [60.7945, 11.0997],
+    "coords": [
+      60.7945,
+      11.0997
+    ],
     "start": "2027-10-08",
     "end": "2027-10-10",
     "dateStatus": "confirmed",
-    "dateNote": "«Save the date» publicado en la web oficial.",
+    "dateNote": "«Save the date» de la web oficial: 8–10 de octubre. La WSDC lo lista del 7 al 10.",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["lago Mjøsa", "hotel", "competición divertida"],
+    "tags": [
+      "lago Mjøsa",
+      "hotel",
+      "competición divertida"
+    ],
     "beginner": 4,
     "costLevel": 3,
     "prices": [
-      { "label": "Full Pass", "value": "Desde 1.990 NOK early bird (dato sin confirmar)" }
+      {
+        "label": "Full Pass",
+        "value": "Desde 1.990 NOK early bird (dato sin confirmar)"
+      }
     ],
     "priceYear": "Referencia",
     "priceRefEUR": 170,
@@ -527,12 +1134,414 @@
       "División Sophisticated.",
       "Tren directo desde el aeropuerto."
     ],
-    "levanteTip": "Desde Alicante, vuelo directo a Oslo y tren a Hamar. Combínalo con Oslo en otoño.",
+    "levanteTip": "Combínalo con Oslo en otoño.",
     "access": "Tren desde el aeropuerto de Oslo-Gardermoen (≈ 45 min) y unos minutos a pie o en taxi.",
     "sources": [
       "https://norwegianopen.no/",
       "https://norwegianopen.no/about"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "scandinavian-open-snow",
+    "name": "Scandinavian Open WCS «SNOW»",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "estocolmo",
+    "venue": "Quality Hotel Strawberry Arena, Solna (Estocolmo)",
+    "coords": [
+      59.3727,
+      18.0005
+    ],
+    "start": "2027-10-27",
+    "end": "2027-10-31",
+    "dateStatus": "tentative",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "wsdc": "registry",
+    "size": "grande",
+    "tags": [
+      "hotel",
+      "nivel nórdico",
+      "otoño"
+    ],
+    "beginner": 3,
+    "costLevel": 3,
+    "prices": [
+      {
+        "label": "Full Pass (2025)",
+        "value": "Desde 2.000 SEK (tarifa «Blizzard Bird»), con tramos que suben"
+      }
+    ],
+    "priceYear": "2025 (referencia)",
+    "priceRefEUR": 175,
+    "website": "https://snowcs.se/",
+    "summary": {
+      "es": "El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdico altísimo.",
+      "en": "Sweden's big WSDC event at a Stockholm arena hotel: top Nordic level."
+    },
+    "description": "SNOW es el Scandinavian Open, el gran evento WSDC de Suecia, uno de los países con más nivel de WCS de Europa. Se celebra en el Quality Hotel junto al Strawberry Arena de Solna, en el área norte de Estocolmo.",
+    "highlights": [
+      "Nivel de baile nórdico, de los más altos de Europa.",
+      "Formato hotel.",
+      "Estocolmo, la ciudad de las 14 islas."
+    ],
+    "levanteTip": "Prepárate para pagar precios nórdicos en comida y bebida.",
+    "access": "Desde Arlanda, tren o bus a Solna/Stockholm City y metro o pendeltåg hasta la zona del Strawberry Arena.",
+    "sources": [
+      "https://snowcs.se/register/",
+      "https://www.yourdancebuddy.com/events/scandinavian-open-wcs-snow-2026"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "28 oct – 1 nov 2026"
+  },
+  {
+    "slug": "warsaw-halloween-swing",
+    "name": "Warsaw Halloween Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Polonia",
+    "countryCode": "PL",
+    "cityId": "varsovia",
+    "venue": "The Westin Warsaw",
+    "coords": [
+      52.2337,
+      20.9963
+    ],
+    "start": "2027-10-28",
+    "end": "2027-11-01",
+    "dateStatus": "tentative",
+    "wsdc": "registry",
+    "size": "grande",
+    "tags": [
+      "disfraces",
+      "Halloween",
+      "hotel",
+      "inscripción en pareja"
+    ],
+    "beginner": 3,
+    "costLevel": 1,
+    "prices": [
+      {
+        "label": "Full Pass",
+        "value": "840 zł por persona (solo inscripción en pareja)"
+      },
+      {
+        "label": "Party & Comp Pass",
+        "value": "525 zł por persona (en pareja)"
+      },
+      {
+        "label": "Party Pass",
+        "value": "300 zł"
+      },
+      {
+        "label": "Fri-tensive",
+        "value": "320 zł anticipado · 380 zł en puerta"
+      },
+      {
+        "label": "En puerta (si no se agota)",
+        "value": "150 € Party Pass · 230 € Full Pass"
+      }
+    ],
+    "priceYear": "2026",
+    "priceRefEUR": 195,
+    "priceNote": "Se paga la tarifa vigente en el momento del pago, no la del registro. Hay que pagar en 5 días o pasas a lista de espera.",
+    "website": "https://warsawhalloweenswing.com/",
+    "summary": {
+      "es": "11.º aniversario de la fiesta de disfraces más grande del WCS europeo, en el Westin de Varsovia.",
+      "en": "The 11th 'AnniverScary' of European WCS's biggest costume party, at the Westin Warsaw."
+    },
+    "description": "El Warsaw Halloween Swing celebra en 2026 su 11.º «AnniverScary»: un evento WSDC con workshops, competiciones y las fiestas de viernes, sábado y domingo, con la noche de disfraces como plato fuerte. La inscripción del Full Pass es solo en pareja (leader + follower).",
+    "highlights": [
+      "La fiesta de disfraces del año.",
+      "Precios polacos muy competitivos.",
+      "Hotel de cinco estrellas en el centro de Varsovia."
+    ],
+    "levanteTip": "El Full Pass se vende en pareja: busca pareja de inscripción con tiempo. Prepara el disfraz, aquí se lo toman muy en serio.",
+    "access": "Desde Chopin, taxi o tren al centro (≈ 25 min). Desde Modlin, bus o tren (≈ 50 min).",
+    "sources": [
+      "https://warsawhalloweenswing.com/booking/",
+      "https://warsawhalloweenswing.com/"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "29 oct – 2 nov 2026",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "teachers": [
+      "Thibault & Nicole",
+      "Leo & Karin",
+      "Semion & Maria",
+      "Glenn Ball & Marina Motronenko"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Equipo de la edición 2026."
+  },
+  {
+    "slug": "autumn-swing-challenge",
+    "name": "Autumn Swing Challenge",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Hungría",
+    "countryCode": "HU",
+    "cityId": "budapest",
+    "venue": "Verdi Budapest Aquincum",
+    "coords": [
+      47.5486,
+      19.0466
+    ],
+    "start": "2027-11-12",
+    "end": "2027-11-14",
+    "dateStatus": "tentative",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "Rising Star Tour",
+      "hotel",
+      "termas"
+    ],
+    "beginner": 3,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Workshop Pass",
+        "value": "160 € · 180 € · 190 € según tramo"
+      },
+      {
+        "label": "Party Pass",
+        "value": "120 € · 130 € · 140 €"
+      },
+      {
+        "label": "All-Star Pass",
+        "value": "Gratis para las 6 primeras parejas"
+      },
+      {
+        "label": "Hotel",
+        "value": "134 € (2 pers.) · 118 € (1 pers.) por noche con desayuno"
+      }
+    ],
+    "priceYear": "2026",
+    "priceRefEUR": 180,
+    "website": "https://www.asc-budapest.com/",
+    "teachers": [
+      "João Parada & Savana Barreau",
+      "Kyle FitzGerald & Mélodie Paletta",
+      "Miguel Ortega & Irina Puzanova",
+      "Ludovic Pelegrin & Coleen Man",
+      "Philipp & Ekaterina Wolff",
+      "Marina Motronenko",
+      "Attila Kobori"
+    ],
+    "summary": {
+      "es": "El WSDC otoñal de Budapest, con división Rising Star y un cartel de profesores de lujo.",
+      "en": "Budapest's autumn WSDC event, with a Rising Star division and a stellar line-up."
+    },
+    "description": "Autumn Swing Challenge es el «hermano pequeño» de BudaFest, pero con un cartel de profesores de primer nivel. Forma parte del Rising Star Tour, con su división oficial, y tiene competiciones para divertirse y sumar puntos WSDC en el hotel Aquincum, con balneario propio.",
+    "highlights": [
+      "Profesores top a precio razonable.",
+      "División Rising Star.",
+      "Hotel con balneario termal."
+    ],
+    "levanteTip": "Una forma más asequible y menos masiva de conocer Budapest que BudaFest.",
+    "access": "Desde el aeropuerto, taxi (≈ 35 min) o bus 100E + HÉV hasta Árpád híd.",
+    "sources": [
+      "https://westiehub.dance/events/autumn-swing-challenge-2026",
+      "https://thedanceatlas.com/events/autumn-swing-challenge-2026-wsdc-rising-star-tour-event/131787"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "13–15 nov 2026",
+    "organizer": "Zsigmond Máriás (director del evento) y su equipo",
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Equipo de la edición 2026."
+  },
+  {
+    "slug": "winter-white",
+    "name": "Winter White WCS",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Noruega",
+    "countryCode": "NO",
+    "cityId": "oslo",
+    "venue": "Scandic Oslo Airport",
+    "coords": [
+      60.1958,
+      11.1006
+    ],
+    "start": "2027-12-02",
+    "end": "2027-12-05",
+    "dateStatus": "tentative",
+    "wsdc": "registry",
+    "size": "boutique",
+    "tags": [
+      "íntimo",
+      "invierno",
+      "aeropuerto"
+    ],
+    "beginner": 4,
+    "costLevel": 3,
+    "prices": [
+      {
+        "label": "Full Pass (2023)",
+        "value": "Desde 1.500 NOK"
+      },
+      {
+        "label": "Hotel (con desayuno)",
+        "value": "1.150 NOK individual · 1.350 NOK doble · 1.680 NOK triple · 1.980 NOK cuádruple por noche"
+      }
+    ],
+    "priceYear": "2023 (referencia)",
+    "priceRefEUR": 130,
+    "priceNote": "Las tarifas de hotel del evento estuvieron disponibles hasta el 20 de septiembre de 2026.",
+    "website": "https://www.winterwhite.no/",
+    "summary": {
+      "es": "Evento WSDC íntimo y acogedor en Noruega, junto al aeropuerto de Oslo.",
+      "en": "A cosy, intimate WSDC event in Norway, next to Oslo airport."
+    },
+    "description": "Winter White se define como un evento «cozy» e íntimo. Es WSDC desde 2014 y en 2026 estrena sede en el hotel Scandic del aeropuerto de Oslo-Gardermoen. Diciembre noruego: nieve, velas y pista llena.",
+    "highlights": [
+      "Ambiente íntimo y acogedor.",
+      "Hotel en el mismo aeropuerto.",
+      "Experiencia invernal nórdica."
+    ],
+    "levanteTip": "Ropa de invierno de verdad: fuera se está bajo cero.",
+    "access": "Lanzadera del hotel o a pie desde la terminal de Oslo-Gardermoen.",
+    "sources": [
+      "https://www.winterwhite.no/hotel",
+      "https://danceapp.net/en-us/events/147-Winter_White_2026/"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "3–6 dic 2026",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "organizer": "Ardena"
+  },
+  {
+    "slug": "santa-swing",
+    "name": "Santa Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Polonia",
+    "countryCode": "PL",
+    "cityId": "cracovia",
+    "venue": "Galaxy Hotel ****, junto al Vístula, Cracovia",
+    "coords": [
+      50.0477,
+      19.9371
+    ],
+    "start": "2027-12-09",
+    "end": "2027-12-13",
+    "dateStatus": "tentative",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "Navidad",
+      "mercadillo navideño",
+      "hotel"
+    ],
+    "beginner": 3,
+    "costLevel": 1,
+    "prices": [
+      {
+        "label": "Full Pass",
+        "value": "790 PLN / 190 € early · 860 PLN / 210 € normal · 930 PLN / 230 € late"
+      },
+      {
+        "label": "Party Pass",
+        "value": "500 PLN / 120 €"
+      }
+    ],
+    "priceYear": "2026",
+    "priceRefEUR": 230,
+    "priceNote": "Varios listados lo marcan como AGOTADO. Las cancelaciones desde el 1 de octubre no se reembolsan.",
+    "website": "https://www.santaswing.pl/",
+    "summary": {
+      "es": "WSDC navideño en Cracovia, organizado por Skalski Dance en un hotel junto al Vístula.",
+      "en": "Christmas-themed WSDC event in Kraków by Skalski Dance, at a hotel on the Vistula."
+    },
+    "description": "Santa Swing es el evento navideño del circuito: un WSDC Registry en el Galaxy Hotel, a orillas del Vístula, organizado por la escuela Skalski Dance. De día, mercadillo navideño en la plaza del mercado; de noche, social.",
+    "highlights": [
+      "Ambiente navideño en una de las ciudades más bonitas de Europa.",
+      "Mercadillo de Navidad del Rynek.",
+      "Precios polacos."
+    ],
+    "levanteTip": "Si quieres competir en Cracovia con antelación, King Swing (marzo, misma ciudad) es la alternativa.",
+    "access": "Desde el aeropuerto KRK, tren al centro (≈ 20 min) y taxi o tranvía.",
+    "sources": [
+      "https://www.santaswing.pl/prices/",
+      "https://westiehub.dance/events/santa-swing-2026"
+    ],
+    "verified": "2026-12-01",
+    "prevEdition": "10–14 dic 2026",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026."
+  },
+  {
+    "slug": "fin4swing",
+    "name": "Fin4Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Finlandia",
+    "countryCode": "FI",
+    "cityId": "tampere",
+    "coords": [
+      61.4978,
+      23.761
+    ],
+    "start": "2027-12-10",
+    "end": "2027-12-12",
+    "dateStatus": "tentative",
+    "wsdc": "none",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "11–13 dic 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing en Tampere (Finlandia).",
+      "en": "West Coast Swing event in Tampere, Finland."
+    },
+    "sources": [
+      "https://danceapp.net/en-us/events/229-Fin4Swing2026/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "westie-gala-2027",
+    "name": "Westie Gala",
+    "edition": "2027–28",
+    "region": "europa",
+    "country": "Suecia",
+    "countryCode": "SE",
+    "cityId": "estocolmo",
+    "coords": [
+      59.3293,
+      18.0686
+    ],
+    "start": "2027-12-31",
+    "end": "2028-01-03",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027–28",
+    "dateNote": "Fechas de la edición 2027–28 sin publicar; mostramos las mismas fechas de fin de año que en 2026–27.",
+    "prevEdition": "31 dic 2026 – 3 ene 2027",
+    "website": "http://www.westiegala.com",
+    "summary": {
+      "es": "Edición de Nochevieja en Estocolmo con competiciones oficiales WSDC.",
+      "en": "New Year edition in Stockholm with official WSDC competitions."
+    },
+    "sources": [
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
   }
 ]

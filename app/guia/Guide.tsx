@@ -181,7 +181,7 @@ export function Guide() {
         </Block>
 
         <Block icon={Compass} title={L("¿Qué festival elijo para empezar?", "Which festival should I start with?")}>
-          <p>{L("Nuestras recomendaciones para la comunidad del Levante, por presión, precio y ambiente:", "Our picks for the Levante community, by pressure, price and vibe:")}</p>
+          <p>{L("Nuestras recomendaciones, por presión, precio y ambiente:", "Our picks, by pressure, price and vibe:")}</p>
           <ul className="space-y-2">
             {picks.map((f) => (
               <li key={f.slug}>
@@ -192,7 +192,7 @@ export function Guide() {
                     </strong>
                     <span className="text-xs text-slate-400">{formatRange(f, lang)}</span>
                   </span>
-                  <span className="shrink-0 text-xs text-emerald-300">{"★".repeat(f.beginner)}</span>
+                  <span className="shrink-0 text-xs text-emerald-300">{"★".repeat(f.beginner ?? 0)}</span>
                 </Link>
               </li>
             ))}
@@ -212,7 +212,7 @@ export function Guide() {
             <li>{L("Viajar en grupo da descuentos: Lisboa ofrece −10 % a grupos de 10 o más.", "Group travel gets discounts: Lisbon offers −10% for groups of 10+.")}</li>
             <li>{L("Comparte habitación en el hotel del evento: es más barato y no pierdes tiempo en traslados.", "Share a room at the event hotel: cheaper and no commuting.")}</li>
             <li>{L("Polonia y Hungría tienen la mejor relación calidad-precio de Europa.", "Poland and Hungary offer Europe's best value.")}</li>
-            <li>{L("Desde el Levante: AVE/Ouigo/Iryo con antelación para España, y Alicante-Elche (ALC) para Europa, con muchísimas rutas low cost.", "From the Levante: book high-speed trains early for Spain, and use Alicante-Elche (ALC) for Europe — tons of low-cost routes.")}</li>
+            <li>{L("Dentro de España: AVE/Ouigo/Iryo con antelación. Para Europa, compara vuelos desde tu aeropuerto más cercano; Madrid y Barcelona tienen más rutas directas.", "Within Spain: book high-speed trains early. For Europe, compare flights from your nearest airport; Madrid and Barcelona have the most direct routes.")}</li>
             <li>{L("Reino Unido: necesitas pasaporte y la autorización electrónica ETA. Para la UE basta el DNI y lleva la Tarjeta Sanitaria Europea.", "UK: you need a passport and the ETA. For the EU your ID card is enough; bring your EHIC.")}</li>
           </ul>
         </Block>

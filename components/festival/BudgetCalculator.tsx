@@ -15,8 +15,8 @@ export function budgetDefaults(f: Festival, originCoords: readonly [number, numb
   return {
     pass: f.priceRefEUR ?? 0,
     travel: travelEstimateEUR(distanceKm(originCoords, f.coords)),
-    hotelPerNight: HOTEL_BY_COST[f.costLevel] ?? 90,
-    foodPerDay: FOOD_BY_COST[f.costLevel] ?? 35,
+    hotelPerNight: HOTEL_BY_COST[f.costLevel ?? 0] ?? 90,
+    foodPerDay: FOOD_BY_COST[f.costLevel ?? 0] ?? 35,
   };
 }
 

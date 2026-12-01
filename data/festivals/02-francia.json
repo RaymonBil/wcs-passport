@@ -1,89 +1,5 @@
 [
   {
-    "slug": "westie-pink-city",
-    "name": "Westie Pink City",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Francia",
-    "countryCode": "FR",
-    "cityId": "toulouse",
-    "venue": "NH Toulouse Airport ****, Blagnac",
-    "coords": [43.6455, 1.3745],
-    "start": "2026-11-06",
-    "end": "2026-11-08",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": ["hotel", "aeropuerto", "sur de Francia"],
-    "beginner": 4,
-    "costLevel": 2,
-    "prices": [
-      { "label": "Pases", "value": "Desconocido: consulta la web oficial" }
-    ],
-    "priceYear": "2026",
-    "website": "https://www.westiepinkcity.fr/",
-    "summary": {
-      "es": "El WSDC del suroeste francés en un hotel junto al aeropuerto de Toulouse: workshops por niveles, J&J y Strictly.",
-      "en": "South-west France's WSDC event at a Toulouse airport hotel: leveled workshops, J&J and Strictly."
-    },
-    "description": "Westie Pink City se presenta como el primer evento del suroeste francés en un hotel de cuatro estrellas. El programa incluye 5 horas de workshops por niveles, 2 tasters, competiciones Jack & Jill y Strictly con puntos WSDC, y sociales cada noche.",
-    "highlights": [
-      "5 h de workshops por niveles y 2 tasters.",
-      "Jack & Jill y Strictly oficiales.",
-      "Hotel a 5 minutos del aeropuerto.",
-      "Barcelona a menos de 4 horas en coche."
-    ],
-    "levanteTip": "Desde Barcelona merece la pena en coche compartido. Desde Alicante o Valencia, mira vuelos a Toulouse con escala o combina vuelo a Barcelona + coche.",
-    "access": "Shuttle o taxi desde el aeropuerto de Toulouse-Blagnac (≈ 5–10 min). Tranvía T2 al centro.",
-    "sources": [
-      "https://www.westiepinkcity.fr/",
-      "https://www.westiepinkcity.fr/planning-schedule"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "slug": "westies-angels",
-    "name": "Westie's Angels",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Francia",
-    "countryCode": "FR",
-    "cityId": "lyon",
-    "venue": "Hotel Logis Est, Saint-Maurice-de-Beynost (Lyon)",
-    "coords": [45.8253, 5.0006],
-    "start": "2026-11-12",
-    "end": "2026-11-15",
-    "dateStatus": "confirmed",
-    "wsdc": "registry",
-    "size": "boutique",
-    "tags": ["solo styling", "técnica", "hotel"],
-    "beginner": 3,
-    "costLevel": 2,
-    "prices": [
-      { "label": "Pases", "value": "Desconocido: consulta frenchywesty.com" },
-      { "label": "Hotel", "value": "Tarifa especial del evento del 12 al 15 de noviembre (ver web)" }
-    ],
-    "priceYear": "2026",
-    "website": "https://www.frenchywesty.com/westiesangels",
-    "summary": {
-      "es": "Fin de semana WSDC centrado en el estilo individual (solo styling), con intensivo de musicalidad.",
-      "en": "WSDC weekend focused on solo styling, with a musicality intensive."
-    },
-    "description": "Westie's Angels es un evento WSDC con identidad propia: todo gira en torno al solo styling y la expresión individual. Hay competiciones para ponerte a prueba y workshops con profesores invitados, y un intensivo de musicalidad con Olivier & Virginie exclusivo para los participantes.",
-    "highlights": [
-      "Foco en solo styling y expresión personal.",
-      "Intensivo de musicalidad exclusivo.",
-      "Formato boutique, cerca de Lyon."
-    ],
-    "levanteTip": "Si ya llevas un año o más bailando y quieres pulir tu estilo, es una joya. Para un primer evento hay opciones más sencillas.",
-    "access": "A ≈ 20 min del centro de Lyon y ≈ 20 min del aeropuerto Saint-Exupéry. Lo más cómodo es el coche.",
-    "sources": [
-      "https://westiehub.dance/events/westies-angels-2026",
-      "https://www.frenchywesty.com/westiesangels"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "slug": "avignon-city-swing",
     "name": "Avignon City Swing",
     "edition": "2027",
@@ -92,23 +8,41 @@
     "countryCode": "FR",
     "cityId": "nimes",
     "venue": "202 rue Nicolas Ledoux, Nîmes",
-    "coords": [43.8113, 4.3656],
+    "coords": [
+      43.8113,
+      4.3656
+    ],
     "start": "2027-01-15",
     "end": "2027-01-17",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["Provenza", "patrimonio romano", "invierno"],
+    "tags": [
+      "Provenza",
+      "patrimonio romano",
+      "invierno"
+    ],
     "beginner": 4,
     "costLevel": 2,
     "prices": [
-      { "label": "Full Pass", "value": "150 € – 170 € según fecha de compra" },
-      { "label": "Event Pass", "value": "100 € – 120 €" }
+      {
+        "label": "Full Pass",
+        "value": "150 € – 170 € según fecha de compra"
+      },
+      {
+        "label": "Event Pass",
+        "value": "100 € – 120 €"
+      }
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 160,
     "website": "https://www.avignoncityswing.com/",
-    "teachers": ["Philippe & Florencia", "Joshua & Maïna"],
+    "teachers": [
+      "Thibault & Nicole",
+      "Philippe & Flore",
+      "Philippe & Florencia",
+      "Joshua & Maïna"
+    ],
     "summary": {
       "es": "WSDC en Nîmes, la «Roma francesa», a 3 horas en tren desde Barcelona.",
       "en": "WSDC event in Nîmes, the 'French Rome', 3 hours by train from Barcelona."
@@ -125,7 +59,10 @@
       "https://www.avignoncityswing.com/",
       "https://www.thibaultandnicole.com/events/avignon-city-swing/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Rocking Club Avignonnais",
+    "teachersStatus": "confirmed",
+    "teachersNote": "Equipo que aparece en la web de la edición 2027. Se celebra en Nimes (202, rue Nicolas Ledoux)."
   },
   {
     "slug": "swing-in-paris",
@@ -135,22 +72,41 @@
     "country": "Francia",
     "countryCode": "FR",
     "cityId": "paris",
-    "venue": "Le Méridien Paris Arc de Triomphe",
-    "coords": [48.8794, 2.2846],
+    "venue": "Le Méridien Arc de Triomphe, París",
+    "coords": [
+      48.8794,
+      2.2846
+    ],
     "start": "2027-01-22",
     "end": "2027-01-24",
     "dateStatus": "confirmed",
     "dateNote": "La WSDC lo lista hasta el 25 de enero.",
     "wsdc": "trial",
     "size": "mediano",
-    "tags": ["hotel", "París", "invierno"],
+    "tags": [
+      "hotel",
+      "París",
+      "invierno"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Full Pass", "value": "160 € early bird (workshops + fiestas + competiciones)" },
-      { "label": "Social Pass", "value": "150 € early (workshops + fiestas, sin competir)" },
-      { "label": "Party Pass", "value": "120 € early (3 noches + acceso a competiciones)" },
-      { "label": "Overseas Full Pass", "value": "130 € (residentes fuera de la UE)" }
+      {
+        "label": "Full Pass",
+        "value": "160 € early bird (workshops + fiestas + competiciones)"
+      },
+      {
+        "label": "Social Pass",
+        "value": "150 € early (workshops + fiestas, sin competir)"
+      },
+      {
+        "label": "Party Pass",
+        "value": "120 € early (3 noches + acceso a competiciones)"
+      },
+      {
+        "label": "Overseas Full Pass",
+        "value": "130 € (residentes fuera de la UE)"
+      }
     ],
     "priceYear": "2027",
     "priceRefEUR": 160,
@@ -171,7 +127,19 @@
       "https://swing-in-paris.com/en",
       "https://ouvibrer.fr/agenda/225483"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "teachers": [
+      "Thibault & Nicole",
+      "KP & Bryn",
+      "Brandi",
+      "Olivier & Virginie",
+      "Kyle & Melodie",
+      "Joel & Chantelle",
+      "Kevin & Natalyia",
+      "Phil & Flore"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "«Ocho coaches confirmados por ahora», según la web oficial."
   },
   {
     "slug": "paris-swing-classic",
@@ -181,21 +149,37 @@
     "country": "Francia",
     "countryCode": "FR",
     "cityId": "paris",
-    "venue": "Le Méridien Paris Arc de Triomphe (≈ 2.000 m² de pista)",
-    "coords": [48.8794, 2.2846],
+    "venue": "Le Méridien Paris Arc de Triomphe",
+    "coords": [
+      48.8794,
+      2.2846
+    ],
     "start": "2027-02-25",
     "end": "2027-02-28",
     "dateStatus": "confirmed",
     "dateNote": "Algunos listados lo alargan hasta el 1 de marzo.",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["hotel", "París", "nivel alto"],
+    "tags": [
+      "hotel",
+      "París",
+      "nivel alto"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Full Pass", "value": "170 € (tarifa super bird)" },
-      { "label": "Party Pass", "value": "130 €" },
-      { "label": "All-Star / Junior / Overseas", "value": "−50 %" }
+      {
+        "label": "Full Pass",
+        "value": "170 € (tarifa super bird)"
+      },
+      {
+        "label": "Party Pass",
+        "value": "130 €"
+      },
+      {
+        "label": "All-Star / Junior / Overseas",
+        "value": "−50 %"
+      }
     ],
     "priceYear": "2027",
     "priceRefEUR": 170,
@@ -210,13 +194,27 @@
       "Habitaciones premium con descuento para asistentes.",
       "Descuentos del 50 % para All-Stars, juniors y overseas."
     ],
-    "levanteTip": "Desde Alicante hay vuelos directos a París casi a diario. Reserva el super bird en cuanto abra: las tarifas suben rápido.",
+    "levanteTip": "Reserva el super bird en cuanto abra: las tarifas suben rápido.",
     "access": "Metro Porte Maillot (línea 1) y RER C/E.",
     "sources": [
       "https://parisswingclassic.com/",
-      "https://thedanceatlas.com/events/paris-swing-classic-2027-wsdc-registry-event/123267"
+      "https://thedanceatlas.com/events/paris-swing-classic-2027-wsdc-registry-event/123267",
+      "https://danceapp.net/it/events/174/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "teachers": [
+      "Jakub Jakoubek & Emeline Rochefeuille",
+      "Thibault & Nicole Ramirez",
+      "Sean & Alyssa McKeever",
+      "KP Rutland & Bryn Anderson",
+      "Kevin & Nataliya Kane",
+      "Igor Pitangui & Fernanda Dubiel",
+      "Joshua Schubert & Maina Vila Cobarsi",
+      "Daniel Pavlov & Lauren Jones",
+      "Bret & Joelle Navarre"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "Nueve parejas anunciadas en la ficha oficial de la edición 2027 en DanceApp."
   },
   {
     "slug": "west-in-lyon",
@@ -227,21 +225,40 @@
     "countryCode": "FR",
     "cityId": "lyon",
     "venue": "Lyon (sede en la web oficial)",
-    "coords": [45.764, 4.8357],
+    "coords": [
+      45.764,
+      4.8357
+    ],
     "start": "2027-03-18",
     "end": "2027-03-21",
     "dateStatus": "confirmed",
     "dateNote": "La WSDC lo lista hasta el 22 de marzo.",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["gastronomía", "shows", "routines"],
+    "tags": [
+      "gastronomía",
+      "shows",
+      "routines"
+    ],
     "beginner": 3,
     "costLevel": 2,
     "prices": [
-      { "label": "Full Pass (2026)", "value": "170 € (desde 1 dic.) · 180 € (desde 2 feb.) · 200 € en puerta" },
-      { "label": "Event Pass (2026)", "value": "140 € online · 150 € en puerta (fiestas + competir, sin workshops)" },
-      { "label": "Foreign Pass (2026)", "value": "150 € full / 90 € event (países no fronterizos con Francia; España es fronteriza)" },
-      { "label": "Strictly / Routine", "value": "30–40 € / 60–80 € por inscripción" }
+      {
+        "label": "Full Pass (2026)",
+        "value": "170 € (desde 1 dic.) · 180 € (desde 2 feb.) · 200 € en puerta"
+      },
+      {
+        "label": "Event Pass (2026)",
+        "value": "140 € online · 150 € en puerta (fiestas + competir, sin workshops)"
+      },
+      {
+        "label": "Foreign Pass (2026)",
+        "value": "150 € full / 90 € event (países no fronterizos con Francia; España es fronteriza)"
+      },
+      {
+        "label": "Strictly / Routine",
+        "value": "30–40 € / 60–80 € por inscripción"
+      }
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 180,
@@ -274,23 +291,33 @@
     "countryCode": "FR",
     "cityId": "nantes",
     "venue": "Sure Hotel by Best Western Nantes Beaujoire, 27 Rue du Chemin Rouge",
-    "coords": [47.2558, -1.5209],
+    "coords": [
+      47.2558,
+      -1.5209
+    ],
     "start": "2027-04-16",
     "end": "2027-04-18",
-    "dateStatus": "tentative",
-    "dateNote": "Facebook indica que empieza el 16 de abril de 2027; otro listado da del 15 al 18 «por confirmar».",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas publicadas en la web oficial (16–18 de abril de 2027).",
     "wsdc": "registry",
     "size": "boutique",
-    "tags": ["regional", "hotel", "Atlántico"],
+    "tags": [
+      "regional",
+      "hotel",
+      "Atlántico"
+    ],
     "beginner": 4,
     "costLevel": 1,
     "prices": [
-      { "label": "Full Pass (2025)", "value": "Desde 120 €" }
+      {
+        "label": "Full Pass (2025)",
+        "value": "Desde 120 €"
+      }
     ],
     "priceYear": "2025 (referencia)",
     "priceRefEUR": 120,
     "priceNote": "La edición 2025 no tuvo competiciones WSDC (hubo Jack & Jill no oficial). Comprueba el formato de 2027.",
-    "website": "https://www.facebook.com/p/Page-Westy-Nantes-61553121058244/",
+    "website": "https://www.westynantes.com/",
     "summary": {
       "es": "Evento regional asequible en Nantes, con la técnica de la escuela francesa.",
       "en": "Affordable regional event in Nantes, showcasing French technique."
@@ -305,9 +332,10 @@
     "access": "Tranvía línea 1 (Beaujoire) desde el centro. Desde el aeropuerto, navette al centro y tranvía.",
     "sources": [
       "https://www.yourdancebuddy.com/events/westy-nantes-2027",
-      "https://www.danceplace.com/index/no/14610/Westy+Nantes-2025-Nantes-France-West+Coast+Swing+Dance+event"
+      "https://www.danceplace.com/index/no/14610/Westy+Nantes-2025-Nantes-France-West+Coast+Swing+Dance+event",
+      "https://www.westynantes.com/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
   },
   {
     "slug": "french-open-wcs",
@@ -318,18 +346,29 @@
     "countryCode": "FR",
     "cityId": "paris",
     "venue": "París (sede en la web oficial)",
-    "coords": [48.8566, 2.3522],
+    "coords": [
+      48.8566,
+      2.3522
+    ],
     "start": "2027-05-05",
     "end": "2027-05-10",
-    "dateStatus": "tentative",
-    "dateNote": "La WSDC lo lista del 5 al 10 de mayo y Westie Hub del 7 al 9: los días centrales del evento serían del 7 al 9.",
+    "dateStatus": "confirmed",
+    "dateNote": "La WSDC lo lista del 5 al 10 de mayo de 2027 (incluye días de intensivos); la web oficial aún no muestra la edición 2027.",
     "wsdc": "registry",
     "size": "masivo",
-    "tags": ["nivel élite", "routines", "intensivos", "París"],
+    "tags": [
+      "nivel élite",
+      "routines",
+      "intensivos",
+      "París"
+    ],
     "beginner": 2,
     "costLevel": 3,
     "prices": [
-      { "label": "Pases", "value": "Desconocido. Tiene un «Grand Pass» con días extra de formación intensiva." }
+      {
+        "label": "Pases",
+        "value": "Desconocido. Tiene un «Grand Pass» con días extra de formación intensiva."
+      }
     ],
     "priceYear": "—",
     "website": "https://westiehub.dance/events/french-open-2027",
@@ -349,7 +388,7 @@
       "https://worldsdc.com/events-/?country=FRA",
       "https://westiehub.dance/events/french-open-2027"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
   },
   {
     "slug": "med-in-swing",
@@ -360,22 +399,32 @@
     "countryCode": "FR",
     "cityId": "toulon",
     "venue": "The Mediterranean Hall, Toulon (recinto en un camping)",
-    "coords": [43.1242, 5.928],
+    "coords": [
+      43.1242,
+      5.928
+    ],
     "start": "2027-05-14",
     "end": "2027-05-17",
-    "dateStatus": "tentative",
-    "dateNote": "La tabla de la WSDC indica del 14 al 17 de mayo, pero su texto menciona del 25 al 28 de junio. La edición 2026 fue del 7 al 10 de mayo.",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas publicadas en la web oficial (14–17 de mayo de 2027), que coinciden con la WSDC.",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["Costa Azul", "vacaciones", "camping", "niveles sociales"],
+    "tags": [
+      "Costa Azul",
+      "vacaciones",
+      "camping",
+      "niveles sociales"
+    ],
     "beginner": 4,
     "costLevel": 2,
     "prices": [
-      { "label": "Pases", "value": "Desconocido" }
+      {
+        "label": "Pases",
+        "value": "Desconocido"
+      }
     ],
     "priceYear": "—",
-    "website": "https://www.facebook.com/MedInSwing/",
-    "teachers": ["Organizan Bret & Joëlle Navarre"],
+    "website": "https://www.medinswing.rocks/",
     "summary": {
       "es": "Festival internacional en la Costa Azul, organizado por Bret & Joëlle Navarre, con niveles WSDC y niveles sociales.",
       "en": "International festival on the French Riviera by Bret & Joëlle Navarre, with WSDC and social levels."
@@ -390,9 +439,10 @@
     "access": "Desde la estación de Toulon, taxi. Lo más cómodo es el coche.",
     "sources": [
       "https://worldsdc.com/events-/?country=FRA",
-      "https://www.yourdancebuddy.com/events/med-in-swing-2026"
+      "https://www.yourdancebuddy.com/events/med-in-swing-2026",
+      "https://www.medinswing.rocks/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
   },
   {
     "slug": "french-connection-wcs",
@@ -402,20 +452,34 @@
     "country": "Francia",
     "countryCode": "FR",
     "cityId": "annecy",
-    "venue": "Centre des Congrès de l'Impérial Palace, Annecy",
-    "coords": [45.9031, 6.1449],
+    "venue": "L'Impérial Palace, Annecy",
+    "coords": [
+      45.9031,
+      6.1449
+    ],
     "start": "2027-06-25",
     "end": "2027-06-28",
     "dateStatus": "confirmed",
     "dateNote": "Fechas según la WSDC y Oazis. Conviene confirmarlas en la web oficial.",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["lago", "Alpes", "premium", "experiencia"],
+    "tags": [
+      "lago",
+      "Alpes",
+      "premium",
+      "experiencia"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Pass (2026)", "value": "190 € (leader o follower)" },
-      { "label": "Fiestas + competición (2026)", "value": "140 €" }
+      {
+        "label": "Pass (2026)",
+        "value": "190 € (leader o follower)"
+      },
+      {
+        "label": "Fiestas + competición (2026)",
+        "value": "140 €"
+      }
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 190,
@@ -431,14 +495,97 @@
       "A 45 min de Ginebra, con vuelos directos desde casi toda España.",
       "Ambiente premium."
     ],
-    "levanteTip": "Desde Alicante o Valencia hay vuelos directos a Ginebra (easyJet). Alárgalo un día para bañarte en el lago o subir a Chamonix.",
+    "levanteTip": "Alárgalo un día para bañarte en el lago o subir a Chamonix.",
     "access": "Shuttle o coche desde Ginebra (≈ 45 min). A 10 min de la estación de Annecy.",
     "sources": [
       "https://en.frenchconnectionwcs.com/hotel",
       "https://www.helloasso.com/associations/french-connection/evenements/fcwcs2026",
       "https://oazis.app/en/event/french-connection-wcs"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "French Connection WCS"
+  },
+  {
+    "slug": "sea-sun-swing",
+    "name": "Sea Sun & Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Francia",
+    "countryCode": "FR",
+    "cityId": "cap-dagde",
+    "coords": [
+      43.2802,
+      3.505
+    ],
+    "start": "2027-07-23",
+    "end": "2027-07-26",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "venue": "Palais des Congrès Cap d'Agde Méditerranée",
+    "dateNote": "Fechas según la WSDC (que lo sitúa en Montpellier); la web oficial indica la sede de Cap d'Agde.",
+    "teachers": [
+      "Bret & Joëlle",
+      "Arnaud & Marina",
+      "Philippe & Florencia",
+      "Guillaume & Barbara",
+      "Keerigan & Mia",
+      "Pareja sorpresa"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "«Nos artistes 2027», según la web oficial.",
+    "website": "https://seasunswing.fr/",
+    "summary": {
+      "es": "WSDC Registry junto al Mediterráneo; en 2027 pasa de 7 a 4 días.",
+      "en": "WSDC Registry event by the Mediterranean; in 2027 it shrinks from 7 to 4 days."
+    },
+    "sources": [
+      "https://seasunswing.fr/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "rolling-swing",
+    "name": "Rolling Swing",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Francia",
+    "countryCode": "FR",
+    "cityId": "lyon",
+    "coords": [
+      45.7239,
+      4.9147
+    ],
+    "start": "2027-08-26",
+    "end": "2027-08-30",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "27–31 ago 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing en Bron (Lyon).",
+      "en": "West Coast Swing event in Bron (Lyon)."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "global-grand-prix",
@@ -449,18 +596,28 @@
     "countryCode": "FR",
     "cityId": "paris",
     "venue": "Hilton Paris Charles de Gaulle Airport",
-    "coords": [49.0003, 2.5708],
+    "coords": [
+      49.0003,
+      2.5708
+    ],
     "start": "2027-09-17",
     "end": "2027-09-19",
     "dateStatus": "tentative",
-    "dateNote": "La edición 2026 fue del 18 al 20 de septiembre. Fechas de 2027 sin publicar.",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
     "wsdc": "trial",
     "size": "mediano",
-    "tags": ["campeonato", "aeropuerto", "hotel"],
+    "tags": [
+      "campeonato",
+      "aeropuerto",
+      "hotel"
+    ],
     "beginner": 2,
     "costLevel": 3,
     "prices": [
-      { "label": "Pases", "value": "Desconocido" }
+      {
+        "label": "Pases",
+        "value": "Desconocido"
+      }
     ],
     "priceYear": "—",
     "website": "https://www.globalgrandprixwcs.com/",
@@ -479,6 +636,137 @@
       "https://www.globalgrandprixwcs.com/",
       "https://www.yourdancebuddy.com/events/global-grand-prix-west-coast-swing-championships-2026"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "prevEdition": "18–20 sep 2026",
+    "organizer": "Igor Pitangui (dirección) y Antoine Piedfert (codirección)",
+    "teachers": [
+      "Jaden & Mackenzie",
+      "João & Savana",
+      "Kevin & Nataliya",
+      "Zac & Maddy",
+      "Olivier & Virginie",
+      "Lionel & Amandine",
+      "Joshua & Maina",
+      "Kyle & Melodie",
+      "Allan & Alex",
+      "Philipp & Ekaterina",
+      "Raphael & Charline",
+      "Igor & Fernanda"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Pro line-up de la edición 2026."
+  },
+  {
+    "slug": "westie-pink-city",
+    "name": "Westie Pink City",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Francia",
+    "countryCode": "FR",
+    "cityId": "toulouse",
+    "venue": "NH Toulouse Airport ****, Blagnac",
+    "coords": [
+      43.6455,
+      1.3745
+    ],
+    "start": "2027-11-11",
+    "end": "2027-11-14",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "hotel",
+      "aeropuerto",
+      "sur de Francia"
+    ],
+    "beginner": 4,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Pases",
+        "value": "Desconocido: consulta la web oficial"
+      }
+    ],
+    "priceYear": "2026",
+    "website": "https://www.westiepinkcity.fr/",
+    "summary": {
+      "es": "El WSDC del suroeste francés en un hotel junto al aeropuerto de Toulouse: workshops por niveles, J&J y Strictly.",
+      "en": "South-west France's WSDC event at a Toulouse airport hotel: leveled workshops, J&J and Strictly."
+    },
+    "description": "Westie Pink City se presenta como el primer evento del suroeste francés en un hotel de cuatro estrellas. El programa incluye 5 horas de workshops por niveles, 2 tasters, competiciones Jack & Jill y Strictly con puntos WSDC, y sociales cada noche.",
+    "highlights": [
+      "5 h de workshops por niveles y 2 tasters.",
+      "Jack & Jill y Strictly oficiales.",
+      "Hotel a 5 minutos del aeropuerto.",
+      "Barcelona a menos de 4 horas en coche."
+    ],
+    "levanteTip": "Desde Barcelona merece la pena en coche compartido.",
+    "access": "Shuttle o taxi desde el aeropuerto de Toulouse-Blagnac (≈ 5–10 min). Tranvía T2 al centro.",
+    "sources": [
+      "https://www.westiepinkcity.fr/",
+      "https://www.westiepinkcity.fr/planning-schedule",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01",
+    "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC; la web del evento aún muestra la edición 2026 (6–8 nov)."
+  },
+  {
+    "slug": "westies-angels",
+    "name": "Westie's Angels",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Francia",
+    "countryCode": "FR",
+    "cityId": "lyon",
+    "venue": "Hotel Logis Est, Saint-Maurice-de-Beynost (Lyon)",
+    "coords": [
+      45.8253,
+      5.0006
+    ],
+    "start": "2027-11-11",
+    "end": "2027-11-14",
+    "dateStatus": "confirmed",
+    "wsdc": "registry",
+    "size": "boutique",
+    "tags": [
+      "solo styling",
+      "técnica",
+      "hotel"
+    ],
+    "beginner": 3,
+    "costLevel": 2,
+    "prices": [
+      {
+        "label": "Pases",
+        "value": "Desconocido: consulta frenchywesty.com"
+      },
+      {
+        "label": "Hotel",
+        "value": "Tarifa especial del evento del 12 al 15 de noviembre (ver web)"
+      }
+    ],
+    "priceYear": "2026",
+    "website": "https://www.frenchywesty.com/westiesangels",
+    "summary": {
+      "es": "Fin de semana WSDC centrado en el estilo individual (solo styling), con intensivo de musicalidad.",
+      "en": "WSDC weekend focused on solo styling, with a musicality intensive."
+    },
+    "description": "Westie's Angels es un evento WSDC con identidad propia: todo gira en torno al solo styling y la expresión individual. Hay competiciones para ponerte a prueba y workshops con profesores invitados, y un intensivo de musicalidad con Olivier & Virginie exclusivo para los participantes.",
+    "highlights": [
+      "Foco en solo styling y expresión personal.",
+      "Intensivo de musicalidad exclusivo.",
+      "Formato boutique, cerca de Lyon."
+    ],
+    "levanteTip": "Si ya llevas un año o más bailando y quieres pulir tu estilo, es una joya. Para un primer evento hay opciones más sencillas.",
+    "access": "A ≈ 20 min del centro de Lyon y ≈ 20 min del aeropuerto Saint-Exupéry. Lo más cómodo es el coche.",
+    "sources": [
+      "https://westiehub.dance/events/westies-angels-2026",
+      "https://www.frenchywesty.com/westiesangels",
+      "https://www.frenchywesty.com/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01",
+    "dateNote": "Fechas de la web de Frenchy Westy. La WSDC lo lista del 10 al 15 de noviembre (incluye días extra).",
+    "organizer": "Frenchy Westy"
   }
 ]

@@ -30,9 +30,7 @@
     "train": "Estación de Pontevedra (≈ 25 min en taxi o bus a Sanxenxo).",
     "fromSpain": {
       "madrid": "AVE/Alvia Madrid–Pontevedra (≈ 4 h) o vuelo a Vigo/Santiago (≈ 1 h 10 min).",
-      "barcelona": "Vuelo directo a Santiago o Vigo (≈ 1 h 40 min).",
-      "valencia": "Vuelo a Santiago (directo según temporada) o tren vía Madrid (≈ 6–7 h).",
-      "alicante": "Vuelo a Santiago (directo según temporada) o con escala en Madrid. En tren, vía Madrid (≈ 7 h)."
+      "barcelona": "Vuelo directo a Santiago o Vigo (≈ 1 h 40 min)."
     }
   },
   "madrid": {
@@ -61,9 +59,7 @@
     "train": "Atocha y Chamartín (AVE, Ouigo, Iryo) conectan con casi toda España.",
     "fromSpain": {
       "madrid": "Estás en casa: metro o Cercanías hasta la sede.",
-      "barcelona": "AVE/Ouigo/Iryo (≈ 2 h 30 min) o puente aéreo (≈ 1 h 15 min).",
-      "valencia": "Alta velocidad (≈ 1 h 50 min). Opción más cómoda y barata.",
-      "alicante": "Alta velocidad (≈ 2 h 15 min). Con Ouigo o Iryo hay billetes muy baratos si compras pronto."
+      "barcelona": "AVE/Ouigo/Iryo (≈ 2 h 30 min) o puente aéreo (≈ 1 h 15 min)."
     }
   },
   "santa-susanna": {
@@ -97,9 +93,7 @@
     "train": "Rodalies R1 desde Barcelona (Plaça de Catalunya o Arc de Triomf) hasta Santa Susanna (≈ 1 h 15 min).",
     "fromSpain": {
       "madrid": "AVE a Barcelona-Sants (≈ 2 h 30 min) y Rodalies R1. O vuelo a BCN.",
-      "barcelona": "Rodalies R1 directo (≈ 1 h 15 min) o coche por la C-32.",
-      "valencia": "Euromed/Intercity a Barcelona (≈ 3 h) y R1. En coche, ≈ 4 h por la AP-7.",
-      "alicante": "Euromed a Barcelona (≈ 4 h 30 min–5 h) y R1, o vuelo ALC–BCN (≈ 1 h 10 min)."
+      "barcelona": "Rodalies R1 directo (≈ 1 h 15 min) o coche por la C-32."
     }
   },
   "lisboa": {
@@ -129,9 +123,7 @@
     "train": "Lisboa no tiene tren directo con España: lo práctico es volar o ir en coche.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 1 h 15 min) o coche (≈ 6 h).",
-      "barcelona": "Vuelo directo (≈ 2 h).",
-      "valencia": "Vuelo directo (habitual con TAP/Ryanair, ≈ 1 h 45 min).",
-      "alicante": "Vuelo directo según temporada o con escala en Madrid. En coche, ≈ 8 h."
+      "barcelona": "Vuelo directo (≈ 2 h)."
     }
   },
   "toulouse": {
@@ -160,9 +152,7 @@
     "train": "Estación Matabiau, con conexiones a Barcelona vía Narbona.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 1 h 20 min) según temporada, o con escala.",
-      "barcelona": "Tren vía Narbona (≈ 3 h 30 min–4 h), coche (≈ 4 h) o vuelo.",
-      "valencia": "Coche (≈ 7 h) o vuelo con escala.",
-      "alicante": "Vuelo con escala (Madrid/Barcelona) o coche (≈ 8 h 30 min)."
+      "barcelona": "Tren vía Narbona (≈ 3 h 30 min–4 h), coche (≈ 4 h) o vuelo."
     }
   },
   "lyon": {
@@ -191,9 +181,7 @@
     "train": "Part-Dieu: TGV directo a Barcelona (≈ 5 h) y París (≈ 2 h).",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 1 h 50 min).",
-      "barcelona": "TGV directo (≈ 5 h) o vuelo directo (≈ 1 h 15 min).",
-      "valencia": "Vuelo con escala o tren vía Barcelona.",
-      "alicante": "Vuelo directo según temporada, o con escala."
+      "barcelona": "TGV directo (≈ 5 h) o vuelo directo (≈ 1 h 15 min)."
     }
   },
   "nimes": {
@@ -232,9 +220,7 @@
     "train": "Nîmes y Nîmes-Pont du Gard: TGV/AVE directo con Barcelona (≈ 3 h).",
     "fromSpain": {
       "madrid": "AVE Madrid–Barcelona y tren a Nîmes (≈ 6 h 30 min en total), o vuelo a Marsella/Montpellier.",
-      "barcelona": "Tren directo (≈ 3 h) o coche (≈ 3 h 30 min).",
-      "valencia": "Coche (≈ 6 h 30 min) o tren vía Barcelona.",
-      "alicante": "Tren vía Barcelona o vuelo a Marsella con escala."
+      "barcelona": "Tren directo (≈ 3 h) o coche (≈ 3 h 30 min)."
     }
   },
   "paris": {
@@ -274,9 +260,7 @@
     "train": "Gare de Lyon: TGV directo a Barcelona (≈ 6 h 30 min).",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h). Muchas frecuencias diarias.",
-      "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min).",
-      "valencia": "Vuelo directo (≈ 2 h).",
-      "alicante": "Vuelo directo a CDG, Orly o Beauvais (≈ 2 h 10 min)."
+      "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
     }
   },
   "nantes": {
@@ -305,9 +289,7 @@
     "train": "Gare de Nantes: TGV a París en ≈ 2 h.",
     "fromSpain": {
       "madrid": "Vuelo directo según temporada (≈ 1 h 40 min) o vía París.",
-      "barcelona": "Vuelo directo (≈ 1 h 40 min).",
-      "valencia": "Vuelo con escala o vía París.",
-      "alicante": "Vuelo con escala, o vuelo a París y TGV."
+      "barcelona": "Vuelo directo (≈ 1 h 40 min)."
     }
   },
   "toulon": {
@@ -346,9 +328,7 @@
     "train": "Estación de Toulon: TER/TGV desde Marsella (≈ 45 min).",
     "fromSpain": {
       "madrid": "Vuelo a Marsella (≈ 1 h 50 min) y tren a Toulon.",
-      "barcelona": "Tren vía Marsella (≈ 5 h) o vuelo a Marsella.",
-      "valencia": "Vuelo a Marsella con escala o coche (≈ 8 h).",
-      "alicante": "Vuelo a Marsella con escala, o tren vía Barcelona."
+      "barcelona": "Tren vía Marsella (≈ 5 h) o vuelo a Marsella."
     }
   },
   "annecy": {
@@ -382,9 +362,7 @@
     "train": "Gare d'Annecy, a ≈ 10 min de la sede.",
     "fromSpain": {
       "madrid": "Vuelo directo a Ginebra (≈ 2 h).",
-      "barcelona": "Vuelo directo a Ginebra (≈ 1 h 30 min).",
-      "valencia": "Vuelo directo a Ginebra (habitual con easyJet).",
-      "alicante": "Vuelo directo a Ginebra (habitual con easyJet, ≈ 2 h)."
+      "barcelona": "Vuelo directo a Ginebra (≈ 1 h 30 min)."
     }
   },
   "londres": {
@@ -423,9 +401,7 @@
     "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
     "fromSpain": {
       "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-      "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min).",
-      "valencia": "Vuelo directo a Heathrow, Gatwick o Stansted.",
-      "alicante": "Muchísimos vuelos directos (Heathrow, Gatwick, Stansted, Luton), ≈ 2 h 30 min. Recuerda: para el Reino Unido necesitas pasaporte (el DNI no sirve) y la autorización electrónica ETA."
+      "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
     }
   },
   "edimburgo": {
@@ -454,9 +430,7 @@
     "train": "Waverley: trenes a Londres en ≈ 4 h 30 min.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 40 min).",
-      "barcelona": "Vuelo directo (≈ 2 h 30 min).",
-      "valencia": "Vuelo directo según temporada, o vía Londres.",
-      "alicante": "Vuelo directo (habitual con Ryanair/Jet2, ≈ 3 h). Recuerda: para el Reino Unido necesitas pasaporte (el DNI no sirve) y la autorización electrónica ETA."
+      "barcelona": "Vuelo directo (≈ 2 h 30 min)."
     }
   },
   "dundalk": {
@@ -490,9 +464,7 @@
     "train": "Estación de Dundalk: línea Enterprise Dublín–Belfast.",
     "fromSpain": {
       "madrid": "Vuelo directo a Dublín (≈ 2 h 30 min).",
-      "barcelona": "Vuelo directo a Dublín (≈ 2 h 30 min).",
-      "valencia": "Vuelo directo a Dublín (habitual).",
-      "alicante": "Vuelo directo a Dublín (muy habitual, ≈ 2 h 50 min)."
+      "barcelona": "Vuelo directo a Dublín (≈ 2 h 30 min)."
     }
   },
   "manchester": {
@@ -521,9 +493,7 @@
     "train": "Manchester Piccadilly: trenes a Londres en ≈ 2 h 10 min.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 30 min).",
-      "barcelona": "Vuelo directo (≈ 2 h 20 min).",
-      "valencia": "Vuelo directo (habitual).",
-      "alicante": "Vuelo directo (muy habitual, ≈ 2 h 40 min). Recuerda: para el Reino Unido necesitas pasaporte (el DNI no sirve) y la autorización electrónica ETA."
+      "barcelona": "Vuelo directo (≈ 2 h 20 min)."
     }
   },
   "newcastle": {
@@ -552,9 +522,7 @@
     "train": "Newcastle Central: trenes a Londres (≈ 3 h) y Edimburgo (≈ 1 h 30 min).",
     "fromSpain": {
       "madrid": "Vuelo con escala (Londres/Ámsterdam) o vuelo a Edimburgo y tren.",
-      "barcelona": "Vuelo directo según temporada o con escala.",
-      "valencia": "Vuelo con escala.",
-      "alicante": "Vuelo directo habitual (Jet2/Ryanair, ≈ 3 h). Recuerda: para el Reino Unido necesitas pasaporte (el DNI no sirve) y la autorización electrónica ETA."
+      "barcelona": "Vuelo directo según temporada o con escala."
     }
   },
   "augsburgo": {
@@ -588,9 +556,7 @@
     "train": "Augsburg Hbf: trenes a Múnich cada pocos minutos (≈ 30–45 min).",
     "fromSpain": {
       "madrid": "Vuelo directo a Múnich (≈ 2 h 40 min) y tren.",
-      "barcelona": "Vuelo directo a Múnich o Memmingen (≈ 2 h).",
-      "valencia": "Vuelo directo a Múnich (habitual con Lufthansa) o Memmingen.",
-      "alicante": "Vuelo directo a Múnich o Memmingen según temporada."
+      "barcelona": "Vuelo directo a Múnich o Memmingen (≈ 2 h)."
     }
   },
   "munich": {
@@ -619,9 +585,7 @@
     "train": "München Hbf, conectada con toda Alemania y Austria.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 40 min).",
-      "barcelona": "Vuelo directo (≈ 2 h).",
-      "valencia": "Vuelo directo (habitual).",
-      "alicante": "Vuelo directo según temporada."
+      "barcelona": "Vuelo directo (≈ 2 h)."
     }
   },
   "berlin": {
@@ -651,9 +615,7 @@
     "train": "Berlin Hbf, con conexiones a toda Europa central.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 3 h).",
-      "barcelona": "Vuelo directo (≈ 2 h 40 min).",
-      "valencia": "Vuelo directo (habitual).",
-      "alicante": "Vuelo directo (habitual con Ryanair/easyJet)."
+      "barcelona": "Vuelo directo (≈ 2 h 40 min)."
     }
   },
   "wels": {
@@ -697,9 +659,7 @@
     "train": "Wels Hbf: está en la línea principal Viena–Salzburgo.",
     "fromSpain": {
       "madrid": "Vuelo directo a Viena o Múnich y tren.",
-      "barcelona": "Vuelo directo a Viena, Múnich o Salzburgo y tren.",
-      "valencia": "Vuelo a Viena o Múnich (directo o con escala) y tren.",
-      "alicante": "Vuelo a Viena, Múnich o Memmingen según temporada y tren."
+      "barcelona": "Vuelo directo a Viena, Múnich o Salzburgo y tren."
     }
   },
   "zurich": {
@@ -733,9 +693,7 @@
     "train": "Zürich HB: red ferroviaria suiza, puntual y cara.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 20 min).",
-      "barcelona": "Vuelo directo (≈ 1 h 50 min).",
-      "valencia": "Vuelo directo (habitual con Swiss).",
-      "alicante": "Vuelo directo según temporada, o a Basilea (easyJet) y tren."
+      "barcelona": "Vuelo directo (≈ 1 h 50 min)."
     }
   },
   "rust": {
@@ -774,9 +732,7 @@
     "train": "Estación Ringsheim/Europa-Park, con shuttle al parque.",
     "fromSpain": {
       "madrid": "Vuelo directo a Basilea (easyJet) y coche o shuttle.",
-      "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min).",
-      "valencia": "Vuelo directo a Basilea (habitual con easyJet).",
-      "alicante": "Vuelo directo a Basilea (habitual con easyJet)."
+      "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min)."
     }
   },
   "friburgo": {
@@ -805,9 +761,7 @@
     "train": "Freiburg Hbf, en la línea Basilea–Frankfurt.",
     "fromSpain": {
       "madrid": "Vuelo directo a Basilea (easyJet) y bus.",
-      "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min).",
-      "valencia": "Vuelo directo a Basilea (habitual).",
-      "alicante": "Vuelo directo a Basilea (habitual con easyJet)."
+      "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min)."
     }
   },
   "varsovia": {
@@ -841,9 +795,7 @@
     "train": "Warszawa Centralna.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 3 h 30 min).",
-      "barcelona": "Vuelo directo (≈ 3 h).",
-      "valencia": "Vuelo directo según temporada o con escala.",
-      "alicante": "Vuelo directo a Chopin o Modlin (habitual con Ryanair/Wizz Air)."
+      "barcelona": "Vuelo directo (≈ 3 h)."
     }
   },
   "budapest": {
@@ -873,9 +825,7 @@
     "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 3 h 15 min).",
-      "barcelona": "Vuelo directo (≈ 2 h 40 min).",
-      "valencia": "Vuelo directo (habitual con Wizz Air/Ryanair).",
-      "alicante": "Vuelo directo (habitual con Wizz Air/Ryanair, ≈ 3 h)."
+      "barcelona": "Vuelo directo (≈ 2 h 40 min)."
     }
   },
   "cracovia": {
@@ -910,9 +860,7 @@
     "train": "Kraków Główny.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 3 h 30 min).",
-      "barcelona": "Vuelo directo (≈ 2 h 50 min).",
-      "valencia": "Vuelo directo según temporada o con escala.",
-      "alicante": "Vuelo directo (habitual con Ryanair, ≈ 3 h 15 min)."
+      "barcelona": "Vuelo directo (≈ 2 h 50 min)."
     }
   },
   "praga": {
@@ -941,9 +889,7 @@
     "train": "Praha hlavní nádraží.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 3 h).",
-      "barcelona": "Vuelo directo (≈ 2 h 30 min).",
-      "valencia": "Vuelo directo según temporada o con escala.",
-      "alicante": "Vuelo directo según temporada o con escala."
+      "barcelona": "Vuelo directo (≈ 2 h 30 min)."
     }
   },
   "gdansk": {
@@ -972,9 +918,7 @@
     "train": "Gdańsk Główny, con conexión rápida a Varsovia (≈ 3 h).",
     "fromSpain": {
       "madrid": "Vuelo con escala o directo según temporada.",
-      "barcelona": "Vuelo directo según temporada (Ryanair/Wizz Air).",
-      "valencia": "Vuelo con escala.",
-      "alicante": "Vuelo directo según temporada (Ryanair) o con escala."
+      "barcelona": "Vuelo directo según temporada (Ryanair/Wizz Air)."
     }
   },
   "lieja": {
@@ -1008,9 +952,7 @@
     "train": "Liège-Guillemins: tren de alta velocidad desde Bruselas (≈ 1 h) y París.",
     "fromSpain": {
       "madrid": "Vuelo directo a Bruselas o Charleroi y tren.",
-      "barcelona": "Vuelo directo a Bruselas o Charleroi y tren.",
-      "valencia": "Vuelo directo a Bruselas o Charleroi y tren.",
-      "alicante": "Vuelo directo a Bruselas o Charleroi (habitual) y tren."
+      "barcelona": "Vuelo directo a Bruselas o Charleroi y tren."
     }
   },
   "estocolmo": {
@@ -1039,9 +981,7 @@
     "train": "Stockholm Central.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 4 h).",
-      "barcelona": "Vuelo directo (≈ 3 h 40 min).",
-      "valencia": "Vuelo directo según temporada o con escala.",
-      "alicante": "Vuelo directo (habitual con Norwegian/SAS, ≈ 4 h)."
+      "barcelona": "Vuelo directo (≈ 3 h 40 min)."
     }
   },
   "oslo": {
@@ -1070,9 +1010,7 @@
     "train": "Flytoget: tren del aeropuerto a Oslo centro (≈ 20 min).",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 4 h).",
-      "barcelona": "Vuelo directo (≈ 3 h 30 min).",
-      "valencia": "Vuelo directo según temporada o con escala.",
-      "alicante": "Vuelo directo (habitual con Norwegian, ≈ 4 h)."
+      "barcelona": "Vuelo directo (≈ 3 h 30 min)."
     }
   },
   "leppavirta": {
@@ -1106,9 +1044,7 @@
     "train": "Estación de Kuopio o Varkaus, más un traslado.",
     "fromSpain": {
       "madrid": "Vuelo a Helsinki (≈ 4 h 30 min) y conexión a Kuopio.",
-      "barcelona": "Vuelo a Helsinki y conexión a Kuopio.",
-      "valencia": "Vuelo a Helsinki con escala y conexión.",
-      "alicante": "Vuelo a Helsinki (directo según temporada) y conexión."
+      "barcelona": "Vuelo a Helsinki y conexión a Kuopio."
     }
   },
   "venray": {
@@ -1147,9 +1083,7 @@
     "train": "Estación de Venray, con conexión a Eindhoven y Nimega.",
     "fromSpain": {
       "madrid": "Vuelo directo a Eindhoven o Ámsterdam.",
-      "barcelona": "Vuelo directo a Eindhoven o Ámsterdam.",
-      "valencia": "Vuelo directo a Eindhoven (habitual con Ryanair/Transavia).",
-      "alicante": "Vuelo directo a Eindhoven o Ámsterdam (habitual)."
+      "barcelona": "Vuelo directo a Eindhoven o Ámsterdam."
     }
   },
   "roma": {
@@ -1184,9 +1118,7 @@
     "train": "Roma Termini.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 30 min).",
-      "barcelona": "Vuelo directo (≈ 1 h 50 min).",
-      "valencia": "Vuelo directo (habitual).",
-      "alicante": "Vuelo directo a Fiumicino o Ciampino (habitual con Ryanair)."
+      "barcelona": "Vuelo directo (≈ 1 h 50 min)."
     }
   },
   "helsinki": {
@@ -1215,9 +1147,7 @@
     "train": "Helsinki Central.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 4 h 30 min).",
-      "barcelona": "Vuelo directo (≈ 4 h).",
-      "valencia": "Vuelo con escala o directo según temporada.",
-      "alicante": "Vuelo directo según temporada (Finnair/Norwegian) o con escala."
+      "barcelona": "Vuelo directo (≈ 4 h)."
     }
   },
   "hamar": {
@@ -1246,9 +1176,7 @@
     "train": "Hamar stasjon, con trenes directos desde el aeropuerto de Oslo.",
     "fromSpain": {
       "madrid": "Vuelo directo a Oslo y tren.",
-      "barcelona": "Vuelo directo a Oslo y tren.",
-      "valencia": "Vuelo a Oslo (directo según temporada) y tren.",
-      "alicante": "Vuelo directo a Oslo (habitual con Norwegian) y tren."
+      "barcelona": "Vuelo directo a Oslo y tren."
     }
   },
   "milan": {
@@ -1287,9 +1215,295 @@
     "train": "Milano Centrale.",
     "fromSpain": {
       "madrid": "Vuelo directo (≈ 2 h 15 min).",
-      "barcelona": "Vuelo directo (≈ 1 h 35 min).",
-      "valencia": "Vuelo directo (habitual).",
-      "alicante": "Vuelo directo a Bérgamo o Malpensa (habitual con Ryanair)."
+      "barcelona": "Vuelo directo (≈ 1 h 35 min)."
     }
+  },
+  "colonia": {
+    "name": "Colonia",
+    "region": "Renania del Norte-Westfalia, Alemania",
+    "airports": [
+      {
+        "code": "CGN",
+        "name": "Colonia/Bonn"
+      }
+    ]
+  },
+  "trondheim": {
+    "name": "Trondheim",
+    "region": "Trøndelag, Noruega",
+    "airports": [
+      {
+        "code": "TRD",
+        "name": "Trondheim-Værnes"
+      }
+    ]
+  },
+  "tromso": {
+    "name": "Tromsø",
+    "region": "Troms, Noruega",
+    "airports": [
+      {
+        "code": "TOS",
+        "name": "Tromsø"
+      }
+    ]
+  },
+  "san-petersburgo": {
+    "name": "San Petersburgo",
+    "region": "Rusia",
+    "airports": [
+      {
+        "code": "LED",
+        "name": "San Petersburgo-Púlkovo"
+      }
+    ]
+  },
+  "ufa": {
+    "name": "Ufá",
+    "region": "Baskortostán, Rusia",
+    "airports": [
+      {
+        "code": "UFA",
+        "name": "Ufá"
+      }
+    ]
+  },
+  "liubliana": {
+    "name": "Liubliana",
+    "region": "Eslovenia",
+    "airports": [
+      {
+        "code": "LJU",
+        "name": "Liubliana-Jože Pučnik"
+      }
+    ]
+  },
+  "nuremberg": {
+    "name": "Núremberg",
+    "region": "Baviera, Alemania",
+    "airports": [
+      {
+        "code": "NUE",
+        "name": "Núremberg"
+      }
+    ]
+  },
+  "bonn": {
+    "name": "Bonn",
+    "region": "Renania del Norte-Westfalia, Alemania",
+    "airports": [
+      {
+        "code": "CGN",
+        "name": "Colonia/Bonn"
+      }
+    ]
+  },
+  "dusseldorf": {
+    "name": "Düsseldorf",
+    "region": "Renania del Norte-Westfalia, Alemania",
+    "airports": [
+      {
+        "code": "DUS",
+        "name": "Düsseldorf"
+      }
+    ]
+  },
+  "ludwigsburg": {
+    "name": "Ludwigsburg",
+    "region": "Baden-Wurtemberg, Alemania",
+    "airports": [
+      {
+        "code": "STR",
+        "name": "Stuttgart"
+      }
+    ]
+  },
+  "amsterdam": {
+    "name": "Ámsterdam",
+    "region": "Países Bajos",
+    "airports": [
+      {
+        "code": "AMS",
+        "name": "Ámsterdam-Schiphol"
+      }
+    ]
+  },
+  "bad-hofgastein": {
+    "name": "Bad Hofgastein",
+    "region": "Salzburgo, Austria",
+    "airports": [
+      {
+        "code": "SZG",
+        "name": "Salzburgo"
+      }
+    ]
+  },
+  "ikaalinen": {
+    "name": "Ikaalinen",
+    "region": "Pirkanmaa, Finlandia",
+    "airports": [
+      {
+        "code": "TMP",
+        "name": "Tampere-Pirkkala"
+      }
+    ]
+  },
+  "umea": {
+    "name": "Umeå",
+    "region": "Västerbotten, Suecia",
+    "airports": [
+      {
+        "code": "UME",
+        "name": "Umeå"
+      }
+    ]
+  },
+  "cap-dagde": {
+    "name": "Cap d'Agde",
+    "region": "Occitania, Francia",
+    "airports": [
+      {
+        "code": "MPL",
+        "name": "Montpellier"
+      },
+      {
+        "code": "BZR",
+        "name": "Béziers"
+      }
+    ]
+  },
+  "sofia": {
+    "name": "Sofía",
+    "region": "Bulgaria",
+    "airports": [
+      {
+        "code": "SOF",
+        "name": "Sofía"
+      }
+    ]
+  },
+  "bruselas": {
+    "name": "Bruselas",
+    "region": "Bélgica",
+    "airports": [
+      {
+        "code": "BRU",
+        "name": "Bruselas-Zaventem"
+      },
+      {
+        "code": "CRL",
+        "name": "Charleroi"
+      }
+    ]
+  },
+  "hamburgo": {
+    "name": "Hamburgo",
+    "region": "Alemania",
+    "airports": [
+      {
+        "code": "HAM",
+        "name": "Hamburgo"
+      }
+    ]
+  },
+  "bristol": {
+    "name": "Bristol",
+    "region": "Inglaterra, Reino Unido",
+    "airports": [
+      {
+        "code": "BRS",
+        "name": "Bristol"
+      }
+    ]
+  },
+  "viena": {
+    "name": "Viena",
+    "region": "Austria",
+    "airports": [
+      {
+        "code": "VIE",
+        "name": "Viena-Schwechat"
+      }
+    ]
+  },
+  "karlsruhe": {
+    "name": "Karlsruhe",
+    "region": "Baden-Wurtemberg, Alemania",
+    "airports": [
+      {
+        "code": "FKB",
+        "name": "Karlsruhe/Baden-Baden"
+      }
+    ]
+  },
+  "ostersund": {
+    "name": "Östersund",
+    "region": "Jämtland, Suecia",
+    "airports": [
+      {
+        "code": "OSD",
+        "name": "Åre-Östersund"
+      }
+    ]
+  },
+  "gotemburgo": {
+    "name": "Gotemburgo",
+    "region": "Suecia",
+    "airports": [
+      {
+        "code": "GOT",
+        "name": "Gotemburgo-Landvetter"
+      }
+    ]
+  },
+  "dresde": {
+    "name": "Dresde",
+    "region": "Sajonia, Alemania",
+    "airports": [
+      {
+        "code": "DRS",
+        "name": "Dresde"
+      }
+    ]
+  },
+  "spiesen-elversberg": {
+    "name": "Spiesen-Elversberg",
+    "region": "Sarre, Alemania",
+    "airports": [
+      {
+        "code": "SCN",
+        "name": "Saarbrücken"
+      }
+    ]
+  },
+  "las-palmas": {
+    "name": "Las Palmas de Gran Canaria",
+    "region": "Canarias, España",
+    "airports": [
+      {
+        "code": "LPA",
+        "name": "Gran Canaria"
+      }
+    ]
+  },
+  "ginebra": {
+    "name": "Ginebra",
+    "region": "Suiza",
+    "airports": [
+      {
+        "code": "GVA",
+        "name": "Ginebra"
+      }
+    ]
+  },
+  "tampere": {
+    "name": "Tampere",
+    "region": "Pirkanmaa, Finlandia",
+    "airports": [
+      {
+        "code": "TMP",
+        "name": "Tampere-Pirkkala"
+      }
+    ]
   }
 }

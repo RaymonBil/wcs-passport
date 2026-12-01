@@ -58,6 +58,7 @@ export function WsdcBadge({ festival, className }: { festival: Festival; classNa
   const styles = {
     registry: "border-neon-cyan/40 bg-neon-cyan/10 text-cyan-300",
     trial: "border-violet-400/40 bg-violet-400/10 text-violet-300",
+    listed: "border-sky-400/40 bg-sky-400/10 text-sky-300",
     none: "border-amber-400/40 bg-amber-400/10 text-amber-300",
   };
   return (
@@ -90,7 +91,7 @@ export function StatusBadges({ festival }: { festival: Festival }) {
           {L("Agotado", "Sold out")}
         </span>
       )}
-      {festival.beginner >= 4 && (
+      {(festival.beginner ?? 0) >= 4 && (
         <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
           <Sparkles className="h-3 w-3" />
           {L("Para empezar", "Beginner-friendly")}
@@ -157,7 +158,8 @@ export function MetaLine({ festival }: { festival: Festival }) {
   const { lang } = useLang();
   return (
     <span className="text-sm text-slate-300">
-      {formatRange(festival, lang)} · {festival.country} · <span className="text-slate-400">{costSymbol(festival.costLevel)}</span>
+      {formatRange(festival, lang)} · {festival.country}
+      {festival.costLevel ? <> · <span className="text-slate-400">{costSymbol(festival.costLevel)}</span></> : null}
     </span>
   );
 }

@@ -72,10 +72,10 @@ export function Home() {
             className="font-display text-[2.4rem] font-black uppercase leading-[0.95] tracking-tight sm:text-6xl md:text-7xl"
           >
             <span className="text-neon-gradient animate-gradient-x bg-[length:200%_auto]">West Coast Swing Passport</span>
-            <span className="mt-2 block text-2xl font-extrabold tracking-[0.25em] text-white/90 sm:text-4xl">2026–2027</span>
+            <span className="mt-2 block text-2xl font-extrabold tracking-[0.25em] text-white/90 sm:text-4xl">2027</span>
           </motion.h1>
           <p className="mx-auto mt-5 max-w-xl text-balance text-slate-300 sm:text-lg">
-            {L("La Guía Definitiva del Circuito Europeo: De la Pista Local al Mundo.", "The Ultimate Guide to the European Circuit: From Your Local Floor to the World.")}
+            {L("El calendario de West Coast Swing de España y Europa, de enero a diciembre de 2027.", "The West Coast Swing calendar for Spain and Europe, January to December 2027.")}
           </p>
           <p className="mx-auto mt-5 inline-flex flex-wrap justify-center gap-x-2 rounded-full border border-white/15 bg-white/5 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-slate-200 backdrop-blur sm:text-xs">
             <span>Edición Especial Levante West Coast Swing</span>
@@ -190,7 +190,7 @@ export function Home() {
           </h2>
           <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {next
-              .filter((f) => f.beginner >= 5 || (f.beginner >= 4 && f.costLevel === 1))
+              .filter((f) => (f.beginner ?? 0) >= 5 || ((f.beginner ?? 0) >= 4 && f.costLevel === 1))
               .slice(0, 6)
               .map((f) => (
                 <li key={f.slug}>
@@ -240,7 +240,7 @@ export function Home() {
 
         <footer className="border-t border-white/10 pb-6 pt-6 text-center text-xs text-slate-500">
           <p className="font-display text-sm font-black uppercase tracking-widest text-slate-300">
-            <span className="text-neon-gradient">WCS Passport</span> 26/27
+            <span className="text-neon-gradient">WCS Passport</span> 2027
           </p>
           <p className="mt-2">Levante West Coast Swing · Asociación Cultural LOBAILAO</p>
           <p className="mt-1">

@@ -12,18 +12,13 @@ import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
 
 const ORIGIN_AIRPORT: Record<string, string> = {
-  alicante: "ALC",
-  murcia: "RMU",
-  cartagena: "RMU",
-  torrevieja: "ALC",
-  valencia: "VLC",
   madrid: "MAD",
   barcelona: "BCN",
 };
 
 export function flightsUrl(f: Festival, originId: string) {
   const to = getCity(f).airports[0]?.code ?? f.cityId;
-  const from = ORIGIN_AIRPORT[originId] ?? "ALC";
+  const from = ORIGIN_AIRPORT[originId] ?? "MAD";
   return `https://www.google.com/travel/flights?q=${encodeURIComponent(`Vuelos de ${from} a ${to} el ${f.start}`)}&hl=es`;
 }
 

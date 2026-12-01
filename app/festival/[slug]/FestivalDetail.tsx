@@ -107,7 +107,13 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <div role="note" className="mt-4 flex gap-3 rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm text-amber-100">
           <AlertTriangle className="h-5 w-5 shrink-0 text-amber-300" />
           <p>
-            <strong>{L("Fechas por confirmar. ", "Dates to be confirmed. ")}</strong>
+            <strong>{L("Fechas de 2027 por confirmar. ", "2027 dates to be confirmed. ")}</strong>
+            {f.prevEdition && (
+              <>
+                {L("Edición anterior: ", "Previous edition: ")}
+                <strong>{f.prevEdition}</strong>.{" "}
+              </>
+            )}
             {f.dateNote}
           </p>
         </div>
@@ -137,38 +143,56 @@ export function FestivalDetail({ slug }: { slug: string }) {
       {/* Ficha técnica */}
       <dl className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3">
         <Fact icon={CalendarDays} label={L("Fechas", "Dates")} value={formatRange(f, lang)} />
-        <Fact icon={MapPin} label={L("Sede", "Venue")} value={f.venue} />
+        <Fact icon={MapPin} label={L("Sede", "Venue")} value={f.venue ?? L("Por anunciar", "TBA")} />
         <Fact icon={Star} label={L("Tipo", "Type")} value={<WsdcBadge festival={f} />} />
-        <Fact icon={Users} label={L("Tamaño", "Size")} value={sizeLabel[f.size][lang]} />
-        <Fact
-          icon={Sparkles}
-          label={L("Para empezar", "For beginners")}
-          value={<span aria-label={`${f.beginner}/5`}>{"★".repeat(f.beginner)}<span className="text-slate-600">{"★".repeat(5 - f.beginner)}</span></span>}
-        />
-        <Fact icon={Euro} label={L("Coste", "Cost")} value={costSymbol(f.costLevel)} />
+        <Fact icon={UserRound} label={L("Organiza", "Organiser")} value={f.organizer ?? L("No consta", "Not stated")} />
+        {f.size && <Fact icon={Users} label={L("Tamaño", "Size")} value={sizeLabel[f.size][lang]} />}
+        {f.beginner !== undefined && (
+          <Fact
+            icon={Sparkles}
+            label={L("Para empezar", "For beginners")}
+            value={<span aria-label={`${f.beginner}/5`}>{"★".repeat(f.beginner)}<span className="text-slate-600">{"★".repeat(5 - f.beginner)}</span></span>}
+          />
+        )}
+        {f.costLevel !== undefined && <Fact icon={Euro} label={L("Coste", "Cost")} value={costSymbol(f.costLevel)} />}
         <Fact
           icon={Navigation}
           label={L("Distancia", "Distance")}
           value={`≈ ${formatNumber(km, lang)} km ${L("desde", "from")} ${origins[origin].name}`}
         />
-        <Fact icon={Plane} label={L("Aeropuerto", "Airport")} value={city.airports.map((a) => a.code).join(" · ")} />
+        <Fact icon={Plane} label={L("Aeropuerto", "Airport")} value={city.airports.length ? city.airports.map((a) => a.code).join(" · ") : "—"} />
         <Fact icon={LinkIcon} label="Web" value={f.website ? <a className="break-all text-neon-cyan underline" href={f.website} target="_blank" rel="noopener noreferrer">{new URL(f.website).hostname}</a> : L("Desconocido", "Unknown")} />
       </dl>
 
       <div className="mt-6 space-y-4">
         <Section icon={Star} title={L("El festival", "The festival")}>
-          <p className="leading-relaxed text-slate-300">{f.description}</p>
+          {f.description && <p className="leading-relaxed text-slate-300">{f.description}</p>}
           <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {f.highlights.map((h) => (
+            {(f.highlights ?? []).map((h) => (
               <li key={h} className="flex gap-2 text-sm text-slate-200">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-neon-magenta" /> {h}
               </li>
             ))}
           </ul>
-          {f.teachers && (
+          {f.organizer && (
+            <p className="mt-4 text-sm text-slate-300">
+              <strong className="text-white">{L("Organiza: ", "Organiser: ")}</strong>
+              {f.organizer}
+            </p>
+          )}
+          {f.teachers && f.teachers.length > 0 && (
             <div className="mt-4">
-              <h3 className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-slate-400">
-                <UserRound className="h-4 w-4" /> {L("Profesores / organización", "Teachers / organisers")}
+              <h3 className="mb-2 flex flex-wrap items-center gap-1.5 text-sm font-semibold text-slate-400">
+                <UserRound className="h-4 w-4" /> {L("Profesorado", "Teachers")}
+                {f.teachersStatus === "confirmed" ? (
+                  <span className="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+                    {L("Confirmado 2027", "Confirmed 2027")}
+                  </span>
+                ) : (
+                  <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                    {L("Sin confirmar para 2027", "Not confirmed for 2027")}
+                  </span>
+                )}
               </h3>
               <ul className="flex flex-wrap gap-2">
                 {f.teachers.map((t) => (
@@ -177,6 +201,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
                   </li>
                 ))}
               </ul>
+              {f.teachersNote && <p className="mt-2 text-xs text-slate-500">{f.teachersNote}</p>}
             </div>
           )}
         </Section>
@@ -203,47 +228,58 @@ export function FestivalDetail({ slug }: { slug: string }) {
           </p>
         </Section>
 
-        <section className="rounded-3xl border border-neon-magenta/30 bg-gradient-to-br from-neon-magenta/15 to-neon-cyan/10 p-5 sm:p-6">
-          <h2 className="mb-2 flex items-center gap-2 font-display text-xl font-bold">
-            <Lightbulb className="h-5 w-5 text-neon-magenta" /> {L("Consejo Levante", "Levante tip")}
-          </h2>
-          <p className="leading-relaxed text-slate-100">{f.levanteTip}</p>
-        </section>
+        {f.levanteTip && (
+          <section className="rounded-3xl border border-neon-magenta/30 bg-gradient-to-br from-neon-magenta/15 to-neon-cyan/10 p-5 sm:p-6">
+            <h2 className="mb-2 flex items-center gap-2 font-display text-xl font-bold">
+              <Lightbulb className="h-5 w-5 text-neon-magenta" /> {L("Consejo", "Tip")}
+            </h2>
+            <p className="leading-relaxed text-slate-100">{f.levanteTip}</p>
+          </section>
+        )}
 
         <Section icon={Plane} title={L("Cómo llegar", "Getting there")}>
           <OriginSelect className="mb-4" />
-          <p className="text-sm text-slate-300">
-            <strong className="text-white">{L("Acceso a la sede: ", "Venue access: ")}</strong>
-            {f.access}
-          </p>
+          {f.access && (
+            <p className="text-sm text-slate-300">
+              <strong className="text-white">{L("Acceso a la sede: ", "Venue access: ")}</strong>
+              {f.access}
+            </p>
+          )}
           <h3 className="mb-2 mt-5 text-sm font-semibold uppercase tracking-wider text-slate-400">{L("Aeropuertos", "Airports")}</h3>
           <ul className="space-y-2">
             {city.airports.map((a) => (
               <li key={a.code} className="flex items-start gap-3 text-sm">
                 <span className="rounded-md bg-white/10 px-2 py-0.5 font-mono text-xs font-bold text-neon-cyan">{a.code}</span>
                 <span className="text-slate-300">
-                  <span className="text-white">{a.name}</span> — {a.distance}
+                  <span className="text-white">{a.name}</span>
+                  {a.distance ? ` — ${a.distance}` : ""}
                 </span>
               </li>
             ))}
           </ul>
-          <h3 className="mb-2 mt-5 flex items-center gap-1.5 text-sm font-semibold uppercase tracking-wider text-slate-400">
-            <Train className="h-4 w-4" /> {L("Tren", "Train")}
-          </h3>
-          <p className="text-sm text-slate-300">{city.train}</p>
-          <h3 className="mb-2 mt-5 text-sm font-semibold uppercase tracking-wider text-slate-400">{L("Desde España", "From Spain")}</h3>
+          {city.train && (
+            <>
+              <h3 className="mb-2 mt-5 flex items-center gap-1.5 text-sm font-semibold uppercase tracking-wider text-slate-400">
+                <Train className="h-4 w-4" /> {L("Tren", "Train")}
+              </h3>
+              <p className="text-sm text-slate-300">{city.train}</p>
+            </>
+          )}
+          {city.fromSpain && (city.fromSpain.madrid || city.fromSpain.barcelona) && (
+            <h3 className="mb-2 mt-5 text-sm font-semibold uppercase tracking-wider text-slate-400">{L("Desde España", "From Spain")}</h3>
+          )}
           <dl className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             {(
               [
-                ["alicante", "Alicante · Murcia · Torrevieja"],
-                ["valencia", "Valencia"],
                 ["madrid", "Madrid"],
                 ["barcelona", "Barcelona"],
               ] as const
-            ).map(([k, label]) => (
+            )
+              .filter(([k]) => city.fromSpain?.[k])
+              .map(([k, label]) => (
               <div key={k} className="rounded-2xl border border-white/10 bg-white/[0.03] p-3">
                 <dt className="text-xs font-bold uppercase tracking-wider text-neon-magenta">{label}</dt>
-                <dd className="mt-1 text-sm text-slate-300">{city.fromSpain[k]}</dd>
+                <dd className="mt-1 text-sm text-slate-300">{city.fromSpain?.[k]}</dd>
               </div>
             ))}
           </dl>
@@ -255,6 +291,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
           </p>
         </Section>
 
+        {city.intro && (
         <Section icon={Landmark} title={`${city.name} · ${city.region}`}>
           <p className="leading-relaxed text-slate-300">{city.intro}</p>
           <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -263,7 +300,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
                 <Landmark className="h-4 w-4" /> {L("Cultura y escapadas", "Culture & day trips")}
               </h3>
               <ul className="space-y-1.5 text-sm text-slate-300">
-                {city.culture.map((c) => (
+                {(city.culture ?? []).map((c) => (
                   <li key={c}>• {c}</li>
                 ))}
               </ul>
@@ -273,7 +310,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
                 <UtensilsCrossed className="h-4 w-4" /> {L("Gastronomía", "Food & drink")}
               </h3>
               <ul className="space-y-1.5 text-sm text-slate-300">
-                {city.food.map((c) => (
+                {(city.food ?? []).map((c) => (
                   <li key={c}>• {c}</li>
                 ))}
               </ul>
@@ -283,6 +320,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
             <CloudSun className="h-5 w-5 shrink-0 text-amber-300" /> {city.climate}
           </p>
         </Section>
+        )}
 
         <BudgetCalculator festival={f} />
 

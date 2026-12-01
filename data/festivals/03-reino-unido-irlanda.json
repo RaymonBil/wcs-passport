@@ -1,47 +1,5 @@
 [
   {
-    "slug": "flowstate",
-    "name": "Flowstate",
-    "edition": "2026",
-    "region": "europa",
-    "country": "Reino Unido",
-    "countryCode": "GB",
-    "cityId": "londres",
-    "venue": "Thistle Hotel Heathrow Terminal 5, Bath Road, Longford",
-    "coords": [51.4813, -0.5016],
-    "start": "2026-11-13",
-    "end": "2026-11-15",
-    "dateStatus": "confirmed",
-    "dateNote": "Un listado indica del 15 al 17 de noviembre; la mayoría de fuentes dan del 13 al 15.",
-    "wsdc": "registry",
-    "size": "mediano",
-    "tags": ["WCS + Zouk", "hotel", "aeropuerto"],
-    "beginner": 4,
-    "costLevel": 3,
-    "prices": [
-      { "label": "Pases", "value": "Desconocido" }
-    ],
-    "priceYear": "2026",
-    "website": "https://flowstatefest.com/",
-    "summary": {
-      "es": "Festival de West Coast Swing y Zouk junto a Heathrow, con Jack & Jill WSDC y BZDC.",
-      "en": "West Coast Swing and Zouk festival by Heathrow, with WSDC and BZDC Jack & Jills."
-    },
-    "description": "Flowstate une dos estilos de baile de conexión: West Coast Swing y Brazilian Zouk. Los workshops, las sociales, las competiciones y tu habitación están en el mismo hotel de Heathrow. Hay Jack & Jill oficiales de WSDC y BZDC.",
-    "highlights": [
-      "Dos estilos: perfecto si también bailas Zouk.",
-      "Todo en el mismo hotel de Heathrow.",
-      "Jack & Jill oficiales WSDC."
-    ],
-    "levanteTip": "Si te pica la curiosidad por el Zouk, es la excusa perfecta. Hay vuelos directos desde Alicante a Heathrow.",
-    "access": "Bus o shuttle desde Heathrow T5 (≈ 5 min).",
-    "sources": [
-      "https://flowstatefest.com/",
-      "https://ukdc.co.uk/event/flowstate-festival/"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "slug": "new-years-swing-fling",
     "name": "New Year's Swing Fling",
     "edition": "2026–27",
@@ -50,22 +8,34 @@
     "countryCode": "GB",
     "cityId": "londres",
     "venue": "Radisson RED Hotel London Heathrow",
-    "coords": [51.4803, -0.4434],
+    "coords": [
+      51.4803,
+      -0.4434
+    ],
     "start": "2026-12-30",
     "end": "2027-01-03",
     "dateStatus": "confirmed",
     "dateNote": "10.ª edición. Un listado indica del 31 de diciembre al 4 de enero.",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["Nochevieja", "hotel", "aeropuerto"],
+    "tags": [
+      "Nochevieja",
+      "hotel",
+      "aeropuerto"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Pases", "value": "Desconocido: consulta nysf.uk" }
+      {
+        "label": "Pases",
+        "value": "Desconocido: consulta nysf.uk"
+      }
     ],
     "priceYear": "2026",
     "website": "https://www.nysf.uk/",
-    "teachers": ["Intensivo con J'Em el 30 de diciembre"],
+    "teachers": [
+      "J'Em (intensivo del 30 de diciembre)"
+    ],
     "summary": {
       "es": "Despide el año bailando en Londres: Nochevieja, workshops con profesores top y Jack & Jill de Newcomer a Masters.",
       "en": "Ring in the New Year dancing in London: NYE party, top pros and Jack & Jills from Newcomer to Masters."
@@ -76,10 +46,15 @@
       "Jack & Jill WSDC de Newcomer a Masters.",
       "Hi-Lo Strictly Swing."
     ],
-    "levanteTip": "Compite con SwingVester (Austria) por el fin de año. Londres es más fácil de alcanzar desde Alicante y Valencia.",
+    "levanteTip": "Compite con SwingVester (Austria) por el fin de año.",
     "access": "Shuttle o bus local desde las terminales de Heathrow.",
-    "sources": ["https://www.nysf.uk/"],
-    "verified": "2026-10-18"
+    "sources": [
+      "https://www.nysf.uk/"
+    ],
+    "verified": "2026-12-01",
+    "organizer": "Steve Hunt y Kate",
+    "teachersStatus": "confirmed",
+    "teachersNote": "Es el único nombre publicado por ahora para la edición 2026–27."
   },
   {
     "slug": "swing-resolution",
@@ -90,19 +65,36 @@
     "countryCode": "GB-SCT",
     "cityId": "edimburgo",
     "venue": "Edimburgo (sede en la web oficial)",
-    "coords": [55.9533, -3.1883],
+    "coords": [
+      55.9533,
+      -3.1883
+    ],
     "start": "2027-01-21",
     "end": "2027-01-25",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["amigable", "temático", "3 salones", "invierno"],
+    "tags": [
+      "amigable",
+      "temático",
+      "3 salones",
+      "invierno"
+    ],
     "beginner": 5,
     "costLevel": 3,
     "prices": [
-      { "label": "Full Pass", "value": "175 £ early bird · 185 £ normal" },
-      { "label": "Party Pass", "value": "120 £ (sociales de noche)" },
-      { "label": "Student Pass", "value": "50 £ (21 años o menos)" }
+      {
+        "label": "Full Pass",
+        "value": "175 £ early bird · 185 £ normal"
+      },
+      {
+        "label": "Party Pass",
+        "value": "120 £ (sociales de noche)"
+      },
+      {
+        "label": "Student Pass",
+        "value": "50 £ (21 años o menos)"
+      }
     ],
     "priceYear": "2027",
     "priceRefEUR": 215,
@@ -119,13 +111,14 @@
       "Pase de estudiante a 50 £.",
       "Edimburgo, una de las ciudades más bonitas de Europa."
     ],
-    "levanteTip": "Muy recomendable como primer evento internacional. Desde Alicante hay vuelo directo. Saca la ETA británica con tiempo y lleva pasaporte.",
+    "levanteTip": "Muy recomendable como primer evento internacional. Saca la ETA británica con tiempo y lleva pasaporte.",
     "access": "Tranvía o Airlink desde el aeropuerto de Edimburgo hasta el centro (≈ 30 min).",
     "sources": [
       "https://swingresolution.com/",
       "https://swingresolution.com/products/leader-full-pass-2027"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Swing Resolution"
   },
   {
     "slug": "trinity-swing",
@@ -135,18 +128,29 @@
     "country": "Irlanda",
     "countryCode": "IE",
     "cityId": "dundalk",
-    "venue": "Carrickdale Hotel & Spa ****, Dundalk",
-    "coords": [54.0544, -6.3333],
+    "venue": "Carrickdale Hotel & Spa, Dundalk",
+    "coords": [
+      54.0544,
+      -6.3333
+    ],
     "start": "2027-02-05",
     "end": "2027-02-07",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "boutique",
-    "tags": ["spa", "hotel", "primer WSDC de Irlanda", "aforo limitado"],
+    "tags": [
+      "spa",
+      "hotel",
+      "primer WSDC de Irlanda",
+      "aforo limitado"
+    ],
     "beginner": 5,
     "costLevel": 2,
     "prices": [
-      { "label": "Pases", "value": "Desconocido. Aforo limitado: en 2026 se llenó." }
+      {
+        "label": "Pases",
+        "value": "Desconocido. Aforo limitado: en 2026 se llenó."
+      }
     ],
     "priceYear": "2027",
     "website": "https://www.trinityswing.com/",
@@ -160,13 +164,23 @@
       "Formato boutique y aforo limitado.",
       "4 niveles de workshops."
     ],
-    "levanteTip": "Desde Alicante hay vuelos directos a Dublín y desde allí 1 hora de bus. Compra pronto: el aforo es limitado. Irlanda está en la UE: basta el DNI.",
+    "levanteTip": "Compra pronto: el aforo es limitado. Irlanda está en la UE: basta el DNI.",
     "access": "Bus o coche desde el aeropuerto de Dublín (≈ 1 h).",
     "sources": [
       "https://www.trinityswing.com/",
       "https://eastonswing.com/west-coast-swing-events/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Sharon Matchett (directora del evento)",
+    "teachers": [
+      "Sean & Alyssa McKeever",
+      "Zac & Maddy Skinner",
+      "Lee & Fabienne Easton",
+      "Mathieu Compagnon",
+      "Gráinne Farrell",
+      "Bruno Lineker & Alyson Candido"
+    ],
+    "teachersStatus": "confirmed"
   },
   {
     "slug": "uk-wcs-championships",
@@ -177,19 +191,31 @@
     "countryCode": "GB",
     "cityId": "londres",
     "venue": "Radisson RED Hotel London Heathrow, Sipson",
-    "coords": [51.4803, -0.4434],
+    "coords": [
+      51.4803,
+      -0.4434
+    ],
     "start": "2027-03-25",
     "end": "2027-03-29",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "masivo",
-    "tags": ["campeonato nacional", "nivel élite", "aeropuerto"],
+    "tags": [
+      "campeonato nacional",
+      "nivel élite",
+      "aeropuerto"
+    ],
     "beginner": 2,
     "costLevel": 3,
-    "soldOut": true,
     "prices": [
-      { "label": "Full Pass (edición anterior)", "value": "159 £ early · 179 £ normal · 199 £ late" },
-      { "label": "Estado", "value": "AGOTADO: aforo completo" }
+      {
+        "label": "Full Pass (edición anterior)",
+        "value": "159 £ early · 179 £ normal · 199 £ late"
+      },
+      {
+        "label": "Estado",
+        "value": "AGOTADO: aforo completo"
+      }
     ],
     "priceYear": "Edición anterior (referencia)",
     "priceRefEUR": 210,
@@ -204,13 +230,28 @@
       "Logística facilísima junto a Heathrow.",
       "Uno de los «tres grandes» de Europa."
     ],
-    "levanteTip": "Agotado para 2027. Apúntate a la lista de espera y apunta en el calendario la apertura de inscripciones de 2028: vuela.",
     "access": "Shuttle o bus local desde Heathrow (≈ 5–10 min).",
     "sources": [
       "https://www.ukwcschamps.com/registration",
-      "https://www.yourdancebuddy.com/events/uk-west-coast-swing-championships-2027"
+      "https://www.yourdancebuddy.com/events/uk-west-coast-swing-championships-2027",
+      "https://danceapp.net/en-us/events/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "organizer": "Kevin y Aggie Town (Evolve Swing Ltd)",
+    "teachers": [
+      "Robert Royston",
+      "Igor Pitangui",
+      "Fernanda Dubiel",
+      "KP Rutland",
+      "Bryn Anderson",
+      "Jakub Jakoubek",
+      "Emeline Rochefeuille",
+      "Sean McKeever",
+      "Alyssa McKeever"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Lista de la web oficial sin año indicado. La web aún mezcla datos de 2025 y 2027.",
+    "dateNote": "Fechas según la WSDC y DanceApp. La web oficial anuncia la edición del 20.º aniversario en 2027."
   },
   {
     "slug": "detonation-dance",
@@ -220,20 +261,36 @@
     "country": "Reino Unido",
     "countryCode": "GB",
     "cityId": "manchester",
-    "venue": "Hilton / DoubleTree by Hilton Manchester Airport",
-    "coords": [53.3626, -2.2737],
+    "venue": "Manchester Airport Hilton",
+    "coords": [
+      53.3626,
+      -2.2737
+    ],
     "start": "2027-04-22",
     "end": "2027-04-26",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["aeropuerto", "Zero to Hero", "Strictly"],
+    "tags": [
+      "aeropuerto",
+      "Zero to Hero",
+      "Strictly"
+    ],
     "beginner": 4,
     "costLevel": 2,
     "prices": [
-      { "label": "Full Pass internacional", "value": "149 £ earlybird · 169 £ full" },
-      { "label": "Full Pass UK & Irlanda", "value": "149 £ superbird (agotado) · 169 £ earlybird · 189 £ full" },
-      { "label": "Advanced / All-Star", "value": "129 £ earlybird · 149 £ full" }
+      {
+        "label": "Full Pass internacional",
+        "value": "149 £ earlybird · 169 £ full"
+      },
+      {
+        "label": "Full Pass UK & Irlanda",
+        "value": "149 £ superbird (agotado) · 169 £ earlybird · 189 £ full"
+      },
+      {
+        "label": "Advanced / All-Star",
+        "value": "129 £ earlybird · 149 £ full"
+      }
     ],
     "priceYear": "2027",
     "priceRefEUR": 175,
@@ -248,13 +305,21 @@
       "Programa Zero to Hero para quien empieza.",
       "Hotel en el mismo aeropuerto."
     ],
-    "levanteTip": "Alicante–Manchester es una de las rutas más baratas que existen. Elige la tarifa internacional (149 £ early).",
+    "levanteTip": "Elige la tarifa internacional (149 £ early).",
     "access": "A pie o en shuttle desde las terminales del aeropuerto de Manchester.",
     "sources": [
       "https://detonationdance.com/register/",
       "https://westiehub.dance/events/detonation-dance-2027"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01",
+    "teachers": [
+      "Ben & Cameo",
+      "Philipp & Ekaterina",
+      "Teddy & Dianeva",
+      "Lee & Fab"
+    ],
+    "teachersStatus": "confirmed",
+    "teachersNote": "Anunciados en la web para la edición 2027 (14.ª); quedan plazas «por anunciar»."
   },
   {
     "slug": "festival-city-swing",
@@ -264,18 +329,27 @@
     "country": "Reino Unido",
     "countryCode": "GB",
     "cityId": "newcastle",
-    "venue": "Britannia Hotel, Newcastle Airport",
-    "coords": [55.0375, -1.6918],
+    "venue": "Britannia Hotel Newcastle Airport",
+    "coords": [
+      55.0375,
+      -1.6918
+    ],
     "start": "2027-06-03",
     "end": "2027-06-07",
     "dateStatus": "confirmed",
     "wsdc": "registry",
     "size": "mediano",
-    "tags": ["aeropuerto", "noreste de Inglaterra"],
+    "tags": [
+      "aeropuerto",
+      "noreste de Inglaterra"
+    ],
     "beginner": 4,
     "costLevel": 2,
     "prices": [
-      { "label": "Pases", "value": "Próximamente (coming soon)" }
+      {
+        "label": "Pases",
+        "value": "Próximamente (coming soon)"
+      }
     ],
     "priceYear": "2027",
     "website": "https://moonshinedance.com/festival-city-swing2027",
@@ -288,10 +362,55 @@
       "Organizan los mismos equipos que la escena de Edimburgo.",
       "Hotel junto al aeropuerto."
     ],
-    "levanteTip": "Desde Alicante suele haber vuelo directo a Newcastle (Jet2). Vigila cuándo salen las entradas.",
+    "levanteTip": "Vigila cuándo salen las entradas.",
     "access": "Junto al aeropuerto de Newcastle.",
-    "sources": ["https://moonshinedance.com/festival-city-swing2027"],
-    "verified": "2026-10-18"
+    "sources": [
+      "https://moonshinedance.com/festival-city-swing2027"
+    ],
+    "verified": "2026-12-01",
+    "teachers": [
+      "Michael Kielbasa & Emilia Jaskot",
+      "Keerigan Rudd & Mia Primavera",
+      "Jeff Mumford & Lecie Langille",
+      "Heejung Jung",
+      "Stefanie Tschom"
+    ],
+    "teachersStatus": "confirmed"
+  },
+  {
+    "slug": "bristol-swing-fiesta",
+    "name": "Bristol Swing Fiesta",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Reino Unido",
+    "countryCode": "GB",
+    "cityId": "bristol",
+    "coords": [
+      51.4545,
+      -2.5879
+    ],
+    "start": "2027-08-27",
+    "end": "2027-08-29",
+    "dateStatus": "tentative",
+    "wsdc": "listed",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027",
+    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "prevEdition": "28–30 ago 2026",
+    "summary": {
+      "es": "Evento de West Coast Swing de finales de verano en Bristol.",
+      "en": "Late-summer West Coast Swing event in Bristol."
+    },
+    "sources": [
+      "https://scoring.dance/esES/recent?type=1"
+    ],
+    "verified": "2026-12-01"
   },
   {
     "slug": "midland-swing-open",
@@ -301,19 +420,28 @@
     "country": "Reino Unido",
     "countryCode": "GB",
     "cityId": "londres",
-    "venue": "Thistle Hotel & Conference Centre, Heathrow Terminal 5 (sede 2026)",
-    "coords": [51.4813, -0.5016],
+    "venue": "Thistle Hotel Heathrow Terminal 5, Londres",
+    "coords": [
+      51.4813,
+      -0.5016
+    ],
     "start": "2027-09-23",
     "end": "2027-09-26",
     "dateStatus": "confirmed",
-    "dateNote": "Fechas según la lista de la WSDC. La sede de 2027 aún no se ha anunciado (en 2026 fue el Thistle T5).",
+    "dateNote": "Fechas publicadas en la web oficial (18.ª edición) y en la WSDC.",
     "wsdc": "registry",
     "size": "grande",
-    "tags": ["aeropuerto", "sala social"],
+    "tags": [
+      "aeropuerto",
+      "sala social"
+    ],
     "beginner": 3,
     "costLevel": 3,
     "prices": [
-      { "label": "Pases", "value": "Desconocido" }
+      {
+        "label": "Pases",
+        "value": "Desconocido"
+      }
     ],
     "priceYear": "—",
     "website": "https://midlandswingopen.com/",
@@ -326,12 +454,111 @@
       "Sala social dedicada.",
       "Junto a Heathrow T5."
     ],
-    "levanteTip": "Buena opción para cerrar la temporada en septiembre.",
     "access": "Bus o shuttle desde Heathrow T5.",
     "sources": [
       "https://worldsdc.com/events-/?country=GBR",
       "https://midlandswingopen.com/"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-01"
+  },
+  {
+    "slug": "flowstate",
+    "name": "Flowstate",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Reino Unido",
+    "countryCode": "GB",
+    "cityId": "londres",
+    "venue": "Thistle Hotel Heathrow Terminal 5, Londres",
+    "coords": [
+      51.4813,
+      -0.5016
+    ],
+    "start": "2027-11-12",
+    "end": "2027-11-14",
+    "dateStatus": "confirmed",
+    "dateNote": "Fechas de 2027 según la web oficial y la WSDC.",
+    "wsdc": "registry",
+    "size": "mediano",
+    "tags": [
+      "WCS + Zouk",
+      "hotel",
+      "aeropuerto"
+    ],
+    "beginner": 4,
+    "costLevel": 3,
+    "prices": [
+      {
+        "label": "Pases",
+        "value": "Desconocido"
+      }
+    ],
+    "priceYear": "2026",
+    "website": "https://flowstatefest.com/",
+    "summary": {
+      "es": "Festival de West Coast Swing y Zouk junto a Heathrow, con Jack & Jill WSDC y BZDC.",
+      "en": "West Coast Swing and Zouk festival by Heathrow, with WSDC and BZDC Jack & Jills."
+    },
+    "description": "Flowstate une dos estilos de baile de conexión: West Coast Swing y Brazilian Zouk. Los workshops, las sociales, las competiciones y tu habitación están en el mismo hotel de Heathrow. Hay Jack & Jill oficiales de WSDC y BZDC.",
+    "highlights": [
+      "Dos estilos: perfecto si también bailas Zouk.",
+      "Todo en el mismo hotel de Heathrow.",
+      "Jack & Jill oficiales WSDC."
+    ],
+    "levanteTip": "Si te pica la curiosidad por el Zouk, es la excusa perfecta.",
+    "access": "Bus o shuttle desde Heathrow T5 (≈ 5 min).",
+    "sources": [
+      "https://flowstatefest.com/",
+      "https://ukdc.co.uk/event/flowstate-festival/",
+      "https://www.worldsdc.com/events/"
+    ],
+    "verified": "2026-12-01",
+    "organizer": "Lee & Fabienne Easton y Ricky & Natalia",
+    "teachers": [
+      "Jakub Jakoubek & Emeline Rochefeuille",
+      "Leo Lorenzo",
+      "Florian Hamm & Vanessa Bachmann",
+      "Lee & Fabienne Easton",
+      "Eulalie Maire"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Equipo de WCS de la edición 2026."
+  },
+  {
+    "slug": "new-years-swing-fling-2027",
+    "name": "New Year's Swing Fling",
+    "edition": "2027–28",
+    "region": "europa",
+    "country": "Reino Unido",
+    "countryCode": "GB",
+    "cityId": "londres",
+    "coords": [
+      51.5072,
+      -0.1276
+    ],
+    "start": "2027-12-30",
+    "end": "2028-01-03",
+    "dateStatus": "tentative",
+    "wsdc": "registry",
+    "tags": [],
+    "prices": [
+      {
+        "label": "Precios",
+        "value": "Desconocido (consulta la web oficial)"
+      }
+    ],
+    "priceYear": "2027–28",
+    "dateNote": "Fechas de la edición 2027–28 sin publicar; mostramos las mismas fechas de fin de año que en 2026–27.",
+    "prevEdition": "30 dic 2026 – 3 ene 2027",
+    "organizer": "Steve Hunt y Kate",
+    "website": "https://www.nysf.uk/",
+    "summary": {
+      "es": "Fin de año WSDC en Londres.",
+      "en": "WSDC New Year event in London."
+    },
+    "sources": [
+      "https://www.nysf.uk/"
+    ],
+    "verified": "2026-12-01"
   }
 ]

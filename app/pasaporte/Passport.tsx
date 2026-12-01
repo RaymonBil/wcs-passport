@@ -80,7 +80,7 @@ export function Passport() {
         <div className="noise absolute inset-0 opacity-40" />
         <div className="relative">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-white/70">{L("Pasaporte westie", "Westie passport")}</p>
-          <h1 className="mt-1 font-display text-3xl font-black">{L("Mi temporada", "My season")} 26/27</h1>
+          <h1 className="mt-1 font-display text-3xl font-black">{L("Mi temporada", "My season")} 2027</h1>
           <dl className="mt-5 grid grid-cols-3 gap-2">
             {[
               { icon: Stamp, v: stamps.length, l: L("festivales", "festivals") },

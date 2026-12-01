@@ -62,7 +62,7 @@ function vevent(f) {
     `DTSTART;VALUE=DATE:${compact(f.start)}`,
     `DTEND;VALUE=DATE:${compact(dayAfter(f.end))}`,
     `SUMMARY:${escape(`${tentative ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`)}`,
-    `LOCATION:${escape(f.venue)}`,
+    `LOCATION:${escape(f.venue ?? f.country)}`,
     `GEO:${f.coords[0]};${f.coords[1]}`,
     `DESCRIPTION:${escape(description)}`,
     `URL:${url}`,
@@ -103,7 +103,7 @@ mkdirSync(icsDir, { recursive: true });
 for (const f of festivals) {
   writeFileSync(join(icsDir, `${f.slug}.ics`), calendar(`${f.name} ${f.edition}`, [f]));
 }
-writeFileSync(join(publicDir, "calendario.ics"), calendar("WCS Passport 2026–2027 · Festivales de West Coast Swing", festivals));
+writeFileSync(join(publicDir, "calendario.ics"), calendar("WCS Passport 2027 · Festivales de West Coast Swing", festivals));
 
 const routes = ["", "agenda/", "explorar/", "pasaporte/", "guia/", "comunidad/", ...festivals.map((f) => `festival/${f.slug}/`)];
 writeFileSync(join(publicDir, "precache.json"), JSON.stringify(routes));
@@ -114,7 +114,7 @@ writeFileSync(
   join(publicDir, "festivals.json"),
   JSON.stringify(
     {
-      name: "West Coast Swing Passport 2026–2027",
+      name: "West Coast Swing Passport 2027",
       source: SITE_URL,
       generated: new Date().toISOString(),
       festivals: festivals.map((f) => ({ ...f, url: `${SITE_URL}/festival/${f.slug}/`, city: cities[f.cityId] })),
@@ -126,9 +126,9 @@ writeFileSync(
 
 // Resumen en texto para LLMs (convención llms.txt).
 const llms = [
-  "# West Coast Swing Passport 2026–2027",
+  "# West Coast Swing Passport 2027",
   "",
-  "> Guía de festivales de West Coast Swing en España y Europa (temporada octubre 2026 – octubre 2027), editada por Levante West Coast Swing y la Asociación Cultural LOBAILAO. Fechas, sedes, tipo WSDC, precios, transporte desde España y guía de cada ciudad.",
+  "> Guía de festivales de West Coast Swing en España y Europa (calendario de enero a diciembre de 2027), editada por Levante West Coast Swing y la Asociación Cultural LOBAILAO. Fechas, sedes, organización, profesorado, tipo WSDC y precios cuando constan.",
   "",
   `- Datos completos en JSON: ${SITE_URL}/festivals.json`,
   `- Calendario de la temporada (iCalendar): ${SITE_URL}/calendario.ics`,
@@ -138,7 +138,7 @@ const llms = [
   "",
   ...festivals.map(
     (f) =>
-      `- [${f.name} ${f.edition}](${SITE_URL}/festival/${f.slug}/): ${f.start} a ${f.end}${f.dateStatus === "tentative" ? " (fecha estimada)" : ""}, ${f.venue}, ${f.country}. ${f.wsdc === "none" ? "Sin puntos WSDC" : `WSDC ${f.wsdc}`}. ${f.summary.es}`
+      `- [${f.name} ${f.edition}](${SITE_URL}/festival/${f.slug}/): ${f.start} a ${f.end}${f.dateStatus === "tentative" ? " (fecha estimada)" : ""}, ${f.venue ?? "sede por anunciar"}, ${f.country}. ${f.wsdc === "none" ? "Sin puntos WSDC" : f.wsdc === "listed" ? "WSDC" : `WSDC ${f.wsdc}`}. ${f.summary.es}`
   ),
   "",
 ].join("\n");

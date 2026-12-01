@@ -11,7 +11,7 @@ const dayAfter = (iso: string) => {
 
 export function googleCalendarUrl(f: Festival) {
   const title = `${f.dateStatus === "tentative" ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`;
-  const details = [f.summary.es, f.website ? `Web: ${f.website}` : "", "— West Coast Swing Passport 2026–2027"]
+  const details = [f.summary.es, f.website ? `Web: ${f.website}` : "", "— West Coast Swing Passport 2027"]
     .filter(Boolean)
     .join("\n\n");
   const params = new URLSearchParams({
@@ -19,7 +19,7 @@ export function googleCalendarUrl(f: Festival) {
     text: title,
     dates: `${compact(f.start)}/${compact(dayAfter(f.end))}`,
     details,
-    location: f.venue,
+    location: f.venue ?? f.country,
   });
   return `https://calendar.google.com/calendar/render?${params}`;
 }

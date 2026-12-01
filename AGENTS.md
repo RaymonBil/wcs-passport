@@ -1,6 +1,6 @@
 # AGENTS.md — guía para asistentes de IA
 
-West Coast Swing Passport 2026–2027: app web estática (PWA) con los festivales de West Coast Swing de España y Europa, para la comunidad Levante West Coast Swing y la Asociación Cultural LOBAILAO. Interfaz en español (con traducción al inglés).
+West Coast Swing Passport 2027: app web estática (PWA) con los festivales de West Coast Swing de España y Europa, para la comunidad Levante West Coast Swing y la Asociación Cultural LOBAILAO. Interfaz en español (con traducción al inglés).
 
 - Web publicada: https://raymonbil.github.io/wcs-passport/
 - Datos abiertos (JSON): https://raymonbil.github.io/wcs-passport/festivals.json
@@ -38,8 +38,11 @@ No hay suite de tests: verifica con el build y abriendo las páginas a 390 px de
 ## Reglas para editar datos de festivales
 
 - Cada festival necesita un `slug` único y un `cityId` que exista en `data/cities.json`.
-- `dateStatus`: `"confirmed"` solo si la fecha está publicada por el organizador o la WSDC; si es estimada, usa `"tentative"` y explica el motivo en `dateNote`.
-- `wsdc`: `"registry"`, `"trial"` o `"none"`. Solo eventos de West Coast Swing (no Lindy Hop, Balboa, etc.) y solo Europa.
+- `dateStatus`: `"confirmed"` solo si la fecha está publicada por el organizador o la WSDC; si no, usa `"tentative"`, pon en `prevEdition` las fechas reales de la edición anterior y sitúa la de 2027 en el mismo fin de semana.
+- `organizer`: solo si el evento lo publica. Si no consta, se omite.
+- `teachers` + `teachersStatus`: `"confirmed"` solo si el equipo está publicado para 2027; si es de una edición anterior o sin año, `"unconfirmed"` y explícalo en `teachersNote`. Escribe los nombres tal y como los publica el evento.
+- `size`, `beginner`, `costLevel`, `description`, `highlights`, `levanteTip` y `access` son opcionales: no los rellenes sin una fuente.
+- `wsdc`: `"registry"`, `"trial"`, `"listed"` (aparece en el calendario WSDC sin indicar el tipo) o `"none"`. Solo eventos de West Coast Swing (no Lindy Hop, Balboa, etc.) y solo Europa.
 - Precios: indica el año en `priceYear`. Si no hay dato, escribe «Desconocido»; nunca inventes cifras. `priceRefEUR` es el Full Pass aproximado en euros, para la calculadora.
 - Añade las URLs consultadas en `sources` y actualiza `verified` (AAAA-MM-DD).
 - Las rutas aéreas cambian por temporada: usa formulaciones prudentes («directo según temporada»).

@@ -1,14 +1,12 @@
 export const origins = {
-  alicante: { name: "Alicante", coords: [38.3452, -0.481] },
-  murcia: { name: "Murcia", coords: [37.9922, -1.1307] },
-  cartagena: { name: "Cartagena", coords: [37.6257, -0.9966] },
-  torrevieja: { name: "Torrevieja", coords: [37.9787, -0.6822] },
-  valencia: { name: "Valencia", coords: [39.4699, -0.3763] },
   madrid: { name: "Madrid", coords: [40.4168, -3.7038] },
   barcelona: { name: "Barcelona", coords: [41.3874, 2.1686] },
 } as const satisfies Record<string, { name: string; coords: readonly [number, number] }>;
 
 export type OriginId = keyof typeof origins;
+
+/** Origen válido aunque el guardado sea de una versión anterior (Alicante, Valencia…). */
+export const safeOrigin = (id: string): OriginId => (id in origins ? (id as OriginId) : "madrid");
 
 /** Distancia en línea recta (km) con la fórmula del haversine. */
 export function distanceKm(a: readonly [number, number], b: readonly [number, number]) {

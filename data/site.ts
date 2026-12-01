@@ -3,7 +3,7 @@
  * Para activar el botón de donaciones, pon aquí el enlace (Ko-fi, PayPal.me, Bizum de la asociación, etc.).
  */
 export const site = {
-  name: "West Coast Swing Passport 2026–2027",
+  name: "West Coast Swing Passport 2027",
   shortName: "WCS Passport",
   editor: "Raymon Bilbao",
   community: "Levante West Coast Swing",
@@ -17,5 +17,5 @@ export const site = {
     instagram: "https://www.instagram.com/alicantewestcoastswing/",
   },
   cities: ["Cartagena", "Murcia", "Alicante", "Torrevieja"],
-  dataVerified: "2026-10-18",
+  dataVerified: "2026-12-01",
 };

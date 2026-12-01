@@ -1,4 +1,4 @@
-# West Coast Swing Passport 2026–2027
+# West Coast Swing Passport 2027
 
 Revista digital interactiva y app web instalable (PWA) con los festivales de West Coast Swing de España y Europa.
 Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
@@ -7,7 +7,7 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 
 ## Qué incluye
 
-- **47 festivales** con ficha completa: fechas, sede, tipo WSDC, precios por tramos, consejo Levante, cómo llegar desde Alicante/Valencia/Madrid/Barcelona, guía de la ciudad (cultura, gastronomía, clima), presupuesto y fuentes.
+- **99 festivales de enero a diciembre de 2027**: fechas (confirmadas o, si aún no hay, las de la edición anterior), sede, organización, profesorado (confirmado o pendiente), tipo WSDC, precios cuando constan, distancia aproximada desde Madrid o Barcelona y fuentes.
 - **Explorar:** buscador tolerante a erratas, filtros (país, mes, tipo, confirmados…), orden por fecha/distancia/precio y vista en **cuadrícula, lista o mapa**.
 - **Agenda** mes a mes y **calendario suscribible** (`calendario.ics`) que se actualiza solo; botón «Al calendario» en cada festival (Google Calendar o `.ics`).
 - **Mi Pasaporte:** favoritos, sellos de festivales asistidos (con estadísticas), checklist de maleta y presupuesto de temporada. Se guarda en el dispositivo.

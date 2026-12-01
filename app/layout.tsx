@@ -12,9 +12,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", weight: ["600", "700", "800", "900"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "West Coast Swing Passport 2026–2027", template: "%s · WCS Passport" },
+  title: { default: "West Coast Swing Passport 2027", template: "%s · WCS Passport" },
   description:
-    "La Guía Definitiva del Circuito Europeo de West Coast Swing: 47 festivales con ficha completa, buscador, agenda, calendario y pasaporte. Edición Especial Levante West Coast Swing | LOBAILAO.",
+    "Calendario 2027 de West Coast Swing en España y Europa, de enero a diciembre: fechas, sedes, organización, profesorado confirmado, buscador, agenda y pasaporte. Edición Especial Levante West Coast Swing | LOBAILAO.",
   applicationName: "WCS Passport",
   appleWebApp: { capable: true, title: "WCS Passport", statusBarStyle: "black-translucent" },
   manifest: withBase("/manifest.webmanifest"),

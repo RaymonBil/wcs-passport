@@ -168,7 +168,7 @@ export function Community() {
 
       <footer className="mt-10 border-t border-white/10 pb-4 pt-6 text-center text-xs text-slate-500">
         <p className="font-display text-sm font-black uppercase tracking-widest text-slate-300">
-          <span className="text-neon-gradient">WCS Passport</span> 26/27
+          <span className="text-neon-gradient">WCS Passport</span> 2027
         </p>
         <p className="mt-2">
           {site.community} · {site.association}

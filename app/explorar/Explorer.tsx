@@ -21,7 +21,7 @@ type Sort = "date" | "distance" | "price" | "name";
 
 const searchable = festivals.map((f) => {
   const c = getCity(f);
-  return { ...f, cityName: c.name, cityRegion: c.region, teacherText: (f.teachers ?? []).join(" "), tagText: f.tags.join(" ") };
+  return { ...f, cityName: c.name, cityRegion: c.region, teacherText: [...(f.teachers ?? []), f.organizer ?? ""].join(" "), tagText: f.tags.join(" ") };
 });
 
 const fuse = new Fuse(searchable, {
@@ -72,7 +72,7 @@ export function Explorer() {
     if (!showPast) list = list.filter((f) => f.end >= today);
     if (quick === "espana") list = list.filter((f) => f.region === "espana");
     if (quick === "europa") list = list.filter((f) => f.region === "europa");
-    if (quick === "beginner") list = list.filter((f) => f.beginner >= 4);
+    if (quick === "beginner") list = list.filter((f) => (f.beginner ?? 0) >= 4);
     if (quick === "nopoints") list = list.filter((f) => f.wsdc === "none" || f.size === "boutique");
     if (quick === "lowcost") list = list.filter((f) => f.costLevel === 1 || (f.priceRefEUR ?? 999) <= 150);
     if (quick === "favorites") list = list.filter((f) => favorites.includes(f.slug));
@@ -126,7 +126,7 @@ export function Explorer() {
         <span className="text-neon-gradient">{L("circuito", "circuit")}</span>
       </h1>
       <p className="mt-1 text-slate-400">
-        {L(`${festivals.length} festivales en España y Europa, temporada 2026–2027.`, `${festivals.length} festivals in Spain and Europe, 2026–2027 season.`)}
+        {L(`${festivals.length} festivales en España y Europa, de enero a diciembre de 2027.`, `${festivals.length} festivals in Spain and Europe, January to December 2027.`)}
       </p>
 
       {/* Buscador */}

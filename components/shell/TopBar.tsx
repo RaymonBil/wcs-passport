@@ -18,7 +18,7 @@ export function TopBar() {
             WCS
           </span>
           <span className="font-display text-sm font-extrabold uppercase tracking-wider">
-            Passport <span className="text-neon-gradient">26/27</span>
+            Passport <span className="text-neon-gradient">2027</span>
           </span>
         </Link>
         <InstallButton className="h-8 px-3" />

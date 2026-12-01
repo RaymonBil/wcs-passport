@@ -5,7 +5,7 @@ import centro from "@/data/festivals/04-centro-europa-italia.json";
 import esteNordicos from "@/data/festivals/05-este-nordicos.json";
 import citiesData from "@/data/cities.json";
 
-export type WsdcType = "registry" | "trial" | "none";
+export type WsdcType = "registry" | "trial" | "listed" | "none";
 export type FestivalSize = "boutique" | "mediano" | "grande" | "masivo";
 
 export interface PriceLine {
@@ -21,29 +21,39 @@ export interface Festival {
   country: string;
   countryCode: string;
   cityId: string;
-  venue: string;
+  /** Sede. Si no se conoce, se omite (la interfaz muestra «Por anunciar»). */
+  venue?: string;
   coords: [number, number];
   start: string;
   end: string;
   dateStatus: "confirmed" | "tentative";
   dateNote?: string;
   wsdc: WsdcType;
-  size: FestivalSize;
+  /** Valoraciones editoriales: solo en fichas revisadas a mano; en las demás se omiten. */
+  size?: FestivalSize;
   tags: string[];
-  beginner: number;
-  costLevel: number;
+  beginner?: number;
+  costLevel?: number;
   soldOut?: boolean;
   prices: PriceLine[];
   priceYear: string;
   priceRefEUR?: number;
   priceNote?: string;
   website?: string;
+  /** Organización o personas que organizan, tal y como lo publica el evento. Se omite si no consta. */
+  organizer?: string;
   teachers?: string[];
+  /** «confirmed»: equipo publicado para la edición de 2027. «unconfirmed»: lista de una edición anterior o sin año. */
+  teachersStatus?: "confirmed" | "unconfirmed";
+  teachersNote?: string;
+  /** Fechas reales de la edición anterior cuando las de 2027 aún no se han publicado. */
+  prevEdition?: string;
   summary: { es: string; en: string };
-  description: string;
-  highlights: string[];
-  levanteTip: string;
-  access: string;
+  description?: string;
+  highlights?: string[];
+  /** Consejo práctico (opcional). */
+  levanteTip?: string;
+  access?: string;
   sources: string[];
   verified: string;
 }
@@ -51,13 +61,13 @@ export interface Festival {
 export interface City {
   name: string;
   region: string;
-  intro: string;
-  culture: string[];
-  food: string[];
-  climate: string;
-  airports: { code: string; name: string; distance: string }[];
-  train: string;
-  fromSpain: { madrid: string; barcelona: string; valencia: string; alicante: string };
+  intro?: string;
+  culture?: string[];
+  food?: string[];
+  climate?: string;
+  airports: { code: string; name: string; distance?: string }[];
+  train?: string;
+  fromSpain?: { madrid?: string; barcelona?: string };
 }
 
 export const cities = citiesData as Record<string, City>;
@@ -95,6 +105,7 @@ export function flagEmoji(code: string) {
 export const wsdcLabel: Record<WsdcType, { es: string; en: string }> = {
   registry: { es: "WSDC Registry", en: "WSDC Registry" },
   trial: { es: "WSDC Trial", en: "WSDC Trial" },
+  listed: { es: "WSDC", en: "WSDC" },
   none: { es: "Sin puntos WSDC", en: "No WSDC points" },
 };
 
@@ -105,7 +116,7 @@ export const sizeLabel: Record<FestivalSize, { es: string; en: string }> = {
   masivo: { es: "Masivo", en: "Huge" },
 };
 
-export const costSymbol = (level: number) => "€".repeat(Math.min(3, Math.max(1, level)));
+export const costSymbol = (level?: number) => (level ? "€".repeat(Math.min(3, Math.max(1, level))) : "—");
 
 /** Degradado de portada determinista por festival, siempre dentro de la paleta de la marca. */
 const POSTER_GRADIENTS = [

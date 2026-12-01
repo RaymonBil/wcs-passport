@@ -58,7 +58,7 @@ export const usePassport = create<PassportState>()(
   persist(
     (set) => ({
       lang: "es",
-      origin: "alicante",
+      origin: "madrid",
       view: "grid",
       favorites: [],
       attended: {},
@@ -84,7 +84,12 @@ export const usePassport = create<PassportState>()(
     }),
     {
       name: "wcs-passport",
-      version: 1,
+      version: 2,
+      // v1 permitía salir desde Alicante, Murcia, Valencia…: ahora solo Madrid o Barcelona.
+      migrate: (state) => {
+        const s = (state ?? {}) as Partial<PassportState>;
+        return { ...s, origin: s.origin === "barcelona" ? "barcelona" : "madrid" } as PassportState;
+      },
       storage: createJSONStorage(() => safeStorage),
       // Se rehidrata tras el montaje (ver <Hydrator />) para no romper el HTML estático.
       skipHydration: true,

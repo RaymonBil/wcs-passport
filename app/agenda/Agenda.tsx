@@ -71,7 +71,8 @@ export function Agenda() {
     const list = festivals.filter((f) => (showPast || f.end >= today) && (!onlyFav || favorites.includes(f.slug)));
     const map = new Map<string, typeof list>();
     for (const f of list) {
-      const k = monthKey(f.start);
+      // Los eventos de Nochevieja que empiezan en diciembre de 2026 abren el calendario en enero de 2027.
+      const k = monthKey(f.start < "2027-01-01" ? "2027-01-01" : f.start);
       map.set(k, [...(map.get(k) ?? []), f]);
     }
     return [...map.entries()];
@@ -81,9 +82,9 @@ export function Agenda() {
     <div className="mx-auto max-w-3xl px-4 pt-6">
       <h1 className="font-display text-3xl font-black sm:text-4xl">
         {L("Agenda ", "Calendar ")}
-        <span className="text-neon-gradient">2026–2027</span>
+        <span className="text-neon-gradient">2027</span>
       </h1>
-      <p className="mt-1 text-slate-400">{L("Mes a mes, de octubre a octubre.", "Month by month, October to October.")}</p>
+      <p className="mt-1 text-slate-400">{L("Mes a mes, de enero a diciembre.", "Month by month, January to December.")}</p>
 
       <div className="mt-6">
         <SubscribeCard />
