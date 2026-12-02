@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SwingVester 2027–28
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:swingvester-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20280105
+SUMMARY:(Por confirmar) SwingVester 2027–28 · WCS
+LOCATION:Austria
+GEO:48.1575;14.0289
+DESCRIPTION:Fin de año WSDC en Wels (Austria).\n\n⚠ Fechas por confirmar
+ . Fechas de la edición 2027–28 sin publicar\; mostramos las mismas fech
+ as de fin de año que en 2026–27.\n\nWeb oficial: https://www.swingveste
+ r.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiva
+ l/swingvester-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/swingvester-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SwingVester! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

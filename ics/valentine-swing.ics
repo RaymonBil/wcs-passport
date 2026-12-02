@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valentine Swing 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:valentine-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:Valentine Swing 2027 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Evento WSDC de San Valentín en Suecia.\n\nWeb oficial: http://
+ www.valentineswing.dance\n\nFicha completa: https://raymonbil.github.io/wc
+ s-passport/festival/valentine-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/valentine-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Valentine Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

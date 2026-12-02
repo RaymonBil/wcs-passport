@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:winter-coast-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Winter Coast Swing 2027 · WCS
-LOCATION:Sport & Spa Hotel Vesileppis\, Leppävirta (pista de 450 m²)
+LOCATION:Sport & Spa Hotel Vesileppis\, Leppävirta
 GEO:62.4911;27.7867
 DESCRIPTION:WSDC en un hotel-spa de la región de los lagos de Finlandia: p
  ista\, habitación\, sauna y túnel de esquí bajo el mismo techo.\n\nWeb 

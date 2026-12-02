@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cologne Calling WCS 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cologne-calling-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cologne Calling WCS 2027 · WCS
+LOCATION:Hotel Leonardo Royal Köln\, Dürener Straße 287
+GEO:50.9375;6.9603
+DESCRIPTION:Evento WSDC Trial en Colonia\, en el Hotel Leonardo Royal.\n\nW
+ eb oficial: https://colognecallingwcs.com\n\nFicha completa: https://raymo
+ nbil.github.io/wcs-passport/festival/cologne-calling/
+URL:https://raymonbil.github.io/wcs-passport/festival/cologne-calling/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Cologne Calling WCS! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

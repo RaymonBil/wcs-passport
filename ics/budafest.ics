@@ -9,12 +9,12 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:budafest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270111
 SUMMARY:BudaFest Open WCS Championships 2027 · WCS
-LOCATION:Hotel InterContinental Budapest (algunas clases en la Academia Hú
- ngara de Ciencias)
+LOCATION:Hotel InterContinental Budapest (clases también en la Academia H
+ úngara de Ciencias)
 GEO:47.4977;19.0479
 DESCRIPTION:El «Super Bowl» del WCS europeo: el evento más grande del co
  ntinente\, a orillas del Danubio.\n\nWeb oficial: https://wcs-budafest.com

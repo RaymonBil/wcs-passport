@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Swingside Invitational 2026
+X-WR-CALNAME:Swingside Invitational 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:swingside-invitational-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261026
-SUMMARY:Swingside Invitational 2026 · WCS
+UID:swingside-invitational-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Swingside Invitational 2027 · WCS
 LOCATION:Palais des Congrès de Liège
 GEO:50.6337;5.5793
 DESCRIPTION:Evento 100 % West Coast Swing en el Palacio de Congresos de Lie
- ja.\n\nWeb oficial: https://www.swingside.be/festival-westcoastswing/\n\nF
- icha completa: https://raymonbil.github.io/wcs-passport/festival/swingside
- -invitational/
+ ja.\n\nWeb oficial: http://www.swingside-invitational.com\n\nFicha complet
+ a: https://raymonbil.github.io/wcs-passport/festival/swingside-invitationa
+ l/
 URL:https://raymonbil.github.io/wcs-passport/festival/swingside-invitationa
  l/
 STATUS:CONFIRMED

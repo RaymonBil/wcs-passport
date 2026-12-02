@@ -9,19 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dutch-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
-SUMMARY:(Por confirmar) Dutch Open West Coast Swing 2027 · WCS
+SUMMARY:Dutch Open West Coast Swing 2027 · WCS
 LOCATION:Hotel Asteria\, Venray (sede 2026)
 GEO:51.5259;5.9746
 DESCRIPTION:El evento WSDC histórico de los Países Bajos\, en formato hot
- el.\n\n⚠ Fechas por confirmar. La edición 2026 fue del 12 al 15 de marz
- o. Fechas de 2027 sin publicar.\n\nWeb oficial: https://www.yourdancebuddy
- .com/events/dutch-open-west-coast-swing-2026\n\nFicha completa: https://ra
- ymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
+ el.\n\nWeb oficial: http://www.dutchopenwcs.com\n\nFicha completa: https:/
+ /raymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
 URL:https://raymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SaunaSwing 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:saunaswing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:(Por confirmar) SaunaSwing 2027 · WCS
+LOCATION:Finlandia
+GEO:61.7697;23.0681
+DESCRIPTION:Evento de West Coast Swing de verano en Ikaalinen (Finlandia).\
+ n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos el mi
+ smo fin de semana que en la edición anterior.\n\nFicha completa: https://
+ raymonbil.github.io/wcs-passport/festival/saunaswing/
+URL:https://raymonbil.github.io/wcs-passport/festival/saunaswing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SaunaSwing! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

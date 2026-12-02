@@ -3,24 +3,26 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Scandinavian Open WCS «SNOW» 2026
+X-WR-CALNAME:Scandinavian Open WCS «SNOW» 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:scandinavian-open-snow-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261102
-SUMMARY:Scandinavian Open WCS «SNOW» 2026 · WCS
-LOCATION:Quality Hotel Strawberry Arena\, Estocolmo (Solna)
+UID:scandinavian-open-snow-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:(Por confirmar) Scandinavian Open WCS «SNOW» 2027 · WCS
+LOCATION:Quality Hotel Strawberry Arena\, Solna (Estocolmo)
 GEO:59.3727;18.0005
 DESCRIPTION:El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdi
- co altísimo.\n\nWeb oficial: https://snowcs.se/\n\nFicha completa: https:
- //raymonbil.github.io/wcs-passport/festival/scandinavian-open-snow/
+ co altísimo.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; m
+ ostramos el mismo fin de semana que en 2026.\n\nWeb oficial: https://snowc
+ s.se/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival
+ /scandinavian-open-snow/
 URL:https://raymonbil.github.io/wcs-passport/festival/scandinavian-open-sno
  w/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

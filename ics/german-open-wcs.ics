@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:german-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270809
 SUMMARY:German Open WCS 2027 · WCS
-LOCATION:Ballhaus Freiburg\, Leo-Wohleb-Straße
+LOCATION:Ballhaus Freiburg\, Leo-Wohleb-Str. 1
 GEO:47.9873;7.8406
 DESCRIPTION:El clásico alemán de verano en Friburgo: Strictly y Jack & Ji
  ll en todas las divisiones\, 7 h de clases y 5 fiestas.\n\nWeb oficial: ht

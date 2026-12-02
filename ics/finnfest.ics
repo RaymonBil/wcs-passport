@@ -9,19 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:finnfest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270920
-SUMMARY:(Por confirmar) Finnfest 2027 · WCS
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270921
+SUMMARY:Finnfest 2027 · WCS
 LOCATION:Helsinki Congress Paasitorni (sede 2026)
 GEO:60.1794;24.9535
 DESCRIPTION:El WSDC de Helsinki\, en el histórico Paasitorni\, junto al ma
- r.\n\n⚠ Fechas por confirmar. La edición 2026 fue del 17 al 20 de septi
- embre. Fechas de 2027 sin publicar.\n\nWeb oficial: https://finnfest.fi/\n
- \nFicha completa: https://raymonbil.github.io/wcs-passport/festival/finnfe
- st/
+ r.\n\nWeb oficial: https://finnfest.fi/\n\nFicha completa: https://raymonb
+ il.github.io/wcs-passport/festival/finnfest/
 URL:https://raymonbil.github.io/wcs-passport/festival/finnfest/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

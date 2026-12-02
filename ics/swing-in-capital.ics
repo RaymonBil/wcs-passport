@@ -9,12 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-in-capital-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Swing in Capital 2027 · WCS
-LOCATION:Hotel Capannelle ****\, junto al Parque de la Vía Apia Antigua\, 
- Roma
+LOCATION:Hotel Capannelle\, Via Siderno 37\, Roma
 GEO:41.8317;12.5631
 DESCRIPTION:WSDC en Roma en primavera\, en un hotel junto a la Vía Apia An
  tigua\, con niveles de nombres romanos.\n\nWeb oficial: https://swingincap

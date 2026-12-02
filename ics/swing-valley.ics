@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swing Valley 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:swing-valley-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Swing Valley 2027 · WCS
+LOCATION:Austria
+GEO:47.1714;13.1003
+DESCRIPTION:WSDC Trial en el valle de Gastein (Alpes de Salzburgo).\n\nWeb 
+ oficial: http://swing-valley.com\n\nFicha completa: https://raymonbil.gith
+ ub.io/wcs-passport/festival/swing-valley/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-valley/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing Valley! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

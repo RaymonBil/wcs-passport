@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Year's Swing Fling 2027–28
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:new-years-swing-fling-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20280104
+SUMMARY:(Por confirmar) New Year's Swing Fling 2027–28 · WCS
+LOCATION:Reino Unido
+GEO:51.5072;-0.1276
+DESCRIPTION:Fin de año WSDC en Londres.\n\n⚠ Fechas por confirmar. Fecha
+ s de la edición 2027–28 sin publicar\; mostramos las mismas fechas de f
+ in de año que en 2026–27.\n\nWeb oficial: https://www.nysf.uk/\n\nFicha
+  completa: https://raymonbil.github.io/wcs-passport/festival/new-years-swi
+ ng-fling-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/new-years-swing-fling
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para New Year's Swing Fling! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

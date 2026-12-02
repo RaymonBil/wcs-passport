@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-in-paris-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:Swing In Paris 2027 · WCS
-LOCATION:Le Méridien Paris Arc de Triomphe
+LOCATION:Le Méridien Arc de Triomphe\, París
 GEO:48.8794;2.2846
 DESCRIPTION:Evento WSDC Trial en pleno París\, en el mismo hotel que el Pa
  ris Swing Classic.\n\nWeb oficial: https://swing-in-paris.com/en\n\nFicha 

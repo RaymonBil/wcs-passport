@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Infinite Swing Munich 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:infinite-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Infinite Swing Munich 2027 · WCS
+LOCATION:INFINITY Hotel & Conference Resort Munich
+GEO:48.1351;11.582
+DESCRIPTION:WSDC Registry en el INFINITY Hotel de Múnich.\n\nWeb oficial: 
+ https://www.infinite-swing.com/\n\nFicha completa: https://raymonbil.githu
+ b.io/wcs-passport/festival/infinite-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/infinite-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Infinite Swing Munich! Prepara la malet
+ a 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

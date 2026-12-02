@@ -3,279 +3,13 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WCS Passport 2026–2027 · Festivales de West Coast Swing
+X-WR-CALNAME:WCS Passport 2027 · Festivales de West Coast Swing
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:augsburg-westie-station-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261026
-SUMMARY:Augsburg Westie Station 2026 · WCS
-LOCATION:Hep Cat Club\, Augsburgo
-GEO:48.3705;10.8978
-DESCRIPTION:Evento WSDC con estética «street style» en una escuela de sw
- ing de Augsburgo.\n\nWeb oficial: https://hepcatclub.com/\n\nFicha complet
- a: https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-stati
- on/
-URL:https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-stati
- on/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Augsburg Westie Station! Prepara la mal
- eta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:swingside-invitational-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261026
-SUMMARY:Swingside Invitational 2026 · WCS
-LOCATION:Palais des Congrès de Liège
-GEO:50.6337;5.5793
-DESCRIPTION:Evento 100 % West Coast Swing en el Palacio de Congresos de Lie
- ja.\n\nWeb oficial: https://www.swingside.be/festival-westcoastswing/\n\nF
- icha completa: https://raymonbil.github.io/wcs-passport/festival/swingside
- -invitational/
-URL:https://raymonbil.github.io/wcs-passport/festival/swingside-invitationa
- l/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Swingside Invitational! Prepara la male
- ta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:scandinavian-open-snow-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261102
-SUMMARY:Scandinavian Open WCS «SNOW» 2026 · WCS
-LOCATION:Quality Hotel Strawberry Arena\, Estocolmo (Solna)
-GEO:59.3727;18.0005
-DESCRIPTION:El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdi
- co altísimo.\n\nWeb oficial: https://snowcs.se/\n\nFicha completa: https:
- //raymonbil.github.io/wcs-passport/festival/scandinavian-open-snow/
-URL:https://raymonbil.github.io/wcs-passport/festival/scandinavian-open-sno
- w/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Scandinavian Open WCS «SNOW»! Prepara
-  la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:warsaw-halloween-swing-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261103
-SUMMARY:Warsaw Halloween Swing 2026 · WCS
-LOCATION:The Westin Warsaw
-GEO:52.2337;20.9963
-DESCRIPTION:11.º aniversario de la fiesta de disfraces más grande del WCS
-  europeo\, en el Westin de Varsovia.\n\nWeb oficial: https://warsawhallowe
- enswing.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/f
- estival/warsaw-halloween-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/warsaw-halloween-swin
- g/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Warsaw Halloween Swing! Prepara la male
- ta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:westie-pink-city-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261109
-SUMMARY:Westie Pink City 2026 · WCS
-LOCATION:NH Toulouse Airport ****\, Blagnac
-GEO:43.6455;1.3745
-DESCRIPTION:El WSDC del suroeste francés en un hotel junto al aeropuerto d
- e Toulouse: workshops por niveles\, J&J y Strictly.\n\nWeb oficial: https:
- //www.westiepinkcity.fr/\n\nFicha completa: https://raymonbil.github.io/wc
- s-passport/festival/westie-pink-city/
-URL:https://raymonbil.github.io/wcs-passport/festival/westie-pink-city/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Westie Pink City! Prepara la maleta 
- 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:westies-angels-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261116
-SUMMARY:Westie's Angels 2026 · WCS
-LOCATION:Hotel Logis Est\, Saint-Maurice-de-Beynost (Lyon)
-GEO:45.8253;5.0006
-DESCRIPTION:Fin de semana WSDC centrado en el estilo individual (solo styli
- ng)\, con intensivo de musicalidad.\n\nWeb oficial: https://www.frenchywes
- ty.com/westiesangels\n\nFicha completa: https://raymonbil.github.io/wcs-pa
- ssport/festival/westies-angels/
-URL:https://raymonbil.github.io/wcs-passport/festival/westies-angels/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Westie's Angels! Prepara la maleta 🕺
- 💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:flowstate-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261116
-SUMMARY:Flowstate 2026 · WCS
-LOCATION:Thistle Hotel Heathrow Terminal 5\, Bath Road\, Longford
-GEO:51.4813;-0.5016
-DESCRIPTION:Festival de West Coast Swing y Zouk junto a Heathrow\, con Jack
-  & Jill WSDC y BZDC.\n\nWeb oficial: https://flowstatefest.com/\n\nFicha c
- ompleta: https://raymonbil.github.io/wcs-passport/festival/flowstate/
-URL:https://raymonbil.github.io/wcs-passport/festival/flowstate/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Flowstate! Prepara la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:autumn-swing-challenge-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261116
-SUMMARY:Autumn Swing Challenge 2026 · WCS
-LOCATION:Aquincum Hotel Budapest
-GEO:47.5486;19.0466
-DESCRIPTION:El WSDC otoñal de Budapest\, con división Rising Star y un ca
- rtel de profesores de lujo.\n\nWeb oficial: https://www.asc-budapest.com/\
- n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/autum
- n-swing-challenge/
-URL:https://raymonbil.github.io/wcs-passport/festival/autumn-swing-challeng
- e/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Autumn Swing Challenge! Prepara la male
- ta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:project-switch-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261130
-SUMMARY:Project Switch 2026 · WCS
-LOCATION:Tumblingerstraße 34a\, Múnich
-GEO:48.1236;11.5532
-DESCRIPTION:El evento del cambio de rol: aprende a bailar tu segundo rol co
- n Clem & Evi y compite en equipos que rotan.\n\nWeb oficial: https://www.r
- egioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblin
- gerstrasse-34a-2026-11-27-lnRvXQbj6D\n\nFicha completa: https://raymonbil.
- github.io/wcs-passport/festival/project-switch/
-URL:https://raymonbil.github.io/wcs-passport/festival/project-switch/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Project Switch! Prepara la maleta 🕺
- 💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:winter-white-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261207
-SUMMARY:Winter White WCS 2026 · WCS
-LOCATION:Scandic Oslo Airport\, Ravinevegen 15\, Gardermoen (sede nueva)
-GEO:60.1958;11.1006
-DESCRIPTION:Evento WSDC íntimo y acogedor en Noruega\, junto al aeropuerto
-  de Oslo.\n\nWeb oficial: https://www.winterwhite.no/\n\nFicha completa: h
- ttps://raymonbil.github.io/wcs-passport/festival/winter-white/
-URL:https://raymonbil.github.io/wcs-passport/festival/winter-white/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Winter White WCS! Prepara la maleta 
- 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:berlin-swing-revolution-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berlin Swing Revolution 2026 · WCS
-LOCATION:Werk36\, Berlín
-GEO:52.5163;13.4545
-DESCRIPTION:WSDC en Berlín en plena temporada de mercadillos navideños\, 
- con 9 horas de workshops.\n\nWeb oficial: https://berlinswingrevolution.co
- m/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/be
- rlin-swing-revolution/
-URL:https://raymonbil.github.io/wcs-passport/festival/berlin-swing-revoluti
- on/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Berlin Swing Revolution! Prepara la mal
- eta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:santa-swing-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261215
-SUMMARY:Santa Swing 2026 · WCS
-LOCATION:Galaxy Hotel ****\, junto al Vístula\, Cracovia
-GEO:50.0477;19.9371
-DESCRIPTION:WSDC navideño en Cracovia\, organizado por Skalski Dance en un
-  hotel junto al Vístula.\n\nWeb oficial: https://www.santaswing.pl/\n\nFi
- cha completa: https://raymonbil.github.io/wcs-passport/festival/santa-swin
- g/
-URL:https://raymonbil.github.io/wcs-passport/festival/santa-swing/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Santa Swing! Prepara la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:new-years-swing-fling-2026–27@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270104
 SUMMARY:New Year's Swing Fling 2026–27 · WCS
@@ -298,12 +32,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:swingvester-2026–27@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270105
 SUMMARY:SwingVester 2026–27 · WCS
-LOCATION:Tanzschule Hippmann\, Pollheimerstraße 7\, Wels (≈ 2.000 m² en
-  7 salas)
+LOCATION:Wels (Austria)
 GEO:48.1597;14.0283
 DESCRIPTION:Cinco días de baile para despedir el año en Austria: 2.000 m
  ² de pista en siete salas y competición WSDC.\n\nWeb oficial: https://ww
@@ -319,13 +52,33 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:westie-gala-2026–27@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270104
+SUMMARY:Westie Gala 2026–27 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Edición de Nochevieja en Estocolmo con competiciones oficiales
+  WSDC.\n\nWeb oficial: http://www.westiegala.com\n\nFicha completa: https:
+ //raymonbil.github.io/wcs-passport/festival/westie-gala/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-gala/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Gala! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:budafest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270111
 SUMMARY:BudaFest Open WCS Championships 2027 · WCS
-LOCATION:Hotel InterContinental Budapest (algunas clases en la Academia Hú
- ngara de Ciencias)
+LOCATION:Hotel InterContinental Budapest (clases también en la Academia H
+ úngara de Ciencias)
 GEO:47.4977;19.0479
 DESCRIPTION:El «Super Bowl» del WCS europeo: el evento más grande del co
  ntinente\, a orillas del Danubio.\n\nWeb oficial: https://wcs-budafest.com
@@ -342,8 +95,29 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cologne-calling-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cologne Calling WCS 2027 · WCS
+LOCATION:Hotel Leonardo Royal Köln\, Dürener Straße 287
+GEO:50.9375;6.9603
+DESCRIPTION:Evento WSDC Trial en Colonia\, en el Hotel Leonardo Royal.\n\nW
+ eb oficial: https://colognecallingwcs.com\n\nFicha completa: https://raymo
+ nbil.github.io/wcs-passport/festival/cologne-calling/
+URL:https://raymonbil.github.io/wcs-passport/festival/cologne-calling/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Cologne Calling WCS! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:avignon-city-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:Avignon City Swing 2027 · WCS
@@ -365,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:swing-resolution-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270126
 SUMMARY:Swing Resolution 2027 · WCS
@@ -387,11 +161,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:swing-in-paris-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:Swing In Paris 2027 · WCS
-LOCATION:Le Méridien Paris Arc de Triomphe
+LOCATION:Le Méridien Arc de Triomphe\, París
 GEO:48.8794;2.2846
 DESCRIPTION:Evento WSDC Trial en pleno París\, en el mismo hotel que el Pa
  ris Swing Classic.\n\nWeb oficial: https://swing-in-paris.com/en\n\nFicha 
@@ -408,17 +182,60 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cosmic-connection-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270126
+SUMMARY:The Cosmic Connection 2027 · WCS
+LOCATION:Noruega
+GEO:59.9139;10.7522
+DESCRIPTION:Fin de semana de West Coast Swing en Oslo\, incluido en el cale
+ ndario de la WSDC.\n\nWeb oficial: http://www.thecosmic.dance\n\nFicha com
+ pleta: https://raymonbil.github.io/wcs-passport/festival/cosmic-connection
+ /
+URL:https://raymonbil.github.io/wcs-passport/festival/cosmic-connection/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para The Cosmic Connection! Prepara la malet
+ a 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swing-and-snow-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Swing & Snow 2027 · WCS
+LOCATION:Rusia
+GEO:59.9311;30.3609
+DESCRIPTION:Weekend de invierno de San Petersburgo (15.ª edición)\, WSDC 
+ Registry.\n\nWeb oficial: http://swingandsnow.ru\n\nFicha completa: https:
+ //raymonbil.github.io/wcs-passport/festival/swing-and-snow/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-and-snow/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing & Snow! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:swingtzerland-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Swingtzerland 2027 · WCS
 LOCATION:Zúrich (sede en la web oficial)
 GEO:47.3769;8.5417
 DESCRIPTION:El clásico suizo de alta gama en Zúrich: nivel altísimo\, or
- ganización impecable y precios a juego.\n\nWeb oficial: http://www.swingt
- zerland.ch/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fe
- stival/swingtzerland/
+ ganización impecable y precios a juego.\n\nWeb oficial: https://swingtzer
+ land.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
+ ival/swingtzerland/
 URL:https://raymonbil.github.io/wcs-passport/festival/swingtzerland/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -431,11 +248,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trinity-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:Trinity Swing 2027 · WCS
-LOCATION:Carrickdale Hotel & Spa ****\, Dundalk
+LOCATION:Carrickdale Hotel & Spa\, Dundalk
 GEO:54.0544;-6.3333
 DESCRIPTION:El primer evento WSDC de Irlanda\, en un hotel-spa: 4 niveles d
  e workshops\, 3 noches y 2 salones.\n\nWeb oficial: https://www.trinityswi
@@ -453,7 +270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:euro-dance-festival-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270215
 SUMMARY:Euro Dance Festival (WSDC) 2027 · WCS
@@ -475,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:arousa-westie-fest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
 SUMMARY:Arousa Westie Fest 2027 · WCS
@@ -496,8 +313,30 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:carnival-swing-koln-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:Carnival Swing 2027 · WCS
+LOCATION:Tanzschule tanzraum Köln Zentrum\, Salierring 33
+GEO:50.9375;6.9603
+DESCRIPTION:Festival social de West Coast Swing en Colonia\, en pleno carna
+ val.\n\nWeb oficial: https://www.tickettailor.com/events/tanzschuletanzrau
+ m/2060010\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
+ ival/carnival-swing-koln/
+URL:https://raymonbil.github.io/wcs-passport/festival/carnival-swing-koln/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Carnival Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:prague-alchemy-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Prague Alchemy Swing 2027 · WCS
@@ -517,12 +356,33 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:valentine-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270223
+SUMMARY:Valentine Swing 2027 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Evento WSDC de San Valentín en Suecia.\n\nWeb oficial: http://
+ www.valentineswing.dance\n\nFicha completa: https://raymonbil.github.io/wc
+ s-passport/festival/valentine-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/valentine-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Valentine Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:paris-swing-classic-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Paris Swing Classic 2027 · WCS
-LOCATION:Le Méridien Paris Arc de Triomphe (≈ 2.000 m² de pista)
+LOCATION:Le Méridien Paris Arc de Triomphe
 GEO:48.8794;2.2846
 DESCRIPTION:Gran WSDC parisino con unos 2.000 m² de pista en un cuatro est
  rellas junto a los Campos Elíseos.\n\nWeb oficial: https://parisswingclas
@@ -540,11 +400,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-coast-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Winter Coast Swing 2027 · WCS
-LOCATION:Sport & Spa Hotel Vesileppis\, Leppävirta (pista de 450 m²)
+LOCATION:Sport & Spa Hotel Vesileppis\, Leppävirta
 GEO:62.4911;27.7867
 DESCRIPTION:WSDC en un hotel-spa de la región de los lagos de Finlandia: p
  ista\, habitación\, sauna y túnel de esquí bajo el mismo techo.\n\nWeb 
@@ -561,20 +421,39 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:norway-westie-fest-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270309
+SUMMARY:Norway Westie Fest 2027 · WCS
+LOCATION:Quality Airport Hotel Værnes\, Stjørdal
+GEO:63.4573;10.924
+DESCRIPTION:Evento WSDC junto al aeropuerto de Trondheim.\n\nWeb oficial: h
+ ttps://www.norwaywestiefest.com/\n\nFicha completa: https://raymonbil.gith
+ ub.io/wcs-passport/festival/norway-westie-fest/
+URL:https://raymonbil.github.io/wcs-passport/festival/norway-westie-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Norway Westie Fest! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dutch-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
-SUMMARY:(Por confirmar) Dutch Open West Coast Swing 2027 · WCS
+SUMMARY:Dutch Open West Coast Swing 2027 · WCS
 LOCATION:Hotel Asteria\, Venray (sede 2026)
 GEO:51.5259;5.9746
 DESCRIPTION:El evento WSDC histórico de los Países Bajos\, en formato hot
- el.\n\n⚠ Fechas por confirmar. La edición 2026 fue del 12 al 15 de marz
- o. Fechas de 2027 sin publicar.\n\nWeb oficial: https://www.yourdancebuddy
- .com/events/dutch-open-west-coast-swing-2026\n\nFicha completa: https://ra
- ymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
+ el.\n\nWeb oficial: http://www.dutchopenwcs.com\n\nFicha completa: https:/
+ /raymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
 URL:https://raymonbil.github.io/wcs-passport/festival/dutch-open-wcs/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -584,8 +463,29 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:westie-spring-thing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Westie Spring Thing 2027 · WCS
+LOCATION:Hungría
+GEO:47.4979;19.0402
+DESCRIPTION:WSDC Registry de primavera en Budapest.\n\nWeb oficial: https:/
+ /westiespringthing.com\n\nFicha completa: https://raymonbil.github.io/wcs-
+ passport/festival/westie-spring-thing/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-spring-thing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Spring Thing! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:west-in-lyon-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 SUMMARY:West In Lyon 2027 · WCS
@@ -607,7 +507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:king-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270323
 SUMMARY:King Swing 2027 · WCS
@@ -627,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uk-wcs-championships-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270330
 SUMMARY:UK West Coast Swing Championships 2027 · WCS
@@ -648,13 +548,34 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:arctic-westie-fest-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270406
+SUMMARY:Arctic Westie Fest 2027 · WCS
+LOCATION:Scandic Ishavshotel\, Tromsø
+GEO:69.6492;18.9553
+DESCRIPTION:El evento de West Coast Swing más al norte: Tromsø\, bajo la 
+ aurora boreal.\n\nWeb oficial: https://www.arcticwestiefest.no\n\nFicha co
+ mpleta: https://raymonbil.github.io/wcs-passport/festival/arctic-westie-fe
+ st/
+URL:https://raymonbil.github.io/wcs-passport/festival/arctic-westie-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Arctic Westie Fest! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:swing-in-capital-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Swing in Capital 2027 · WCS
-LOCATION:Hotel Capannelle ****\, junto al Parque de la Vía Apia Antigua\, 
- Roma
+LOCATION:Hotel Capannelle\, Via Siderno 37\, Roma
 GEO:41.8317;12.5631
 DESCRIPTION:WSDC en Roma en primavera\, en un hotel junto a la Vía Apia An
  tigua\, con niveles de nombres romanos.\n\nWeb oficial: https://swingincap
@@ -671,22 +592,62 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:franconian-swing-project-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270413
+SUMMARY:Franconian Swing Project 2027 · WCS
+LOCATION:Alemania
+GEO:49.4521;11.0767
+DESCRIPTION:WSDC Trial en Núremberg.\n\nWeb oficial: https://franconian-sw
+ ing-project.de\n\nFicha completa: https://raymonbil.github.io/wcs-passport
+ /festival/franconian-swing-project/
+URL:https://raymonbil.github.io/wcs-passport/festival/franconian-swing-proj
+ ect/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Franconian Swing Project! Prepara la ma
+ leta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slovenian-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270420
+SUMMARY:Slovenian Open 2027 · WCS
+LOCATION:Eslovenia
+GEO:46.0569;14.5058
+DESCRIPTION:Primer evento WSDC de Eslovenia\, en Liubliana.\n\nWeb oficial:
+  https://slovenianopen.dance/\n\nFicha completa: https://raymonbil.github.
+ io/wcs-passport/festival/slovenian-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/slovenian-open/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Slovenian Open! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:westy-nantes-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
-SUMMARY:(Por confirmar) Westy Nantes 2027 · WCS
+SUMMARY:Westy Nantes 2027 · WCS
 LOCATION:Sure Hotel by Best Western Nantes Beaujoire\, 27 Rue du Chemin Rou
  ge
 GEO:47.2558;-1.5209
 DESCRIPTION:Evento regional asequible en Nantes\, con la técnica de la esc
- uela francesa.\n\n⚠ Fechas por confirmar. Facebook indica que empieza el
-  16 de abril de 2027\; otro listado da del 15 al 18 «por confirmar».\n\n
- Web oficial: https://www.facebook.com/p/Page-Westy-Nantes-61553121058244/\
- n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/westy
- -nantes/
+ uela francesa.\n\nWeb oficial: https://www.westynantes.com/\n\nFicha compl
+ eta: https://raymonbil.github.io/wcs-passport/festival/westy-nantes/
 URL:https://raymonbil.github.io/wcs-passport/festival/westy-nantes/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -697,11 +658,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:detonation-dance-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270427
 SUMMARY:Detonation Dance 2027 · WCS
-LOCATION:Hilton / DoubleTree by Hilton Manchester Airport
+LOCATION:Manchester Airport Hilton
 GEO:53.3626;-2.2737
 DESCRIPTION:Weekender de primavera junto al aeropuerto de Manchester\, con 
  Jack & Jill WSDC\, Strictly y programa «Zero to Hero».\n\nWeb oficial: h
@@ -718,8 +679,50 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:swingin-festival-bonn-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:SwingIn Festival 2027 · WCS
+LOCATION:Alemania
+GEO:50.7374;7.0982
+DESCRIPTION:Evento WSDC en Bonn.\n\nWeb oficial: http://www.swinginfestival
+ .de\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/s
+ wingin-festival-bonn/
+URL:https://raymonbil.github.io/wcs-passport/festival/swingin-festival-bonn
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SwingIn Festival! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:honey-fest-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Honey Fest 2027 · WCS
+LOCATION:Rusia
+GEO:54.7388;55.9721
+DESCRIPTION:Evento WSDC en Ufá (Rusia).\n\nWeb oficial: https://t.me/honey
+ fest\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/
+ honey-fest/
+URL:https://raymonbil.github.io/wcs-passport/festival/honey-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Honey Fest! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:beemad-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270503
 SUMMARY:BeeMAD 2027 · WCS
@@ -739,21 +742,41 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:nordic-wcs-championships-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270504
+SUMMARY:Nordic WCS Championships 2027 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:El primer evento WSDC de Escandinavia\, en Estocolmo.\n\nWeb of
+ icial: http://www.nordicwcschamps.com\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/nordic-wcs-championships/
+URL:https://raymonbil.github.io/wcs-passport/festival/nordic-wcs-championsh
+ ips/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Nordic WCS Championships! Prepara la ma
+ leta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:french-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270511
-SUMMARY:(Por confirmar) French Open WCS 2027 · WCS
+SUMMARY:French Open WCS 2027 · WCS
 LOCATION:París (sede en la web oficial)
 GEO:48.8566;2.3522
 DESCRIPTION:Uno de los tres grandes de Europa: nivel élite y escaparate de
-  routines antes de la temporada estadounidense.\n\n⚠ Fechas por confirma
- r. La WSDC lo lista del 5 al 10 de mayo y Westie Hub del 7 al 9: los días
-  centrales del evento serían del 7 al 9.\n\nWeb oficial: https://westiehu
- b.dance/events/french-open-2027\n\nFicha completa: https://raymonbil.githu
- b.io/wcs-passport/festival/french-open-wcs/
+  routines antes de la temporada estadounidense.\n\nWeb oficial: https://we
+ stiehub.dance/events/french-open-2027\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/french-open-wcs/
 URL:https://raymonbil.github.io/wcs-passport/festival/french-open-wcs/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -764,20 +787,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:med-in-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
-SUMMARY:(Por confirmar) Med in Swing 2027 · WCS
+SUMMARY:Med in Swing 2027 · WCS
 LOCATION:The Mediterranean Hall\, Toulon (recinto en un camping)
 GEO:43.1242;5.928
 DESCRIPTION:Festival internacional en la Costa Azul\, organizado por Bret &
-  Joëlle Navarre\, con niveles WSDC y niveles sociales.\n\n⚠ Fechas por 
- confirmar. La tabla de la WSDC indica del 14 al 17 de mayo\, pero su texto
-  menciona del 25 al 28 de junio. La edición 2026 fue del 7 al 10 de mayo.
- \n\nWeb oficial: https://www.facebook.com/MedInSwing/\n\nFicha completa: h
- ttps://raymonbil.github.io/wcs-passport/festival/med-in-swing/
+  Joëlle Navarre\, con niveles WSDC y niveles sociales.\n\nWeb oficial: ht
+ tps://www.medinswing.rocks/\n\nFicha completa: https://raymonbil.github.io
+ /wcs-passport/festival/med-in-swing/
 URL:https://raymonbil.github.io/wcs-passport/festival/med-in-swing/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -787,12 +808,75 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:swing-of-music-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270519
+SUMMARY:Swing of Music (SOM) 2027 · WCS
+LOCATION:Tanzschule Hippmann (Gerstlhaus)\, Pollheimerstraße 7\, Wels
+GEO:48.1575;14.0289
+DESCRIPTION:WSDC Trial en Wels\, en la escuela Hippmann.\n\nWeb oficial: ht
+ tps://www.swingofmusic.com/\n\nFicha completa: https://raymonbil.github.io
+ /wcs-passport/festival/swing-of-music/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-of-music/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing of Music (SOM)! Prepara la maleta
+  🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spring-time-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270525
+SUMMARY:Spring Time Swing 2027 · WCS
+LOCATION:M.A.K. Studios\, Kaiser-Joseph-Straße 268\, Friburgo
+GEO:47.999;7.8421
+DESCRIPTION:WSDC Registry en Friburgo con 6 parejas de profesores.\n\nWeb o
+ ficial: https://springtimeswing.com/\n\nFicha completa: https://raymonbil.
+ github.io/wcs-passport/festival/spring-time-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/spring-time-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Spring Time Swing! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hungarian-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:Hungarian Open 2027 · WCS
+LOCATION:Hungría
+GEO:47.4979;19.0402
+DESCRIPTION:Evento WSDC de primavera en Budapest.\n\nWeb oficial: https://w
+ cs-ho.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
+ tival/hungarian-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/hungarian-open/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Hungarian Open! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:festival-city-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270608
 SUMMARY:Festival City Swing 2027 · WCS
-LOCATION:Britannia Hotel\, Newcastle Airport
+LOCATION:Britannia Hotel Newcastle Airport
 GEO:55.0375;-1.6918
 DESCRIPTION:Evento WSDC organizado por WCS Edinburgh y Moonshine\, junto al
   aeropuerto de Newcastle.\n\nWeb oficial: https://moonshinedance.com/festi
@@ -809,8 +893,29 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:d-town-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:D-Town Swing 2027 · WCS
+LOCATION:Alemania
+GEO:51.2277;6.7735
+DESCRIPTION:«80 horas non-stop» de West Coast Swing en Düsseldorf.\n\nWe
+ b oficial: http://www.d-townswing.com\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/d-town-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/d-town-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para D-Town Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:baltic-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270615
 SUMMARY:Baltic Swing 2027 · WCS
@@ -830,12 +935,75 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:baroque-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:BaroqueSwing Ludwigsburg 2027 · WCS
+LOCATION:Tanzsport-Akademie MonRo\, Friedenstraße 88\, Ludwigsburg
+GEO:48.8975;9.1916
+DESCRIPTION:Evento Registry en Ludwigsburg\, con parte al aire libre.\n\nWe
+ b oficial: https://baroqueswing.com/\n\nFicha completa: https://raymonbil.
+ github.io/wcs-passport/festival/baroque-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/baroque-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para BaroqueSwing Ludwigsburg! Prepara la ma
+ leta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milan-swing-vibes-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Milan Swing Vibes 2027 · WCS
+LOCATION:Grand Hotel Barone di Sassj\, Sesto San Giovanni (Milán)
+GEO:45.5376;9.2397
+DESCRIPTION:Evento WSDC de verano en Milán.\n\nWeb oficial: https://www.ms
+ v.westcoastswingmilan.com/\n\nFicha completa: https://raymonbil.github.io/
+ wcs-passport/festival/milan-swing-vibes/
+URL:https://raymonbil.github.io/wcs-passport/festival/milan-swing-vibes/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Milan Swing Vibes! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neverland-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270629
+SUMMARY:NeverlandSwing (Dutch Swing Championships) 2027 · WCS
+LOCATION:CanDance Studios\, Isolatorweg 28\, Ámsterdam
+GEO:52.3676;4.9041
+DESCRIPTION:Campeonato neerlandés\, WSDC Registry\, en Ámsterdam.\n\nWeb 
+ oficial: http://www.neverlandswing.com\n\nFicha completa: https://raymonbi
+ l.github.io/wcs-passport/festival/neverland-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/neverland-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para NeverlandSwing (Dutch Swing Championshi
+ ps)! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:french-connection-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270629
 SUMMARY:French Connection WCS 2027 · WCS
-LOCATION:Centre des Congrès de l'Impérial Palace\, Annecy
+LOCATION:L'Impérial Palace\, Annecy
 GEO:45.9031;6.1449
 DESCRIPTION:El festival más bonito del circuito: palacio de congresos a or
  illas del lago de Annecy\, con los Alpes de fondo.\n\nWeb oficial: https:/
@@ -853,21 +1021,63 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:swing-valley-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Swing Valley 2027 · WCS
+LOCATION:Austria
+GEO:47.1714;13.1003
+DESCRIPTION:WSDC Trial en el valle de Gastein (Alpes de Salzburgo).\n\nWeb 
+ oficial: http://swing-valley.com\n\nFicha completa: https://raymonbil.gith
+ ub.io/wcs-passport/festival/swing-valley/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-valley/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing Valley! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saunaswing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:(Por confirmar) SaunaSwing 2027 · WCS
+LOCATION:Finlandia
+GEO:61.7697;23.0681
+DESCRIPTION:Evento de West Coast Swing de verano en Ikaalinen (Finlandia).\
+ n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos el mi
+ smo fin de semana que en la edición anterior.\n\nFicha completa: https://
+ raymonbil.github.io/wcs-passport/festival/saunaswing/
+URL:https://raymonbil.github.io/wcs-passport/festival/saunaswing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SaunaSwing! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mediterranean-open-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270708
-DTEND;VALUE=DATE:20270713
-SUMMARY:(Por confirmar) Mediterranean Open WCS 2027 · WCS
+DTEND;VALUE=DATE:20270712
+SUMMARY:(Cancelado) Mediterranean Open WCS 2027 · WCS
 LOCATION:Hotel Don Ángel\, Santa Susanna (Barcelona)
 GEO:41.6345;2.7108
 DESCRIPTION:Sun\, sea & swing: WSDC en un resort de playa del Maresme\, con
-  fiestas en la piscina y pistas enormes.\n\n⚠ Fechas por confirmar. Fech
- as de 2027 aún no publicadas. La edición 2026 fue del 9 al 13 de julio\;
-  la estimación sigue ese patrón.\n\nWeb oficial: https://mediterraneanop
- enwcs.com/en/home/\n\nFicha completa: https://raymonbil.github.io/wcs-pass
- port/festival/mediterranean-open/
+  fiestas en la piscina y pistas enormes.\n\n✖ Cancelado en 2027. La orga
+ nización ha comunicado oficialmente que en 2027 no se celebra. La fecha q
+ ue ves es la de la edición 2026 (9–12 jul)\, solo como referencia.\n\nW
+ eb oficial: https://mediterraneanopenwcs.com/en/home/\n\nFicha completa: h
+ ttps://raymonbil.github.io/wcs-passport/festival/mediterranean-open/
 URL:https://raymonbil.github.io/wcs-passport/festival/mediterranean-open/
-STATUS:TENTATIVE
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -877,22 +1087,125 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:summer-birthday-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Summer Birthday Swing 2027 · WCS
+LOCATION:Alemania
+GEO:50.9375;6.9603
+DESCRIPTION:Fin de semana de West Coast Swing en Colonia.\n\nFicha completa
+ : https://raymonbil.github.io/wcs-passport/festival/summer-birthday-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/summer-birthday-swing
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Summer Birthday Swing! Prepara la malet
+ a 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swinglab-berlin-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270720
+SUMMARY:SwingLab Berlin 2027 · WCS
+LOCATION:Vienna House by Wyndham Andel's Berlin
+GEO:52.52;13.405
+DESCRIPTION:WSDC Trial en Berlín (2.ª edición).\n\nWeb oficial: https://
+ www.swinglab-berlin.com/\n\nFicha completa: https://raymonbil.github.io/wc
+ s-passport/festival/swinglab-berlin/
+URL:https://raymonbil.github.io/wcs-passport/festival/swinglab-berlin/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SwingLab Berlin! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rock-the-barn-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:Rock the Barn 2027 · WCS
+LOCATION:Suecia
+GEO:63.8258;20.263
+DESCRIPTION:Evento WSDC en el norte de Suecia\, en Gräsmyr (cerca de Umeå
+ ).\n\nWeb oficial: https://rockthebarn.se\n\nFicha completa: https://raymo
+ nbil.github.io/wcs-passport/festival/rock-the-barn/
+URL:https://raymonbil.github.io/wcs-passport/festival/rock-the-barn/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Rock the Barn! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcs-nights-spb-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:St. Petersburg WCS Nights 2027 · WCS
+LOCATION:AZIMUT City Hotel\, Lermontovsky Prospekt 43/1
+GEO:59.9311;30.3609
+DESCRIPTION:Evento de verano en San Petersburgo.\n\nWeb oficial: http://wcs
+ nights.ru\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
+ ival/wcs-nights-spb/
+URL:https://raymonbil.github.io/wcs-passport/festival/wcs-nights-spb/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para St. Petersburg WCS Nights! Prepara la m
+ aleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sea-sun-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270727
+SUMMARY:Sea Sun & Swing 2027 · WCS
+LOCATION:Palais des Congrès Cap d'Agde Méditerranée
+GEO:43.2802;3.505
+DESCRIPTION:WSDC Registry junto al Mediterráneo\; en 2027 pasa de 7 a 4 d
+ ías.\n\nWeb oficial: https://seasunswing.fr/\n\nFicha completa: https://r
+ aymonbil.github.io/wcs-passport/festival/sea-sun-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/sea-sun-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Sea Sun & Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lisbon-westie-fest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270802
-SUMMARY:(Por confirmar) Lisbon Westie Fest 2027 · WCS
+SUMMARY:Lisbon Westie Fest 2027 · WCS
 LOCATION:VIP Executive Santa Iria Hotel **** (cerca del aeropuerto de Lisbo
  a)
 GEO:38.8463;-9.0898
 DESCRIPTION:WSDC de verano en Lisboa: hotel junto al aeropuerto\, comunidad
-  portuguesa creciente y una ciudad preciosa para alargar el viaje.\n\n⚠ 
- Fechas por confirmar. La edición 2026 fue del 30 de julio al 2 de agosto.
-  Fechas de 2027 aún no publicadas.\n\nWeb oficial: https://lisbonwestiefe
- st.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiv
- al/lisbon-westie-fest/
+  portuguesa creciente y una ciudad preciosa para alargar el viaje.\n\nWeb 
+ oficial: https://lisbonwestiefest.com/\n\nFicha completa: https://raymonbi
+ l.github.io/wcs-passport/festival/lisbon-westie-fest/
 URL:https://raymonbil.github.io/wcs-passport/festival/lisbon-westie-fest/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -902,12 +1215,54 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infinite-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:Infinite Swing Munich 2027 · WCS
+LOCATION:INFINITY Hotel & Conference Resort Munich
+GEO:48.1351;11.582
+DESCRIPTION:WSDC Registry en el INFINITY Hotel de Múnich.\n\nWeb oficial: 
+ https://www.infinite-swing.com/\n\nFicha completa: https://raymonbil.githu
+ b.io/wcs-passport/festival/infinite-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/infinite-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Infinite Swing Munich! Prepara la malet
+ a 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-summer-nights-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270803
+SUMMARY:Warsaw Summer Nights Westival 2027 · WCS
+LOCATION:Polonia
+GEO:52.2297;21.0122
+DESCRIPTION:Evento WSDC de verano en Varsovia.\n\nWeb oficial: https://www.
+ summernightswestival.com\n\nFicha completa: https://raymonbil.github.io/wc
+ s-passport/festival/warsaw-summer-nights/
+URL:https://raymonbil.github.io/wcs-passport/festival/warsaw-summer-nights/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Warsaw Summer Nights Westival! Prepara 
+ la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:german-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270809
 SUMMARY:German Open WCS 2027 · WCS
-LOCATION:Ballhaus Freiburg\, Leo-Wohleb-Straße
+LOCATION:Ballhaus Freiburg\, Leo-Wohleb-Str. 1
 GEO:47.9873;7.8406
 DESCRIPTION:El clásico alemán de verano en Friburgo: Strictly y Jack & Ji
  ll en todas las divisiones\, 7 h de clases y 5 fiestas.\n\nWeb oficial: ht
@@ -924,40 +1279,211 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:finnfest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270920
-SUMMARY:(Por confirmar) Finnfest 2027 · WCS
-LOCATION:Helsinki Congress Paasitorni (sede 2026)
-GEO:60.1794;24.9535
-DESCRIPTION:El WSDC de Helsinki\, en el histórico Paasitorni\, junto al ma
- r.\n\n⚠ Fechas por confirmar. La edición 2026 fue del 17 al 20 de septi
- embre. Fechas de 2027 sin publicar.\n\nWeb oficial: https://finnfest.fi/\n
- \nFicha completa: https://raymonbil.github.io/wcs-passport/festival/finnfe
- st/
-URL:https://raymonbil.github.io/wcs-passport/festival/finnfest/
+UID:grand-party-sofia-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270817
+SUMMARY:Grand Party Sofia (GPS) 2027 · WCS
+LOCATION:Bulgaria
+GEO:42.6977;23.3219
+DESCRIPTION:Evento WSDC de verano en Sofía.\n\nWeb oficial: https://wcs-gp
+ s.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiva
+ l/grand-party-sofia/
+URL:https://raymonbil.github.io/wcs-passport/festival/grand-party-sofia/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Grand Party Sofia (GPS)! Prepara la mal
+ eta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uptown-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270816
+SUMMARY:UpTown Swing 2027 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Evento de agosto en Estocolmo con 7 competiciones oficiales WSD
+ C.\n\nWeb oficial: http://www.uptownswing.se\n\nFicha completa: https://ra
+ ymonbil.github.io/wcs-passport/festival/uptown-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/uptown-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para UpTown Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manneken-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270824
+SUMMARY:Manneken Swing 2027 · WCS
+LOCATION:Bélgica
+GEO:50.8503;4.3517
+DESCRIPTION:Evento WSDC en Bruselas.\n\nWeb oficial: https://www.mannekensw
+ ing.com\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiv
+ al/manneken-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/manneken-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Manneken Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rolling-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270831
+SUMMARY:(Por confirmar) Rolling Swing 2027 · WCS
+LOCATION:Francia
+GEO:45.7239;4.9147
+DESCRIPTION:Evento de West Coast Swing en Bron (Lyon).\n\n⚠ Fechas por co
+ nfirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana qu
+ e en la edición anterior.\n\nFicha completa: https://raymonbil.github.io/
+ wcs-passport/festival/rolling-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/rolling-swing/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Finnfest! Prepara la maleta 🕺💃
+DESCRIPTION:¡Quedan 2 semanas para Rolling Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swing-creation-hamburg-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:Swing Creation Hamburg 2027 · WCS
+LOCATION:Warehouse Studios\, Kehrwieder 5\, Hamburgo
+GEO:53.5511;9.9937
+DESCRIPTION:WSDC Registry en Hamburgo.\n\nWeb oficial: https://www.hamburgs
+ wing.dance\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
+ tival/swing-creation-hamburg/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-creation-hambur
+ g/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing Creation Hamburg! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-swing-fiesta-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:(Por confirmar) Bristol Swing Fiesta 2027 · WCS
+LOCATION:Reino Unido
+GEO:51.4545;-2.5879
+DESCRIPTION:Evento de West Coast Swing de finales de verano en Bristol.\n\n
+ ⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos el mismo
+  fin de semana que en la edición anterior.\n\nFicha completa: https://ray
+ monbil.github.io/wcs-passport/festival/bristol-swing-fiesta/
+URL:https://raymonbil.github.io/wcs-passport/festival/bristol-swing-fiesta/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Bristol Swing Fiesta! Prepara la maleta
+  🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcs-magyar-kupa-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270831
+SUMMARY:(Por confirmar) WCS Magyar Kupa 2027 · WCS
+LOCATION:Hungría
+GEO:47.4979;19.0402
+DESCRIPTION:Copa húngara de West Coast Swing (competición de dos días).\
+ n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos los m
+ ismos días de la semana que en 2026.\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/wcs-magyar-kupa/
+URL:https://raymonbil.github.io/wcs-passport/festival/wcs-magyar-kupa/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para WCS Magyar Kupa! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bavarian-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Bavarian Open WCS Championships 2027 · WCS
+LOCATION:Alte Kongresshalle\, Múnich
+GEO:48.1351;11.582
+DESCRIPTION:Campeonato WSDC en Múnich\, en la Alte Kongresshalle.\n\nWeb o
+ ficial: https://bavarianopen.com\n\nFicha completa: https://raymonbil.gith
+ ub.io/wcs-passport/festival/bavarian-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/bavarian-open/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Bavarian Open WCS Championships! Prepar
+ a la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcsparty-vienna-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:(Por confirmar) WCSParty 2027 · WCS
+LOCATION:Austria
+GEO:48.2082;16.3738
+DESCRIPTION:Evento de West Coast Swing en Viena.\n\n⚠ Fechas por confirma
+ r. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que en l
+ a edición anterior.\n\nFicha completa: https://raymonbil.github.io/wcs-pa
+ ssport/festival/wcsparty-vienna/
+URL:https://raymonbil.github.io/wcs-passport/festival/wcsparty-vienna/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para WCSParty! Prepara la maleta 🕺💃
 TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:global-grand-prix-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:(Por confirmar) Global Grand Prix WCS Championships 2027 · WCS
 LOCATION:Hilton Paris Charles de Gaulle Airport
 GEO:49.0003;2.5708
 DESCRIPTION:Campeonato WSDC (Trial) en un hotel junto al aeropuerto de Par
- ís-CDG.\n\n⚠ Fechas por confirmar. La edición 2026 fue del 18 al 20 de
-  septiembre. Fechas de 2027 sin publicar.\n\nWeb oficial: https://www.glob
- algrandprixwcs.com/\n\nFicha completa: https://raymonbil.github.io/wcs-pas
- sport/festival/global-grand-prix/
+ ís-CDG.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostra
+ mos el mismo fin de semana que en 2026.\n\nWeb oficial: https://www.global
+ grandprixwcs.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passp
+ ort/festival/global-grand-prix/
 URL:https://raymonbil.github.io/wcs-passport/festival/global-grand-prix/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -969,13 +1495,56 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cologne-swing-weekend-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:(Por confirmar) Cologne Swing Weekend 2027 · WCS
+LOCATION:Tanzschule tanzraum Köln Zentrum\, Salierring 33
+GEO:50.9375;6.9603
+DESCRIPTION:Festival social de West Coast Swing en Colonia.\n\n⚠ Fechas p
+ or confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de sema
+ na que en la edición anterior.\n\nWeb oficial: https://www.tickettailor.c
+ om/events/tanzschuletanzraum/2288019\n\nFicha completa: https://raymonbil.
+ github.io/wcs-passport/festival/cologne-swing-weekend/
+URL:https://raymonbil.github.io/wcs-passport/festival/cologne-swing-weekend
+ /
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Cologne Swing Weekend! Prepara la malet
+ a 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finnfest-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270921
+SUMMARY:Finnfest 2027 · WCS
+LOCATION:Helsinki Congress Paasitorni (sede 2026)
+GEO:60.1794;24.9535
+DESCRIPTION:El WSDC de Helsinki\, en el histórico Paasitorni\, junto al ma
+ r.\n\nWeb oficial: https://finnfest.fi/\n\nFicha completa: https://raymonb
+ il.github.io/wcs-passport/festival/finnfest/
+URL:https://raymonbil.github.io/wcs-passport/festival/finnfest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Finnfest! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:midland-swing-open-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270927
 SUMMARY:Midland Swing Open 2027 · WCS
-LOCATION:Thistle Hotel & Conference Centre\, Heathrow Terminal 5 (sede 2026
- )
+LOCATION:Thistle Hotel Heathrow Terminal 5\, Londres
 GEO:51.4813;-0.5016
 DESCRIPTION:Gran evento británico de otoño junto a Heathrow\, con sala so
  cial dedicada.\n\nWeb oficial: https://midlandswingopen.com/\n\nFicha comp
@@ -992,8 +1561,94 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:karlsruhe-wcs-festival-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:West Coast Swing Karlsruhe Festival 2027 · WCS
+LOCATION:Alemania
+GEO:49.0069;8.4037
+DESCRIPTION:Festival de West Coast Swing en Karlsruhe.\n\nFicha completa: h
+ ttps://raymonbil.github.io/wcs-passport/festival/karlsruhe-wcs-festival/
+URL:https://raymonbil.github.io/wcs-passport/festival/karlsruhe-wcs-festiva
+ l/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para West Coast Swing Karlsruhe Festival! Pr
+ epara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:river-swing-nights-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271005
+SUMMARY:(Por confirmar) River Swing Nights 2027 · WCS
+LOCATION:Alemania
+GEO:51.0504;13.7373
+DESCRIPTION:WSDC Trial en Dresde.\n\n⚠ Fechas por confirmar. Fechas de 20
+ 27 sin publicar\; mostramos el mismo fin de semana que en la edición ante
+ rior.\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival
+ /river-swing-nights/
+URL:https://raymonbil.github.io/wcs-passport/festival/river-swing-nights/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para River Swing Nights! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mooseland-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271005
+SUMMARY:Mooseland Swing 2027 · WCS
+LOCATION:Hotell Gamla Teatern\, Östersund
+GEO:63.1792;14.6357
+DESCRIPTION:Evento WSDC en Östersund\, en el Hotell Gamla Teatern.\n\nWeb 
+ oficial: http://www.mooselandswing.com\n\nFicha completa: https://raymonbi
+ l.github.io/wcs-passport/festival/mooseland-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/mooseland-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Mooseland Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westie-harbor-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271005
+SUMMARY:(Por confirmar) Westie Harbor 2027 · WCS
+LOCATION:Suecia
+GEO:57.7089;11.9746
+DESCRIPTION:Evento de West Coast Swing en Gotemburgo.\n\n⚠ Fechas por con
+ firmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que
+  en la edición anterior.\n\nFicha completa: https://raymonbil.github.io/w
+ cs-passport/festival/westie-harbor/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-harbor/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Harbor! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:madrid-westie-fest-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271004
 SUMMARY:(Por confirmar) Madrid Westie Fest 2027 · WCS
@@ -1002,10 +1657,9 @@ LOCATION:Círculo de Baile\, Plaza del Conde del Valle de Súchil 3\, Madri
 GEO:40.4324;-3.7091
 DESCRIPTION:Fin de semana formativo en una escuela de Madrid: clases de alt
  o nivel y tres sociales\, sin presión de puntos.\n\n⚠ Fechas por confir
- mar. La edición 2026 fue del 2 al 4 de octubre. Estimamos un fin de seman
- a de principios de octubre de 2027.\n\nWeb oficial: https://wcswingmadrid.
- com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/
- madrid-westie-fest/
+ mar. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que en
+  2026.\n\nWeb oficial: https://wcswingmadrid.com/\n\nFicha completa: https
+ ://raymonbil.github.io/wcs-passport/festival/madrid-westie-fest/
 URL:https://raymonbil.github.io/wcs-passport/festival/madrid-westie-fest/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -1017,8 +1671,29 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:friendship-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271011
+SUMMARY:Friendship Swing 2027 · WCS
+LOCATION:Alemania
+GEO:49.3167;7.1333
+DESCRIPTION:Fin de semana de West Coast Swing en el Sarre (Alemania).\n\nFi
+ cha completa: https://raymonbil.github.io/wcs-passport/festival/friendship
+ -swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/friendship-swing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Friendship Swing! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegian-open-wcs-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:Norwegian Open WCS 2027 · WCS
@@ -1040,24 +1715,457 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-modern-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271018
-SUMMARY:(Por confirmar) Milan Modern Swing 2027 · WCS
+SUMMARY:Milan Modern Swing 2027 · WCS
 LOCATION:Sesto San Giovanni\, Milán
 GEO:45.5335;9.2347
-DESCRIPTION:El WSDC de otoño de la comunidad de Milán.\n\n⚠ Fechas por 
- confirmar. La edición 2026 fue del 15 al 18 de octubre. Fechas de 2027 si
- n publicar.\n\nWeb oficial: https://www.westcoastswingmilan.com/milanmoder
- nswing/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiv
- al/milan-modern-swing/
+DESCRIPTION:El WSDC de otoño de la comunidad de Milán.\n\nWeb oficial: ht
+ tps://www.westcoastswingmilan.com/milanmodernswing/\n\nFicha completa: htt
+ ps://raymonbil.github.io/wcs-passport/festival/milan-modern-swing/
 URL:https://raymonbil.github.io/wcs-passport/festival/milan-modern-swing/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:¡Quedan 2 semanas para Milan Modern Swing! Prepara la maleta 
  🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wcs-festival-dusseldorf-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271018
+SUMMARY:WCS Festival Düsseldorf 2027 · WCS
+LOCATION:Alemania
+GEO:51.2277;6.7735
+DESCRIPTION:Festival WSDC de otoño en Düsseldorf.\n\nWeb oficial: https:/
+ /www.wcs-festival.de/\n\nFicha completa: https://raymonbil.github.io/wcs-p
+ assport/festival/wcs-festival-dusseldorf/
+URL:https://raymonbil.github.io/wcs-passport/festival/wcs-festival-dusseldo
+ rf/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para WCS Festival Düsseldorf! Prepara la ma
+ leta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:augsburg-westie-station-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:Augsburg Westie Station 2027 · WCS
+LOCATION:Hep Cat Club\, Viktoriastraße 3B\, Augsburgo
+GEO:48.3705;10.8978
+DESCRIPTION:Evento WSDC con estética «street style» en una escuela de sw
+ ing de Augsburgo.\n\nWeb oficial: https://www.augsburgwestiestation.com/ho
+ me\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/au
+ gsburg-westie-station/
+URL:https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-stati
+ on/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Augsburg Westie Station! Prepara la mal
+ eta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swingside-invitational-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Swingside Invitational 2027 · WCS
+LOCATION:Palais des Congrès de Liège
+GEO:50.6337;5.5793
+DESCRIPTION:Evento 100 % West Coast Swing en el Palacio de Congresos de Lie
+ ja.\n\nWeb oficial: http://www.swingside-invitational.com\n\nFicha complet
+ a: https://raymonbil.github.io/wcs-passport/festival/swingside-invitationa
+ l/
+URL:https://raymonbil.github.io/wcs-passport/festival/swingside-invitationa
+ l/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swingside Invitational! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:scandinavian-open-snow-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:(Por confirmar) Scandinavian Open WCS «SNOW» 2027 · WCS
+LOCATION:Quality Hotel Strawberry Arena\, Solna (Estocolmo)
+GEO:59.3727;18.0005
+DESCRIPTION:El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdi
+ co altísimo.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; m
+ ostramos el mismo fin de semana que en 2026.\n\nWeb oficial: https://snowc
+ s.se/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival
+ /scandinavian-open-snow/
+URL:https://raymonbil.github.io/wcs-passport/festival/scandinavian-open-sno
+ w/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Scandinavian Open WCS «SNOW»! Prepara
+  la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:warsaw-halloween-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271102
+SUMMARY:(Por confirmar) Warsaw Halloween Swing 2027 · WCS
+LOCATION:The Westin Warsaw
+GEO:52.2337;20.9963
+DESCRIPTION:11.º aniversario de la fiesta de disfraces más grande del WCS
+  europeo\, en el Westin de Varsovia.\n\n⚠ Fechas por confirmar. Fechas d
+ e 2027 sin publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb
+  oficial: https://warsawhalloweenswing.com/\n\nFicha completa: https://ray
+ monbil.github.io/wcs-passport/festival/warsaw-halloween-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/warsaw-halloween-swin
+ g/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Warsaw Halloween Swing! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gran-canaria-wcs-weekend-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271102
+SUMMARY:(Por confirmar) West Coast Swing Weekend Gran Canaria 2027 · WCS
+LOCATION:Academia de Baile y Teatro Syparyo (clases) y varios locales para 
+ los sociales
+GEO:28.1235;-15.4363
+DESCRIPTION:Fin de semana de clases y sociales en Las Palmas de Gran Canari
+ a.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos el
+  mismo fin de semana que en la edición anterior.\n\nWeb oficial: https://
+ www.tickettailor.com/events/mojoswingcanarias/2290779\n\nFicha completa: h
+ ttps://raymonbil.github.io/wcs-passport/festival/gran-canaria-wcs-weekend/
+URL:https://raymonbil.github.io/wcs-passport/festival/gran-canaria-wcs-week
+ end/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para West Coast Swing Weekend Gran Canaria! 
+ Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westie-pink-city-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Westie Pink City 2027 · WCS
+LOCATION:NH Toulouse Airport ****\, Blagnac
+GEO:43.6455;1.3745
+DESCRIPTION:El WSDC del suroeste francés en un hotel junto al aeropuerto d
+ e Toulouse: workshops por niveles\, J&J y Strictly.\n\nWeb oficial: https:
+ //www.westiepinkcity.fr/\n\nFicha completa: https://raymonbil.github.io/wc
+ s-passport/festival/westie-pink-city/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-pink-city/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Pink City! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westies-angels-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Westie's Angels 2027 · WCS
+LOCATION:Hotel Logis Est\, Saint-Maurice-de-Beynost (Lyon)
+GEO:45.8253;5.0006
+DESCRIPTION:Fin de semana WSDC centrado en el estilo individual (solo styli
+ ng)\, con intensivo de musicalidad.\n\nWeb oficial: https://www.frenchywes
+ ty.com/westiesangels\n\nFicha completa: https://raymonbil.github.io/wcs-pa
+ ssport/festival/westies-angels/
+URL:https://raymonbil.github.io/wcs-passport/festival/westies-angels/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie's Angels! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:flowstate-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:Flowstate 2027 · WCS
+LOCATION:Thistle Hotel Heathrow Terminal 5\, Londres
+GEO:51.4813;-0.5016
+DESCRIPTION:Festival de West Coast Swing y Zouk junto a Heathrow\, con Jack
+  & Jill WSDC y BZDC.\n\nWeb oficial: https://flowstatefest.com/\n\nFicha c
+ ompleta: https://raymonbil.github.io/wcs-passport/festival/flowstate/
+URL:https://raymonbil.github.io/wcs-passport/festival/flowstate/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Flowstate! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:autumn-swing-challenge-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:(Por confirmar) Autumn Swing Challenge 2027 · WCS
+LOCATION:Verdi Budapest Aquincum
+GEO:47.5486;19.0466
+DESCRIPTION:El WSDC otoñal de Budapest\, con división Rising Star y un ca
+ rtel de profesores de lujo.\n\n⚠ Fechas por confirmar. Fechas de 2027 si
+ n publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb oficial:
+  https://www.asc-budapest.com/\n\nFicha completa: https://raymonbil.github
+ .io/wcs-passport/festival/autumn-swing-challenge/
+URL:https://raymonbil.github.io/wcs-passport/festival/autumn-swing-challeng
+ e/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Autumn Swing Challenge! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:project-switch-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:(Por confirmar) Project Switch 2027 · WCS
+LOCATION:Tumblingerstraße 34a\, Múnich
+GEO:48.1236;11.5532
+DESCRIPTION:El evento del cambio de rol: aprende a bailar tu segundo rol co
+ n Clem & Evi y compite en equipos que rotan.\n\n⚠ Fechas por confirmar. 
+ Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que en 2026
+ .\n\nWeb oficial: https://www.regioactive.de/tanz/project-switch-the-wcs-e
+ vent-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D\n\nFic
+ ha completa: https://raymonbil.github.io/wcs-passport/festival/project-swi
+ tch/
+URL:https://raymonbil.github.io/wcs-passport/festival/project-switch/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Project Switch! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-white-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271206
+SUMMARY:(Por confirmar) Winter White WCS 2027 · WCS
+LOCATION:Scandic Oslo Airport
+GEO:60.1958;11.1006
+DESCRIPTION:Evento WSDC íntimo y acogedor en Noruega\, junto al aeropuerto
+  de Oslo.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostr
+ amos el mismo fin de semana que en 2026.\n\nWeb oficial: https://www.winte
+ rwhite.no/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
+ tival/winter-white/
+URL:https://raymonbil.github.io/wcs-passport/festival/winter-white/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Winter White WCS! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-swing-revolution-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271213
+SUMMARY:(Por confirmar) Berlin Swing Revolution 2027 · WCS
+LOCATION:Werk36\, Berlín
+GEO:52.5163;13.4545
+DESCRIPTION:WSDC en Berlín en plena temporada de mercadillos navideños\, 
+ con 9 horas de workshops.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin 
+ publicar\; mostramos el mismo fin de semana que en 2026 (según la WSDC).\
+ n\nWeb oficial: https://berlinswingrevolution.com/\n\nFicha completa: http
+ s://raymonbil.github.io/wcs-passport/festival/berlin-swing-revolution/
+URL:https://raymonbil.github.io/wcs-passport/festival/berlin-swing-revoluti
+ on/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Berlin Swing Revolution! Prepara la mal
+ eta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271214
+SUMMARY:(Por confirmar) Santa Swing 2027 · WCS
+LOCATION:Galaxy Hotel ****\, junto al Vístula\, Cracovia
+GEO:50.0477;19.9371
+DESCRIPTION:WSDC navideño en Cracovia\, organizado por Skalski Dance en un
+  hotel junto al Vístula.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin 
+ publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb oficial: h
+ ttps://www.santaswing.pl/\n\nFicha completa: https://raymonbil.github.io/w
+ cs-passport/festival/santa-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/santa-swing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Santa Swing! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fin4swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:(Por confirmar) Fin4Swing 2027 · WCS
+LOCATION:Finlandia
+GEO:61.4978;23.761
+DESCRIPTION:Evento de West Coast Swing en Tampere (Finlandia).\n\n⚠ Fecha
+ s por confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de s
+ emana que en la edición anterior.\n\nFicha completa: https://raymonbil.gi
+ thub.io/wcs-passport/festival/fin4swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/fin4swing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Fin4Swing! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271220
+SUMMARY:(Por confirmar) Swiss Open WCS 2027 · WCS
+LOCATION:Hilton Geneva Hotel & Conference Centre
+GEO:46.2044;6.1432
+DESCRIPTION:WSDC Trial en el Hilton del aeropuerto de Ginebra.\n\n⚠ Fecha
+ s por confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de s
+ emana que en la edición anterior.\n\nWeb oficial: http://www.swissopenwcs
+ .ch\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/s
+ wiss-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/swiss-open/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swiss Open WCS! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-years-swing-fling-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20280104
+SUMMARY:(Por confirmar) New Year's Swing Fling 2027–28 · WCS
+LOCATION:Reino Unido
+GEO:51.5072;-0.1276
+DESCRIPTION:Fin de año WSDC en Londres.\n\n⚠ Fechas por confirmar. Fecha
+ s de la edición 2027–28 sin publicar\; mostramos las mismas fechas de f
+ in de año que en 2026–27.\n\nWeb oficial: https://www.nysf.uk/\n\nFicha
+  completa: https://raymonbil.github.io/wcs-passport/festival/new-years-swi
+ ng-fling-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/new-years-swing-fling
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para New Year's Swing Fling! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swingvester-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20280105
+SUMMARY:(Por confirmar) SwingVester 2027–28 · WCS
+LOCATION:Austria
+GEO:48.1575;14.0289
+DESCRIPTION:Fin de año WSDC en Wels (Austria).\n\n⚠ Fechas por confirmar
+ . Fechas de la edición 2027–28 sin publicar\; mostramos las mismas fech
+ as de fin de año que en 2026–27.\n\nWeb oficial: https://www.swingveste
+ r.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiva
+ l/swingvester-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/swingvester-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SwingVester! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westie-gala-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280104
+SUMMARY:(Por confirmar) Westie Gala 2027–28 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Edición de Nochevieja en Estocolmo con competiciones oficiales
+  WSDC.\n\n⚠ Fechas por confirmar. Fechas de la edición 2027–28 sin pu
+ blicar\; mostramos las mismas fechas de fin de año que en 2026–27.\n\nW
+ eb oficial: http://www.westiegala.com\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/westie-gala-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-gala-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Gala! Prepara la maleta 🕺💃
 TRIGGER:-P14D
 END:VALARM
 END:VEVENT

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bavarian Open WCS Championships 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bavarian-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Bavarian Open WCS Championships 2027 · WCS
+LOCATION:Alte Kongresshalle\, Múnich
+GEO:48.1351;11.582
+DESCRIPTION:Campeonato WSDC en Múnich\, en la Alte Kongresshalle.\n\nWeb o
+ ficial: https://bavarianopen.com\n\nFicha completa: https://raymonbil.gith
+ ub.io/wcs-passport/festival/bavarian-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/bavarian-open/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Bavarian Open WCS Championships! Prepar
+ a la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

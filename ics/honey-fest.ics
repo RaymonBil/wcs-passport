@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Honey Fest 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:honey-fest-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:Honey Fest 2027 · WCS
+LOCATION:Rusia
+GEO:54.7388;55.9721
+DESCRIPTION:Evento WSDC en Ufá (Rusia).\n\nWeb oficial: https://t.me/honey
+ fest\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/
+ honey-fest/
+URL:https://raymonbil.github.io/wcs-passport/festival/honey-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Honey Fest! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

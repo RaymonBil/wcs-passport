@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Augsburg Westie Station 2026
+X-WR-CALNAME:Augsburg Westie Station 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:augsburg-westie-station-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261026
-SUMMARY:Augsburg Westie Station 2026 · WCS
-LOCATION:Hep Cat Club\, Augsburgo
+UID:augsburg-westie-station-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:Augsburg Westie Station 2027 · WCS
+LOCATION:Hep Cat Club\, Viktoriastraße 3B\, Augsburgo
 GEO:48.3705;10.8978
 DESCRIPTION:Evento WSDC con estética «street style» en una escuela de sw
- ing de Augsburgo.\n\nWeb oficial: https://hepcatclub.com/\n\nFicha complet
- a: https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-stati
- on/
+ ing de Augsburgo.\n\nWeb oficial: https://www.augsburgwestiestation.com/ho
+ me\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/au
+ gsburg-westie-station/
 URL:https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-stati
  on/
 STATUS:CONFIRMED

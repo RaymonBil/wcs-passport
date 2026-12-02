@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westie Gala 2027–28
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:westie-gala-2027-2027–28@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280104
+SUMMARY:(Por confirmar) Westie Gala 2027–28 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:Edición de Nochevieja en Estocolmo con competiciones oficiales
+  WSDC.\n\n⚠ Fechas por confirmar. Fechas de la edición 2027–28 sin pu
+ blicar\; mostramos las mismas fechas de fin de año que en 2026–27.\n\nW
+ eb oficial: http://www.westiegala.com\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/westie-gala-2027/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-gala-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Gala! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,23 +3,25 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Winter White WCS 2026
+X-WR-CALNAME:Winter White WCS 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:winter-white-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261207
-SUMMARY:Winter White WCS 2026 · WCS
-LOCATION:Scandic Oslo Airport\, Ravinevegen 15\, Gardermoen (sede nueva)
+UID:winter-white-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271206
+SUMMARY:(Por confirmar) Winter White WCS 2027 · WCS
+LOCATION:Scandic Oslo Airport
 GEO:60.1958;11.1006
 DESCRIPTION:Evento WSDC íntimo y acogedor en Noruega\, junto al aeropuerto
-  de Oslo.\n\nWeb oficial: https://www.winterwhite.no/\n\nFicha completa: h
- ttps://raymonbil.github.io/wcs-passport/festival/winter-white/
+  de Oslo.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostr
+ amos el mismo fin de semana que en 2026.\n\nWeb oficial: https://www.winte
+ rwhite.no/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
+ tival/winter-white/
 URL:https://raymonbil.github.io/wcs-passport/festival/winter-white/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

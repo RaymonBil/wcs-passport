@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:paris-swing-classic-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Paris Swing Classic 2027 · WCS
-LOCATION:Le Méridien Paris Arc de Triomphe (≈ 2.000 m² de pista)
+LOCATION:Le Méridien Paris Arc de Triomphe
 GEO:48.8794;2.2846
 DESCRIPTION:Gran WSDC parisino con unos 2.000 m² de pista en un cuatro est
  rellas junto a los Campos Elíseos.\n\nWeb oficial: https://parisswingclas

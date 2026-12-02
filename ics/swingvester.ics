@@ -9,12 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swingvester-2026–27@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270105
 SUMMARY:SwingVester 2026–27 · WCS
-LOCATION:Tanzschule Hippmann\, Pollheimerstraße 7\, Wels (≈ 2.000 m² en
-  7 salas)
+LOCATION:Wels (Austria)
 GEO:48.1597;14.0283
 DESCRIPTION:Cinco días de baile para despedir el año en Austria: 2.000 m
  ² de pista en siete salas y competición WSDC.\n\nWeb oficial: https://ww

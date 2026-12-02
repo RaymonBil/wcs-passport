@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nordic WCS Championships 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nordic-wcs-championships-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270504
+SUMMARY:Nordic WCS Championships 2027 · WCS
+LOCATION:Suecia
+GEO:59.3293;18.0686
+DESCRIPTION:El primer evento WSDC de Escandinavia\, en Estocolmo.\n\nWeb of
+ icial: http://www.nordicwcschamps.com\n\nFicha completa: https://raymonbil
+ .github.io/wcs-passport/festival/nordic-wcs-championships/
+URL:https://raymonbil.github.io/wcs-passport/festival/nordic-wcs-championsh
+ ips/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Nordic WCS Championships! Prepara la ma
+ leta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

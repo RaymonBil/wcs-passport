@@ -3,25 +3,26 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Warsaw Halloween Swing 2026
+X-WR-CALNAME:Warsaw Halloween Swing 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:warsaw-halloween-swing-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261103
-SUMMARY:Warsaw Halloween Swing 2026 · WCS
+UID:warsaw-halloween-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271102
+SUMMARY:(Por confirmar) Warsaw Halloween Swing 2027 · WCS
 LOCATION:The Westin Warsaw
 GEO:52.2337;20.9963
 DESCRIPTION:11.º aniversario de la fiesta de disfraces más grande del WCS
-  europeo\, en el Westin de Varsovia.\n\nWeb oficial: https://warsawhallowe
- enswing.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/f
- estival/warsaw-halloween-swing/
+  europeo\, en el Westin de Varsovia.\n\n⚠ Fechas por confirmar. Fechas d
+ e 2027 sin publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb
+  oficial: https://warsawhalloweenswing.com/\n\nFicha completa: https://ray
+ monbil.github.io/wcs-passport/festival/warsaw-halloween-swing/
 URL:https://raymonbil.github.io/wcs-passport/festival/warsaw-halloween-swin
  g/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -9,12 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:midland-swing-open-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270927
 SUMMARY:Midland Swing Open 2027 · WCS
-LOCATION:Thistle Hotel & Conference Centre\, Heathrow Terminal 5 (sede 2026
- )
+LOCATION:Thistle Hotel Heathrow Terminal 5\, Londres
 GEO:51.4813;-0.5016
 DESCRIPTION:Gran evento británico de otoño junto a Heathrow\, con sala so
  cial dedicada.\n\nWeb oficial: https://midlandswingopen.com/\n\nFicha comp

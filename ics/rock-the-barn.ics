@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock the Barn 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rock-the-barn-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:Rock the Barn 2027 · WCS
+LOCATION:Suecia
+GEO:63.8258;20.263
+DESCRIPTION:Evento WSDC en el norte de Suecia\, en Gräsmyr (cerca de Umeå
+ ).\n\nWeb oficial: https://rockthebarn.se\n\nFicha completa: https://raymo
+ nbil.github.io/wcs-passport/festival/rock-the-barn/
+URL:https://raymonbil.github.io/wcs-passport/festival/rock-the-barn/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Rock the Barn! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

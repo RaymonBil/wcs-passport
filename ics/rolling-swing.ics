@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rolling Swing 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rolling-swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270831
+SUMMARY:(Por confirmar) Rolling Swing 2027 · WCS
+LOCATION:Francia
+GEO:45.7239;4.9147
+DESCRIPTION:Evento de West Coast Swing en Bron (Lyon).\n\n⚠ Fechas por co
+ nfirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana qu
+ e en la edición anterior.\n\nFicha completa: https://raymonbil.github.io/
+ wcs-passport/festival/rolling-swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/rolling-swing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Rolling Swing! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

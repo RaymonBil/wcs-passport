@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fin4Swing 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fin4swing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:(Por confirmar) Fin4Swing 2027 · WCS
+LOCATION:Finlandia
+GEO:61.4978;23.761
+DESCRIPTION:Evento de West Coast Swing en Tampere (Finlandia).\n\n⚠ Fecha
+ s por confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de s
+ emana que en la edición anterior.\n\nFicha completa: https://raymonbil.gi
+ thub.io/wcs-passport/festival/fin4swing/
+URL:https://raymonbil.github.io/wcs-passport/festival/fin4swing/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Fin4Swing! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:trinity-swing-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:Trinity Swing 2027 · WCS
-LOCATION:Carrickdale Hotel & Spa ****\, Dundalk
+LOCATION:Carrickdale Hotel & Spa\, Dundalk
 GEO:54.0544;-6.3333
 DESCRIPTION:El primer evento WSDC de Irlanda\, en un hotel-spa: 4 niveles d
  e workshops\, 3 noches y 2 salones.\n\nWeb oficial: https://www.trinityswi

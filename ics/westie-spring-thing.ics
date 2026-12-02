@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westie Spring Thing 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:westie-spring-thing-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270315
+SUMMARY:Westie Spring Thing 2027 · WCS
+LOCATION:Hungría
+GEO:47.4979;19.0402
+DESCRIPTION:WSDC Registry de primavera en Budapest.\n\nWeb oficial: https:/
+ /westiespringthing.com\n\nFicha completa: https://raymonbil.github.io/wcs-
+ passport/festival/westie-spring-thing/
+URL:https://raymonbil.github.io/wcs-passport/festival/westie-spring-thing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Westie Spring Thing! Prepara la maleta 
+ 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

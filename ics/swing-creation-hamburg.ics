@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swing Creation Hamburg 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:swing-creation-hamburg-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:Swing Creation Hamburg 2027 · WCS
+LOCATION:Warehouse Studios\, Kehrwieder 5\, Hamburgo
+GEO:53.5511;9.9937
+DESCRIPTION:WSDC Registry en Hamburgo.\n\nWeb oficial: https://www.hamburgs
+ wing.dance\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
+ tival/swing-creation-hamburg/
+URL:https://raymonbil.github.io/wcs-passport/festival/swing-creation-hambur
+ g/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Swing Creation Hamburg! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WCSParty 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wcsparty-vienna-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:(Por confirmar) WCSParty 2027 · WCS
+LOCATION:Austria
+GEO:48.2082;16.3738
+DESCRIPTION:Evento de West Coast Swing en Viena.\n\n⚠ Fechas por confirma
+ r. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que en l
+ a edición anterior.\n\nFicha completa: https://raymonbil.github.io/wcs-pa
+ ssport/festival/wcsparty-vienna/
+URL:https://raymonbil.github.io/wcs-passport/festival/wcsparty-vienna/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para WCSParty! Prepara la maleta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

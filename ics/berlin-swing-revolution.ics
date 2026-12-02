@@ -3,25 +3,26 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Berlin Swing Revolution 2026
+X-WR-CALNAME:Berlin Swing Revolution 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:berlin-swing-revolution-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berlin Swing Revolution 2026 · WCS
+UID:berlin-swing-revolution-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271213
+SUMMARY:(Por confirmar) Berlin Swing Revolution 2027 · WCS
 LOCATION:Werk36\, Berlín
 GEO:52.5163;13.4545
 DESCRIPTION:WSDC en Berlín en plena temporada de mercadillos navideños\, 
- con 9 horas de workshops.\n\nWeb oficial: https://berlinswingrevolution.co
- m/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/be
- rlin-swing-revolution/
+ con 9 horas de workshops.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin 
+ publicar\; mostramos el mismo fin de semana que en 2026 (según la WSDC).\
+ n\nWeb oficial: https://berlinswingrevolution.com/\n\nFicha completa: http
+ s://raymonbil.github.io/wcs-passport/festival/berlin-swing-revolution/
 URL:https://raymonbil.github.io/wcs-passport/festival/berlin-swing-revoluti
  on/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

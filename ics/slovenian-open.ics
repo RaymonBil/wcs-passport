@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slovenian Open 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:slovenian-open-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270420
+SUMMARY:Slovenian Open 2027 · WCS
+LOCATION:Eslovenia
+GEO:46.0569;14.5058
+DESCRIPTION:Primer evento WSDC de Eslovenia\, en Liubliana.\n\nWeb oficial:
+  https://slovenianopen.dance/\n\nFicha completa: https://raymonbil.github.
+ io/wcs-passport/festival/slovenian-open/
+URL:https://raymonbil.github.io/wcs-passport/festival/slovenian-open/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Slovenian Open! Prepara la maleta 🕺
+ 💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

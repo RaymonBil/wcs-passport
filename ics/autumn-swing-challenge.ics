@@ -3,25 +3,26 @@ VERSION:2.0
 PRODID:-//Levante West Coast Swing//WCS Passport//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Autumn Swing Challenge 2026
+X-WR-CALNAME:Autumn Swing Challenge 2027
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:autumn-swing-challenge-2026@wcs-passport
-DTSTAMP:20261116T174327Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261116
-SUMMARY:Autumn Swing Challenge 2026 · WCS
-LOCATION:Aquincum Hotel Budapest
+UID:autumn-swing-challenge-2027@wcs-passport
+DTSTAMP:20261202T110228Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:(Por confirmar) Autumn Swing Challenge 2027 · WCS
+LOCATION:Verdi Budapest Aquincum
 GEO:47.5486;19.0466
 DESCRIPTION:El WSDC otoñal de Budapest\, con división Rising Star y un ca
- rtel de profesores de lujo.\n\nWeb oficial: https://www.asc-budapest.com/\
- n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/autum
- n-swing-challenge/
+ rtel de profesores de lujo.\n\n⚠ Fechas por confirmar. Fechas de 2027 si
+ n publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb oficial:
+  https://www.asc-budapest.com/\n\nFicha completa: https://raymonbil.github
+ .io/wcs-passport/festival/autumn-swing-challenge/
 URL:https://raymonbil.github.io/wcs-passport/festival/autumn-swing-challeng
  e/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

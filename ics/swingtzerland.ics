@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swingtzerland-2027@wcs-passport
-DTSTAMP:20261116T174327Z
+DTSTAMP:20261202T110228Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Swingtzerland 2027 · WCS
 LOCATION:Zúrich (sede en la web oficial)
 GEO:47.3769;8.5417
 DESCRIPTION:El clásico suizo de alta gama en Zúrich: nivel altísimo\, or
- ganización impecable y precios a juego.\n\nWeb oficial: http://www.swingt
- zerland.ch/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fe
- stival/swingtzerland/
+ ganización impecable y precios a juego.\n\nWeb oficial: https://swingtzer
+ land.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
+ ival/swingtzerland/
 URL:https://raymonbil.github.io/wcs-passport/festival/swingtzerland/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
