@@ -29,7 +29,7 @@ export default function FestivalMap({ festivals, height = 520 }: { festivals: Fe
         >
           <Tooltip direction="top">{L("Tu punto de salida", "Your starting point")}: {origins[origin].name}</Tooltip>
         </CircleMarker>
-        {festivals.map((f) => {
+        {festivals.filter((f) => !f.cancelled).map((f) => {
           const fav = favorites.includes(f.slug);
           return (
             <CircleMarker

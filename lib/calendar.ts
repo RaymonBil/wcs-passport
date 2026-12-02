@@ -10,7 +10,7 @@ const dayAfter = (iso: string) => {
 };
 
 export function googleCalendarUrl(f: Festival) {
-  const title = `${f.dateStatus === "tentative" ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`;
+  const title = `${f.cancelled ? "(Cancelado) " : f.dateStatus === "tentative" ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`;
   const details = [f.summary.es, f.website ? `Web: ${f.website}` : "", "— West Coast Swing Passport 2027"]
     .filter(Boolean)
     .join("\n\n");

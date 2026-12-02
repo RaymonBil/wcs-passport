@@ -49,7 +49,7 @@ function vevent(f) {
   const url = `${SITE_URL}/festival/${f.slug}/`;
   const description = [
     f.summary.es,
-    tentative ? `⚠ Fechas por confirmar. ${f.dateNote || ""}` : "",
+    f.cancelled ? `✖ Cancelado en 2027. ${f.cancelNote || ""}` : tentative ? `⚠ Fechas por confirmar. ${f.dateNote || ""}` : "",
     f.website ? `Web oficial: ${f.website}` : "",
     `Ficha completa: ${url}`,
   ]
@@ -61,12 +61,12 @@ function vevent(f) {
     `DTSTAMP:${stamp}`,
     `DTSTART;VALUE=DATE:${compact(f.start)}`,
     `DTEND;VALUE=DATE:${compact(dayAfter(f.end))}`,
-    `SUMMARY:${escape(`${tentative ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`)}`,
+    `SUMMARY:${escape(`${f.cancelled ? "(Cancelado) " : tentative ? "(Por confirmar) " : ""}${f.name} ${f.edition} · WCS`)}`,
     `LOCATION:${escape(f.venue ?? f.country)}`,
     `GEO:${f.coords[0]};${f.coords[1]}`,
     `DESCRIPTION:${escape(description)}`,
     `URL:${url}`,
-    `STATUS:${tentative ? "TENTATIVE" : "CONFIRMED"}`,
+    `STATUS:${f.cancelled ? "CANCELLED" : tentative ? "TENTATIVE" : "CONFIRMED"}`,
     "TRANSP:TRANSPARENT",
     "BEGIN:VALARM",
     "ACTION:DISPLAY",

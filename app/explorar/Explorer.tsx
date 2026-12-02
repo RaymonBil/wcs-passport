@@ -126,7 +126,7 @@ export function Explorer() {
         <span className="text-neon-gradient">{L("circuito", "circuit")}</span>
       </h1>
       <p className="mt-1 text-slate-400">
-        {L(`${festivals.length} festivales en España y Europa, de enero a diciembre de 2027.`, `${festivals.length} festivals in Spain and Europe, January to December 2027.`)}
+        {L(`${festivals.filter((f) => !f.cancelled).length} festivales en España y Europa, de enero a diciembre de 2027.`, `${festivals.filter((f) => !f.cancelled).length} festivals in Spain and Europe, January to December 2027.`)}
       </p>
 
       {/* Buscador */}

@@ -81,7 +81,12 @@ export function StatusBadges({ festival }: { festival: Festival }) {
   const past = festival.end < today;
   return (
     <>
-      {festival.dateStatus === "tentative" && (
+      {festival.cancelled && (
+        <span className="rounded-full border border-rose-500/50 bg-rose-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-rose-300">
+          {L("Cancelado en 2027", "Cancelled in 2027")}
+        </span>
+      )}
+      {!festival.cancelled && festival.dateStatus === "tentative" && (
         <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300">
           {L("Por confirmar", "TBC")}
         </span>
@@ -91,7 +96,7 @@ export function StatusBadges({ festival }: { festival: Festival }) {
           {L("Agotado", "Sold out")}
         </span>
       )}
-      {(festival.beginner ?? 0) >= 4 && (
+      {!festival.cancelled && (festival.beginner ?? 0) >= 4 && (
         <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
           <Sparkles className="h-3 w-3" />
           {L("Para empezar", "Beginner-friendly")}

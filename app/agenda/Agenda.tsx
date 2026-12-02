@@ -68,7 +68,7 @@ export function Agenda() {
   const [showPast, setShowPast] = useState(false);
 
   const groups = useMemo(() => {
-    const list = festivals.filter((f) => (showPast || f.end >= today) && (!onlyFav || favorites.includes(f.slug)));
+    const list = festivals.filter((f) => !f.cancelled && (showPast || f.end >= today) && (!onlyFav || favorites.includes(f.slug)));
     const map = new Map<string, typeof list>();
     for (const f of list) {
       // Los eventos de Nochevieja que empiezan en diciembre de 2026 abren el calendario en enero de 2027.

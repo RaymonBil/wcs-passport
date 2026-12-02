@@ -207,14 +207,13 @@
       "Cerca de Barcelona, muy fácil de combinar con turismo.",
       "Equilibrio de roles en la inscripción."
     ],
-    "levanteTip": "Lleva efectivo para las inscripciones a competición.",
     "access": "Rodalies R1 hasta Santa Susanna y unos minutos a pie hasta el hotel, junto a la playa.",
     "sources": [
       "https://mediterraneanopenwcs.com/en/home/",
       "https://mediterraneanopenwcs.com/en/competition/",
       "https://scoring.dance/esES/recent?type=1"
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-02",
     "prevEdition": "9–12 jul 2026",
     "teachers": [
       "Thibault & Nicole",
@@ -224,7 +223,9 @@
       "Alexandre & Christelle"
     ],
     "teachersStatus": "unconfirmed",
-    "teachersNote": "Lista que aparece en la web oficial sin indicar el año."
+    "teachersNote": "Lista que aparece en la web oficial sin indicar el año.",
+    "cancelled": true,
+    "cancelNote": "La organización ha comunicado oficialmente que en 2027 no se celebra. La fecha que ves es la de la edición 2026 (9–12 jul), solo como referencia."
   },
   {
     "slug": "lisbon-westie-fest",

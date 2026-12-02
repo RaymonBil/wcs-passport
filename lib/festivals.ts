@@ -35,6 +35,9 @@ export interface Festival {
   beginner?: number;
   costLevel?: number;
   soldOut?: boolean;
+  /** Edición de 2027 cancelada por la organización: la ficha se mantiene con el aviso, pero sale de la agenda y de «Próximos». */
+  cancelled?: boolean;
+  cancelNote?: string;
   prices: PriceLine[];
   priceYear: string;
   priceRefEUR?: number;
@@ -86,7 +89,9 @@ export const toISODate = (d: Date) =>
 export const isPast = (f: Festival, today: string) => f.end < today;
 export const isOngoing = (f: Festival, today: string) => f.start <= today && f.end >= today;
 
-export const upcoming = (today: string) => festivals.filter((f) => !isPast(f, today));
+export const upcoming = (today: string) => festivals.filter((f) => !f.cancelled && !isPast(f, today));
+/** Festivales que se celebran (sin los cancelados). */
+export const activeFestivals = festivals.filter((f) => !f.cancelled);
 
 export const nights = (f: Festival) =>
   Math.max(1, Math.round((Date.parse(f.end) - Date.parse(f.start)) / 86_400_000));

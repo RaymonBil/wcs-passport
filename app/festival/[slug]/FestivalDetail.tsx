@@ -103,7 +103,17 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <p className="mt-2 text-xs text-slate-500">The detailed guide below is written in Spanish.</p>
       )}
 
-      {f.dateStatus === "tentative" && (
+      {f.cancelled && (
+        <div role="alert" className="mt-4 flex gap-3 rounded-2xl border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-100">
+          <AlertTriangle className="h-5 w-5 shrink-0 text-rose-300" />
+          <p>
+            <strong>{L("Cancelado en 2027. ", "Cancelled in 2027. ")}</strong>
+            {f.cancelNote}
+          </p>
+        </div>
+      )}
+
+      {!f.cancelled && f.dateStatus === "tentative" && (
         <div role="note" className="mt-4 flex gap-3 rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm text-amber-100">
           <AlertTriangle className="h-5 w-5 shrink-0 text-amber-300" />
           <p>

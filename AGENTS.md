@@ -39,6 +39,7 @@ No hay suite de tests: verifica con el build y abriendo las páginas a 390 px de
 
 - Cada festival necesita un `slug` único y un `cityId` que exista en `data/cities.json`.
 - `dateStatus`: `"confirmed"` solo si la fecha está publicada por el organizador o la WSDC; si no, usa `"tentative"`, pon en `prevEdition` las fechas reales de la edición anterior y sitúa la de 2027 en el mismo fin de semana.
+- `cancelled` + `cancelNote`: edición de 2027 cancelada oficialmente por la organización. La ficha se mantiene, pero sale de la agenda, de «Próximos» y del calendario suscrito (como CANCELLED).
 - `organizer`: solo si el evento lo publica. Si no consta, se omite.
 - `teachers` + `teachersStatus`: `"confirmed"` solo si el equipo está publicado para 2027; si es de una edición anterior o sin año, `"unconfirmed"` y explícalo en `teachersNote`. Escribe los nombres tal y como los publica el evento.
 - `size`, `beginner`, `costLevel`, `description`, `highlights`, `levanteTip` y `access` son opcionales: no los rellenes sin una fuente.

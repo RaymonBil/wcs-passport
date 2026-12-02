@@ -10,7 +10,7 @@ import { Countdown } from "@/components/festival/Countdown";
 import { Poster, WsdcBadge } from "@/components/festival/bits";
 import { useInstall } from "@/components/shell/InstallPrompt";
 import { Button } from "@/components/ui/button";
-import { festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
+import { activeFestivals, festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
 import { pick, useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
@@ -28,7 +28,7 @@ export function Home() {
   const nextConfirmed = next.find((f) => f.dateStatus === "confirmed" && f.start > today) ?? next[0];
   const nextFav = next.find((f) => favorites.includes(f.slug));
   const soon = next.slice(0, 8);
-  const spain = festivals.filter((f) => f.region === "espana").length;
+  const spain = activeFestivals.filter((f) => f.region === "espana").length;
   const countries = new Set(festivals.map((f) => f.country)).size;
 
   const tiles = [
@@ -98,7 +98,7 @@ export function Home() {
                 type="search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder={L(`Busca entre ${festivals.length} festivales…`, `Search ${festivals.length} festivals…`)}
+                placeholder={L(`Busca entre ${activeFestivals.length} festivales…`, `Search ${activeFestivals.length} festivals…`)}
                 className="h-12 w-full rounded-full border border-white/15 bg-slate-950/60 pl-11 pr-4 text-base text-white placeholder:text-slate-500 backdrop-blur focus:border-neon-cyan focus:outline-none"
               />
             </label>
@@ -190,6 +190,7 @@ export function Home() {
           </h2>
           <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {next
+              .filter((f) => !f.cancelled)
               .filter((f) => (f.beginner ?? 0) >= 5 || ((f.beginner ?? 0) >= 4 && f.costLevel === 1))
               .slice(0, 6)
               .map((f) => (

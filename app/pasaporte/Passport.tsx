@@ -58,7 +58,7 @@ export function Passport() {
   const resetChecklist = usePassport((s) => s.resetChecklist);
 
   const favList = festivals.filter((f) => favorites.includes(f.slug));
-  const upcomingFavs = favList.filter((f) => f.end >= today);
+  const upcomingFavs = favList.filter((f) => !f.cancelled && f.end >= today);
   const nextFav = upcomingFavs[0];
   const stamps = festivals.filter((f) => attended[f.slug]);
   const countriesVisited = new Set(stamps.map((f) => f.country)).size;
