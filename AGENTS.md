@@ -22,6 +22,8 @@ NEXT_PUBLIC_BASE_PATH=/wcs-passport npm run build   # export estático en out/, 
 
 No hay suite de tests: verifica con el build y abriendo las páginas a 390 px de ancho (sin scroll horizontal).
 
+Hay herramientas de línea de comandos en `herramientas/` para validar los datos, listar qué revisar, pasar ediciones al año siguiente y comprobar la web publicada: la sección «Herramientas» de `CLAUDE.md` dice cuándo y cómo correr cada una.
+
 ## Dónde está cada cosa
 
 | Qué | Dónde |

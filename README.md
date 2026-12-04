@@ -28,6 +28,17 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 Cada festival tiene `dateStatus`: `confirmed` o `tentative` (fecha estimada; se muestra «Por confirmar»).
 Al hacer push a `main`, la web se reconstruye y publica sola.
 
+## Herramientas
+
+| Herramienta | Para qué |
+|---|---|
+| `node herramientas/validar-festivales.mjs data` | Revisa los datos tras cada cambio |
+| `node herramientas/lista-revision.mjs data` | Lista de fichas que conviene actualizar |
+| `node herramientas/pasar-ediciones.mjs data` | Propone la edición siguiente de los festivales ya celebrados |
+| `node herramientas/comprobar-web.mjs data` | Comprueba que la web publicada tiene tus datos |
+
+Ninguna modifica los datos originales: los resultados van a `salida/`. Detalles en `CLAUDE.md`.
+
 ## Desarrollo
 
 ```bash
