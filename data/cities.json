@@ -1505,5 +1505,34 @@
         "name": "Tampere-Pirkkala"
       }
     ]
+  },
+  "santiago-de-compostela": {
+    "name": "Santiago de Compostela",
+    "region": "A Coruña, Galicia",
+    "intro": "Meta del Camino de Santiago y Patrimonio de la Humanidad. Monte do Gozo, la sede, es la colina desde la que los peregrinos ven por primera vez las torres de la catedral, a unos 5 km del centro.",
+    "culture": [
+      "Catedral y plaza del Obradoiro.",
+      "Casco histórico de piedra, con la Rúa do Franco y el Mercado de Abastos.",
+      "Parque de la Alameda, con vistas a la catedral."
+    ],
+    "food": [
+      "Pulpo á feira con cachelos.",
+      "Tarta de Santiago.",
+      "Queso de tetilla y pimientos de Padrón.",
+      "Empanada gallega."
+    ],
+    "climate": "Finales de noviembre: 5–13 °C y lluvia muy frecuente. Paraguas y calzado de recambio.",
+    "airports": [
+      {
+        "code": "SCQ",
+        "name": "Santiago-Rosalía de Castro",
+        "distance": "≈ 15 min en coche de Monte do Gozo"
+      }
+    ],
+    "train": "Estación de Santiago de Compostela, con alta velocidad desde Madrid.",
+    "fromSpain": {
+      "madrid": "Tren de alta velocidad Madrid–Santiago (≈ 3 h 30 min) o vuelo directo (≈ 1 h 10 min).",
+      "barcelona": "Vuelo directo a Santiago (≈ 1 h 40 min)."
+    }
   }
 }
