@@ -37,7 +37,29 @@ const fuse = new Fuse(searchable, {
   ],
   threshold: 0.35,
   ignoreLocation: true,
+  includeScore: true,
 });
+
+// Minúsculas y sin tildes: «paris» encuentra «París».
+const normalize = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+const haystacks = searchable.map((f) =>
+  normalize([f.name, f.cityName, f.country, f.cityRegion, f.venue, f.tagText, f.teacherText, f.summary.es, f.summary.en].join(" "))
+);
+
+// Por encima de esta puntuación, Fuse devuelve coincidencias casuales (letras sueltas en textos largos).
+const FUZZY_MAX_SCORE = 0.7;
+
+/** Primero coincidencia literal de todas las palabras; si no hay ninguna, búsqueda aproximada para erratas. */
+function searchFestivals(query: string): Festival[] {
+  const words = normalize(query).split(/\s+/).filter(Boolean);
+  const exact = searchable.filter((_, i) => words.every((w) => haystacks[i].includes(w)));
+  if (exact.length) return exact;
+  return fuse
+    .search(query)
+    .filter((r) => (r.score ?? 1) <= FUZZY_MAX_SCORE)
+    .map((r) => r.item);
+}
 
 const months = Array.from(new Set(festivals.map((f) => monthKey(f.start)))).sort();
 
@@ -68,7 +90,7 @@ export function Explorer() {
   }, []);
 
   const results = useMemo(() => {
-    let list: Festival[] = q.trim() ? fuse.search(q.trim()).map((r) => r.item) : [...festivals];
+    let list: Festival[] = q.trim() ? searchFestivals(q.trim()) : [...festivals];
     if (!showPast) list = list.filter((f) => f.end >= today);
     if (quick === "espana") list = list.filter((f) => f.region === "espana");
     if (quick === "europa") list = list.filter((f) => f.region === "europa");
