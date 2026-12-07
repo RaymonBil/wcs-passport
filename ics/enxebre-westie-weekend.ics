@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Levante West Coast Swing//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Enxebre Westie Weekend 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:enxebre-westie-weekend-2027@wcs-passport
+DTSTAMP:20261207T142004Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:(Por confirmar) Enxebre Westie Weekend 2027 · WCS
+LOCATION:Monte do Gozo\, Santiago de Compostela (sede 2026)
+GEO:42.8879;-8.4958
+DESCRIPTION:Fin de semana social de West Coast Swing en Santiago de Compost
+ ela\, muy familiar\, organizado por Inquedanza (Fran Vidal). Uno de los im
+ prescindibles de la comunidad.\n\n⚠ Fechas por confirmar. Fechas de 2027
+  sin publicar\; mostramos el mismo fin de semana que en la edición anteri
+ or.\n\nWeb oficial: https://www.instagram.com/enxebrewcsweekend/\n\nFicha 
+ completa: https://raymonbil.github.io/wcs-passport/festival/enxebre-westie
+ -weekend/
+URL:https://raymonbil.github.io/wcs-passport/festival/enxebre-westie-weeken
+ d/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para Enxebre Westie Weekend! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

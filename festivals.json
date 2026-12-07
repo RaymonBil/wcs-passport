@@ -1,7 +1,7 @@
 {
   "name": "West Coast Swing Passport 2027",
   "source": "https://raymonbil.github.io/wcs-passport",
-  "generated": "2026-12-02T11:14:23.347Z",
+  "generated": "2026-12-07T14:20:04.816Z",
   "festivals": [
     {
       "slug": "new-years-swing-fling",
@@ -6912,6 +6912,82 @@
         "fromSpain": {
           "madrid": "Vuelo directo (≈ 3 h 15 min).",
           "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+        }
+      }
+    },
+    {
+      "slug": "enxebre-westie-weekend",
+      "name": "Enxebre Westie Weekend",
+      "edition": "2027",
+      "region": "espana",
+      "country": "España",
+      "countryCode": "ES",
+      "cityId": "santiago-de-compostela",
+      "venue": "Monte do Gozo, Santiago de Compostela (sede 2026)",
+      "coords": [
+        42.8879,
+        -8.4958
+      ],
+      "start": "2027-11-26",
+      "end": "2027-11-28",
+      "dateStatus": "tentative",
+      "prevEdition": "27–29 nov 2026",
+      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "wsdc": "none",
+      "tags": [
+        "social",
+        "familiar",
+        "sin competición",
+        "Galicia"
+      ],
+      "prices": [
+        {
+          "label": "Pases",
+          "value": "Desconocido"
+        }
+      ],
+      "priceYear": "—",
+      "website": "https://www.instagram.com/enxebrewcsweekend/",
+      "organizer": "Inquedanza (Fran Vidal)",
+      "summary": {
+        "es": "Fin de semana social de West Coast Swing en Santiago de Compostela, muy familiar, organizado por Inquedanza (Fran Vidal). Uno de los imprescindibles de la comunidad.",
+        "en": "A very friendly, family-style West Coast Swing social weekend in Santiago de Compostela, organised by Inquedanza (Fran Vidal). A community must."
+      },
+      "levanteTip": "Uno de los imprescindibles del calendario: ambiente social y familiar, sin presión de competir.",
+      "sources": [
+        "https://www.instagram.com/enxebrewcsweekend/",
+        "https://www.yourdancebuddy.com/events/enxebre-westie-weekend-2026",
+        "https://www.facebook.com/events/1507582007680293"
+      ],
+      "verified": "2026-12-07",
+      "url": "https://raymonbil.github.io/wcs-passport/festival/enxebre-westie-weekend/",
+      "city": {
+        "name": "Santiago de Compostela",
+        "region": "A Coruña, Galicia",
+        "intro": "Meta del Camino de Santiago y Patrimonio de la Humanidad. Monte do Gozo, la sede, es la colina desde la que los peregrinos ven por primera vez las torres de la catedral, a unos 5 km del centro.",
+        "culture": [
+          "Catedral y plaza del Obradoiro.",
+          "Casco histórico de piedra, con la Rúa do Franco y el Mercado de Abastos.",
+          "Parque de la Alameda, con vistas a la catedral."
+        ],
+        "food": [
+          "Pulpo á feira con cachelos.",
+          "Tarta de Santiago.",
+          "Queso de tetilla y pimientos de Padrón.",
+          "Empanada gallega."
+        ],
+        "climate": "Finales de noviembre: 5–13 °C y lluvia muy frecuente. Paraguas y calzado de recambio.",
+        "airports": [
+          {
+            "code": "SCQ",
+            "name": "Santiago-Rosalía de Castro",
+            "distance": "≈ 15 min en coche de Monte do Gozo"
+          }
+        ],
+        "train": "Estación de Santiago de Compostela, con alta velocidad desde Madrid.",
+        "fromSpain": {
+          "madrid": "Tren de alta velocidad Madrid–Santiago (≈ 3 h 30 min) o vuelo directo (≈ 1 h 10 min).",
+          "barcelona": "Vuelo directo a Santiago (≈ 1 h 40 min)."
         }
       }
     },
