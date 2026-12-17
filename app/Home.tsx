@@ -44,11 +44,7 @@ export function Home() {
       <section className="relative isolate overflow-hidden px-4 pb-14 pt-12 sm:pt-20">
         <div
           aria-hidden
-          className="absolute inset-0 -z-20"
-          style={{
-            backgroundImage:
-              "radial-gradient(ellipse at 15% 20%, rgba(6,182,212,0.35) 0%, transparent 55%), radial-gradient(ellipse at 85% 70%, rgba(217,70,239,0.35) 0%, transparent 55%), linear-gradient(180deg, #020617 0%, #0b1026 100%)",
-          }}
+          className="hero-bg absolute inset-0 -z-20"
         />
         <div aria-hidden className="noise absolute inset-0 -z-10 opacity-60" />
         <motion.div
@@ -124,7 +120,7 @@ export function Home() {
         {/* Próximo festival */}
         {nextConfirmed && (
           <section aria-labelledby="next-title">
-            <Link href={`/festival/${nextConfirmed.slug}/`} className="group relative isolate block overflow-hidden rounded-3xl">
+            <Link href={`/festival/${nextConfirmed.slug}/`} className="theme-dark group relative isolate block overflow-hidden rounded-3xl">
               <Poster festival={nextConfirmed} size="lg" className="absolute inset-0 -z-10 h-full rounded-3xl sm:h-full" />
               <div className="flex min-h-[18rem] flex-col justify-end gap-3 p-5 pt-24 sm:p-8 sm:pt-28">
                 <p id="next-title" className="text-xs font-bold uppercase tracking-[0.25em] text-white/80">
@@ -230,7 +226,7 @@ export function Home() {
 
         {canInstall && (
           <section className="glass flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta font-display text-sm font-black">WCS</span>
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta font-display text-sm font-black text-snow">WCS</span>
             <div className="flex-1">
               <p className="font-display text-lg font-bold">{L("Llévalo siempre contigo", "Take it everywhere")}</p>
               <p className="text-sm text-slate-400">{L("Instala el Passport en tu móvil: se abre como una app y funciona sin conexión.", "Install the Passport on your phone: it opens like an app and works offline.")}</p>

@@ -17,7 +17,7 @@ export function Poster({ festival, size = "md", className }: { festival: Festiva
   return (
     <div
       className={cn(
-        "relative isolate overflow-hidden bg-gradient-to-br",
+        "theme-dark relative isolate overflow-hidden bg-gradient-to-br",
         posterGradient(festival.slug),
         size === "sm" && "h-20 w-20 rounded-2xl",
         size === "md" && "h-36 rounded-t-3xl",
@@ -126,7 +126,7 @@ export function FavoriteButton({ slug, className, withLabel }: { slug: string; c
       aria-label={fav ? L("Quitar de favoritos", "Remove from favourites") : L("Añadir a favoritos", "Add to favourites")}
       className={cn(
         "flex items-center justify-center gap-2 rounded-full transition-colors",
-        withLabel ? "h-11 border border-white/15 bg-white/5 px-4 text-sm font-semibold" : "h-10 w-10 bg-slate-950/50 backdrop-blur",
+        withLabel ? "h-11 border border-white/15 bg-white/5 px-4 text-sm font-semibold" : "theme-dark h-10 w-10 bg-slate-950/50 backdrop-blur",
         fav ? "text-neon-magenta" : "text-white hover:text-neon-magenta",
         className
       )}

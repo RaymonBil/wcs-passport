@@ -82,7 +82,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
       </Link>
 
       {/* Cabecera */}
-      <header className="relative isolate overflow-hidden rounded-3xl">
+      <header className="theme-dark relative isolate overflow-hidden rounded-3xl">
         <Poster festival={f} size="lg" className="absolute inset-0 -z-10 h-full sm:h-full" />
         <div className="flex min-h-[15rem] flex-col justify-end p-5 pt-20 sm:min-h-[18rem] sm:p-8">
           <div className="mb-2 flex flex-wrap gap-1.5">

@@ -3,7 +3,59 @@
 @tailwind utilities;
 
 @layer base {
+  /* Tema claro (por defecto): blanco cálido + morado y magenta de West Coast Swing Levante */
   :root {
+    --background: 36 23% 96%; /* #F7F5F2 */
+    --foreground: 264 19% 9%; /* #16131C */
+    --card: 0 0% 100%;
+    --card-foreground: 264 19% 9%;
+    --primary: 268 72% 49%; /* #7724D8 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 328 100% 42%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 270 20% 93%;
+    --muted-foreground: 264 8% 35%;
+    --accent: 270 20% 93%;
+    --accent-foreground: 264 19% 9%;
+    --border: 270 16% 86%;
+    --input: 270 16% 86%;
+    --ring: 268 72% 49%;
+    --radius: 1rem;
+
+    --page: #f7f5f2;
+    --c-white: 22 19 28;
+    --c-slate-100: 30 27 38;
+    --c-slate-200: 40 36 50;
+    --c-slate-300: 58 53 68;
+    --c-slate-400: 84 78 96;
+    --c-slate-500: 100 94 112;
+    --c-slate-600: 150 144 160;
+    --c-slate-700: 205 200 212;
+    --c-slate-800: 232 228 238;
+    --c-slate-900: 255 255 255;
+    --c-slate-950: 247 245 242;
+    --c-neon-cyan: 119 36 216;
+    --c-neon-magenta: 214 0 120;
+    --c-cyan-300: 99 24 190;
+    --c-cyan-400: 119 36 216;
+    --c-sky-300: 160 40 200;
+    --c-amber-100: 120 70 0;
+    --c-amber-300: 150 90 0;
+    --c-amber-400: 217 119 6;
+    --c-emerald-300: 4 120 87;
+    --c-emerald-400: 16 185 129;
+    --c-rose-100: 159 18 57;
+    --c-rose-300: 190 18 60;
+    --c-rose-400: 244 63 94;
+    --c-violet-300: 109 40 217;
+    --c-violet-400: 139 92 246;
+    --c-fuchsia-300: 180 0 110;
+    color-scheme: light;
+  }
+
+  /* Tema oscuro (opcional) y zonas que siempre van en oscuro (portadas de color) */
+  .dark,
+  .theme-dark {
     --background: 229 84% 5%; /* slate-950 #020617 */
     --foreground: 210 40% 98%;
     --card: 222 47% 11%;
@@ -19,7 +71,39 @@
     --border: 217 33% 20%;
     --input: 217 33% 20%;
     --ring: 189 94% 43%;
-    --radius: 1rem;
+
+    --page: #020617;
+    --c-white: 255 255 255;
+    --c-slate-100: 241 245 249;
+    --c-slate-200: 226 232 240;
+    --c-slate-300: 203 213 225;
+    --c-slate-400: 148 163 184;
+    --c-slate-500: 100 116 139;
+    --c-slate-600: 71 85 105;
+    --c-slate-700: 51 65 85;
+    --c-slate-800: 30 41 59;
+    --c-slate-900: 15 23 42;
+    --c-slate-950: 2 6 23;
+    --c-neon-cyan: 6 182 212;
+    --c-neon-magenta: 217 70 239;
+    --c-cyan-300: 103 232 249;
+    --c-cyan-400: 34 211 238;
+    --c-sky-300: 125 211 252;
+    --c-amber-100: 254 243 199;
+    --c-amber-300: 252 211 77;
+    --c-amber-400: 251 191 36;
+    --c-emerald-300: 110 231 183;
+    --c-emerald-400: 52 211 153;
+    --c-rose-100: 255 228 230;
+    --c-rose-300: 253 164 175;
+    --c-rose-400: 251 113 133;
+    --c-violet-300: 196 181 253;
+    --c-violet-400: 167 139 250;
+    --c-fuchsia-300: 240 171 252;
+    color-scheme: dark;
+  }
+  .theme-dark {
+    color: rgb(var(--c-white));
   }
 
   * {
@@ -33,7 +117,7 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    background-color: #020617;
+    background-color: var(--page);
   }
 
   ::selection {
@@ -50,11 +134,38 @@
     @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl;
     box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
   }
+  :root:not(.dark) .glass {
+    background-color: #fff;
+    box-shadow: 0 1px 2px rgba(22, 19, 28, 0.04), 0 6px 20px rgba(22, 19, 28, 0.06);
+  }
+
+  /* Fondo de la portada de inicio */
+  .hero-bg {
+    background-image: radial-gradient(ellipse at 15% 20%, rgba(119, 36, 216, 0.16) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 70%, rgba(245, 0, 137, 0.12) 0%, transparent 55%),
+      linear-gradient(180deg, #f7f5f2 0%, #efe9f6 100%);
+  }
+  .dark .hero-bg {
+    background-image: radial-gradient(ellipse at 15% 20%, rgba(6, 182, 212, 0.35) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 70%, rgba(217, 70, 239, 0.35) 0%, transparent 55%),
+      linear-gradient(180deg, #020617 0%, #0b1026 100%);
+  }
 
   .section-kicker {
     @apply font-display text-xs font-semibold uppercase tracking-[0.3em] text-neon-cyan;
   }
 
+  :root:not(.dark) .noise {
+    background-image: radial-gradient(rgba(22, 19, 28, 0.035) 1px, transparent 1px);
+  }
+  :root:not(.dark) .theme-dark .glass {
+    background-color: rgba(255, 255, 255, 0.04);
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+  }
+  :root:not(.dark) .theme-dark .noise,
+  :root:not(.dark) .theme-dark.noise {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  }
   .noise {
     background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
     background-size: 3px 3px;
@@ -74,32 +185,35 @@
   }
 }
 
-/* Mapa: teselas de OpenStreetMap en modo oscuro y popups con la estética de la app */
+/* Mapa: teselas de OpenStreetMap (invertidas en modo oscuro) y popups con la estética de la app */
 .wcs-map .leaflet-container {
-  background: #0b1026;
+  background: #e9e5ef;
   font-family: var(--font-inter), system-ui, sans-serif;
 }
-.wcs-map .leaflet-tile-pane {
+.dark .wcs-map .leaflet-container {
+  background: #0b1026;
+}
+.dark .wcs-map .leaflet-tile-pane {
   filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9) saturate(0.6);
 }
 .wcs-map .leaflet-popup-content-wrapper,
 .wcs-map .leaflet-popup-tip {
-  background: #0f172a;
-  color: #f1f5f9;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  border: 1px solid hsl(var(--border));
 }
 .wcs-map .leaflet-popup-content a {
-  color: #22d3ee;
+  color: rgb(var(--c-neon-cyan));
 }
 .wcs-map .leaflet-control-attribution {
-  background: rgba(2, 6, 23, 0.7);
-  color: #94a3b8;
+  background: hsl(var(--background) / 0.75);
+  color: hsl(var(--muted-foreground));
 }
 .wcs-map .leaflet-control-attribution a {
-  color: #cbd5e1;
+  color: hsl(var(--foreground));
 }
 .wcs-map .leaflet-bar a {
-  background: #0f172a;
-  color: #f1f5f9;
-  border-color: rgba(255, 255, 255, 0.12);
+  background: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  border-color: hsl(var(--border));
 }

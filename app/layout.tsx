@@ -11,27 +11,36 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", weight: ["600", "700", "800", "900"], display: "swap" });
 
+const THEME_INIT = `try{if(localStorage.getItem("wcsl-theme")==="oscuro"){document.documentElement.classList.add("dark");var m=document.querySelectorAll('meta[name="theme-color"]');m.forEach(function(x){x.setAttribute("content","#020617")})}}catch(e){}`;
+
 export const metadata: Metadata = {
   title: { default: "West Coast Swing Passport 2027", template: "%s · WCS Passport" },
   description:
     "Calendario 2027 de West Coast Swing en España y Europa, de enero a diciembre: fechas, sedes, organización, profesorado confirmado, buscador, agenda y pasaporte. Edición Especial Levante West Coast Swing | LOBAILAO.",
   applicationName: "WCS Passport",
-  appleWebApp: { capable: true, title: "WCS Passport", statusBarStyle: "black-translucent" },
+  appleWebApp: { capable: true, title: "WCS Passport", statusBarStyle: "default" },
   manifest: withBase("/manifest.webmanifest"),
   icons: { icon: withBase("/icon.svg"), apple: withBase("/icon.svg") },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#020617",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F7F5F2" },
+    { media: "(prefers-color-scheme: dark)", color: "#F7F5F2" },
+  ],
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  colorScheme: "dark",
+  colorScheme: "light dark",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`dark ${inter.variable} ${montserrat.variable}`}>
+    <html lang="es" className={`${inter.variable} ${montserrat.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Tema: claro por defecto; oscuro solo si la persona lo eligió (misma clave que el resto de apps WCSL) */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
+      </head>
       <body className="overflow-x-hidden">
         <InstallProvider>
           <TopBar />

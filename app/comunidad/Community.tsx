@@ -120,7 +120,7 @@ export function Community() {
                   <p className="text-sm text-slate-400">{L(s.es, s.en)}</p>
                 </div>
               </div>
-              <div className="mx-auto my-5 w-fit rounded-2xl bg-white p-3">
+              <div className="mx-auto my-5 w-fit rounded-2xl bg-snow p-3">
                 <QRCode value={s.url} size={140} fgColor="#020617" aria-label={`QR ${s.title}`} />
               </div>
               <Button asChild variant="outline" className="mt-auto w-full">
