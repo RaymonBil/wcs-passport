@@ -1,6 +1,8 @@
 import type { Config } from "tailwindcss";
 import animate from "tailwindcss-animate";
 
+const v = (name: string) => `rgb(var(--c-${name}) / <alpha-value>)`;
+
 const config: Config = {
   darkMode: "class",
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./lib/**/*.{ts,tsx}", "./data/**/*.{ts,tsx}"],
@@ -12,7 +14,18 @@ const config: Config = {
         display: ["var(--font-montserrat)", "var(--font-inter)", "sans-serif"],
       },
       colors: {
-        neon: { cyan: "#06B6D4", magenta: "#D946EF" },
+        // Colores con tema: claro por defecto, oscuro con la clase .dark (o .theme-dark en una zona)
+        neon: { cyan: v("neon-cyan"), magenta: v("neon-magenta") },
+        white: v("white"),
+        snow: "#FFFFFF",
+        slate: Object.fromEntries([100, 200, 300, 400, 500, 600, 700, 800, 900, 950].map((n) => [n, v(`slate-${n}`)])),
+        cyan: { 300: v("cyan-300"), 400: v("cyan-400") },
+        sky: { 300: v("sky-300") },
+        amber: { 100: v("amber-100"), 300: v("amber-300"), 400: v("amber-400") },
+        emerald: { 300: v("emerald-300"), 400: v("emerald-400") },
+        rose: { 100: v("rose-100"), 300: v("rose-300"), 400: v("rose-400") },
+        violet: { 300: v("violet-300"), 400: v("violet-400") },
+        fuchsia: { 300: v("fuchsia-300") },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -30,8 +43,8 @@ const config: Config = {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        "neon-cyan": "0 0 24px -4px rgba(6,182,212,0.55)",
-        "neon-magenta": "0 0 24px -4px rgba(217,70,239,0.55)",
+        "neon-cyan": "0 0 24px -4px rgb(var(--c-neon-cyan) / 0.55)",
+        "neon-magenta": "0 0 24px -4px rgb(var(--c-neon-magenta) / 0.55)",
       },
       keyframes: {
         "gradient-x": {

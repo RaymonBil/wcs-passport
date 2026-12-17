@@ -174,7 +174,7 @@ export function Explorer() {
             <SlidersHorizontal />
             <span className="hidden sm:inline">{L("Filtros", "Filters")}</span>
             {activeFilters > 0 && (
-              <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-neon-magenta text-[10px] font-bold text-white">
+              <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-neon-magenta text-[10px] font-bold text-snow">
                 {activeFilters}
               </span>
             )}
@@ -188,7 +188,7 @@ export function Explorer() {
               aria-pressed={quick === x.id}
               className={cn(
                 "shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors",
-                quick === x.id ? "border-transparent bg-gradient-to-r from-neon-cyan to-neon-magenta text-white" : "border-white/15 text-slate-300 hover:text-white"
+                quick === x.id ? "border-transparent bg-gradient-to-r from-neon-cyan to-neon-magenta text-snow" : "border-white/15 text-slate-300 hover:text-white"
               )}
             >
               {x.label}

@@ -76,7 +76,7 @@ export function Passport() {
   return (
     <div className="mx-auto max-w-3xl px-4 pt-6">
       {/* Portada del pasaporte */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-900 via-fuchsia-900 to-slate-900 p-6">
+      <section className="theme-dark relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-900 via-fuchsia-900 to-slate-900 p-6">
         <div className="noise absolute inset-0 opacity-40" />
         <div className="relative">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-white/70">{L("Pasaporte westie", "Westie passport")}</p>
@@ -121,7 +121,7 @@ export function Passport() {
               onClick={() => setTab(t.id)}
               className={cn(
                 "relative flex flex-1 items-center justify-center gap-1.5 rounded-full py-2 text-xs font-semibold sm:text-sm",
-                tab === t.id ? "text-white" : "text-slate-400"
+                tab === t.id ? "text-snow" : "text-slate-400"
               )}
             >
               {tab === t.id && <motion.span layoutId="pass-tab" className="absolute inset-0 -z-10 rounded-full bg-gradient-to-r from-neon-cyan/80 to-neon-magenta/80" />}
