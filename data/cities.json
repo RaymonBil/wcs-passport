@@ -1534,5 +1534,38 @@
       "madrid": "Tren de alta velocidad Madrid–Santiago (≈ 3 h 30 min) o vuelo directo (≈ 1 h 10 min).",
       "barcelona": "Vuelo directo a Santiago (≈ 1 h 40 min)."
     }
+  },
+  "calpe": {
+    "name": "Calpe",
+    "region": "Alicante, Comunidad Valenciana",
+    "intro": "Pueblo costero de la Marina Alta, presidido por el Peñón de Ifach. En junio ya es plena temporada de playa.",
+    "culture": [
+      "Parque Natural del Peñón de Ifach.",
+      "Salinas de Calpe, con flamencos a menudo.",
+      "Casco antiguo y los Baños de la Reina, junto al mar."
+    ],
+    "food": [
+      "Arroz a banda y otros arroces marineros.",
+      "Pescado y marisco de la lonja de Calpe.",
+      "Turrón de Xixona y Alicante de postre."
+    ],
+    "climate": "Junio: 19–28 °C, sol y mar ya para bañarse.",
+    "airports": [
+      {
+        "code": "ALC",
+        "name": "Alicante-Elche",
+        "distance": "≈ 1 h en coche"
+      },
+      {
+        "code": "VLC",
+        "name": "Valencia",
+        "distance": "≈ 1 h 30 min en coche"
+      }
+    ],
+    "train": "TRAM de Alicante (línea 9) hasta Calp, o estación de Alicante y luego coche.",
+    "fromSpain": {
+      "madrid": "Alta velocidad a Alicante (≈ 2 h 15 min) y coche o TRAM hasta Calpe.",
+      "barcelona": "Vuelo directo a Alicante (≈ 1 h 10 min) o tren a Alicante, y coche hasta Calpe."
+    }
   }
 }

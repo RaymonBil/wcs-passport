@@ -11,9 +11,10 @@ import { cn } from "@/lib/utils";
 
 /** Portada tipográfica tipo revista (sin imágenes externas: siempre carga y sin derechos de terceros). */
 export function Poster({ festival, size = "md", className }: { festival: Festival; size?: "sm" | "md" | "lg"; className?: string }) {
-  const { lang } = useLang();
+  const { lang, L } = useLang();
   const s = new Date(`${festival.start}T12:00:00`);
   const month = s.toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { month: "short" }).replace(".", "");
+  const recommended = festival.region === "espana" && !festival.cancelled;
   return (
     <div
       className={cn(
@@ -36,7 +37,7 @@ export function Poster({ festival, size = "md", className }: { festival: Festiva
         </div>
       ) : (
         <>
-          <span className={cn("absolute right-4 top-3 leading-none drop-shadow", size === "lg" ? "text-6xl" : "text-4xl")}>
+          <span className={cn("absolute right-4 leading-none drop-shadow", size === "lg" && !festival.cancelled ? "text-6xl" : "text-4xl", size === "lg" && festival.cancelled ? "top-12" : "top-3")}>
             {flagEmoji(festival.countryCode)}
           </span>
           <span
@@ -47,7 +48,36 @@ export function Poster({ festival, size = "md", className }: { festival: Festiva
           >
             {month}
           </span>
+          {/* Sello discreto para los eventos de España (abajo a la derecha en tarjetas; arriba a la izquierda en cabeceras). */}
+          {recommended && (
+            <span
+              className={cn(
+                "absolute -rotate-[8deg] rounded-md border-2 border-white/75 px-2 py-0.5 font-display font-black uppercase text-white/85 shadow-sm outline outline-1 outline-offset-2 outline-white/40",
+                size === "lg" ? "left-5 top-5 text-xs tracking-[0.3em]" : "bottom-3 right-3 text-[9px] tracking-[0.25em]"
+              )}
+            >
+              {L("Recomendado", "Recommended")}
+            </span>
+          )}
         </>
+      )}
+      {/* Ediciones canceladas: franja arriba en cabeceras (no tapa el título) y banda diagonal en tarjetas. */}
+      {festival.cancelled && size === "lg" && (
+        <div className="pointer-events-none absolute inset-x-0 top-0 bg-rose-600/90 py-2 text-center font-display text-sm font-black uppercase tracking-[0.2em] text-white shadow-lg sm:text-base">
+          {L(`Cancelada la edición ${festival.edition}`, `${festival.edition} edition cancelled`)}
+        </div>
+      )}
+      {festival.cancelled && size !== "lg" && (
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
+          <span
+            className={cn(
+              "w-[160%] -rotate-[12deg] bg-rose-600/90 text-center font-display font-black uppercase text-white shadow-lg ring-1 ring-white/30",
+              size === "sm" ? "py-0.5 text-[8px] tracking-wider" : "py-1.5 text-xs tracking-[0.2em]"
+            )}
+          >
+            {size === "sm" ? L("Cancelada", "Cancelled") : L(`Cancelada la edición ${festival.edition}`, `${festival.edition} edition cancelled`)}
+          </span>
+        </div>
       )}
     </div>
   );

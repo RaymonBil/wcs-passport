@@ -447,5 +447,72 @@
       "https://www.facebook.com/events/1507582007680293"
     ],
     "verified": "2026-12-07"
+  },
+  {
+    "slug": "ole-swing",
+    "name": "OLE Swing",
+    "edition": "2027",
+    "region": "espana",
+    "country": "España",
+    "countryCode": "ES",
+    "cityId": "calpe",
+    "venue": "Diamante Beach Hotel ****, Av. Juan Carlos I 48, Calpe",
+    "coords": [
+      38.6476,
+      0.0566
+    ],
+    "start": "2027-06-10",
+    "end": "2027-06-14",
+    "dateStatus": "confirmed",
+    "dateNote": "«Save the date» publicado en la web oficial: del jueves 10 al lunes 14 de junio de 2027.",
+    "wsdc": "none",
+    "tags": [
+      "social",
+      "hotel",
+      "playa",
+      "line dance"
+    ],
+    "prices": [
+      {
+        "label": "Full Pass",
+        "value": "140 € (sin hotel)"
+      },
+      {
+        "label": "Party Pass",
+        "value": "90 € (sin hotel)"
+      },
+      {
+        "label": "Paquetes con hotel y media pensión",
+        "value": "Desde 370 € (Full) y desde 320 € (Party) por persona en habitación doble; noche extra 95 € por persona"
+      }
+    ],
+    "priceYear": "2026 (referencia; la web no indica el año)",
+    "priceRefEUR": 140,
+    "priceNote": "Los paquetes Platinum, Gold, Silver y Bronze varían según los días (jueves a lunes, jueves a domingo, viernes a lunes o viernes a domingo). El early bird termina el 1 de marzo.",
+    "website": "https://www.oleswing.com/es",
+    "organizer": "Daniel Trepat y Chloé Ourties",
+    "teachers": [
+      "Daniel Trepat & Chloé Ourties",
+      "Nicolas & Magalie",
+      "Igor & Fernanda",
+      "Miquel & Sara",
+      "Olivier & Virginie",
+      "José & Anja"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "Profesorado publicado como «Meet your instructors 2026»; el de 2027 aún no se ha anunciado.",
+    "summary": {
+      "es": "Fin de semana social de West Coast Swing en un hotel de playa de Calpe, con 7 h de clases por nivel, talleres de line dance y fiestas.",
+      "en": "A social West Coast Swing weekend at a beach hotel in Calpe, with 7 h of levelled workshops, line dance workshops and parties."
+    },
+    "access": "Hotel en primera línea, a menos de una hora del aeropuerto de Alicante; aparcamiento en el hotel con precio especial para el evento.",
+    "sources": [
+      "https://www.oleswing.com/es",
+      "https://www.oleswing.com/eventinfo",
+      "https://www.oleswing.com/staff",
+      "https://www.oleswing.com/hotel",
+      "https://www.yourdancebuddy.com/events/ole-swing-2027"
+    ],
+    "verified": "2026-12-18"
   }
 ]
