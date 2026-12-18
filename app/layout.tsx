@@ -20,7 +20,13 @@ export const metadata: Metadata = {
   applicationName: "WCS Passport",
   appleWebApp: { capable: true, title: "WCS Passport", statusBarStyle: "default" },
   manifest: withBase("/manifest.webmanifest"),
-  icons: { icon: withBase("/icon.svg"), apple: withBase("/icon.svg") },
+  icons: {
+    icon: [
+      { url: withBase("/icon.svg"), type: "image/svg+xml" },
+      { url: withBase("/icon-192.png"), sizes: "192x192", type: "image/png" },
+    ],
+    apple: { url: withBase("/apple-touch-icon.png"), sizes: "180x180" },
+  },
 };
 
 export const viewport: Viewport = {

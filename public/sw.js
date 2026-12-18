@@ -1,6 +1,6 @@
 // Service worker: guarda todas las páginas de la guía para usarla sin conexión.
 // HTML: red primero y caché como respaldo. Recursos estáticos (_next, iconos, mapas): caché primero.
-const VERSION = "wcs-passport-v3";
+const VERSION = "wcs-passport-v4";
 const BASE = new URL(self.registration.scope).pathname;
 
 self.addEventListener("install", (e) => {
