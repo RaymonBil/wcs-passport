@@ -57,3 +57,11 @@ Hay herramientas de línea de comandos en `herramientas/` para validar los datos
 - Rutas a archivos de `public/` con `withBase()` (`lib/base-path.ts`), porque la web vive en `/wcs-passport`.
 - Las clases de Tailwind pueden estar en `app`, `components`, `lib` y `data` (ver `tailwind.config.ts`).
 - Mobile first: usa `grid-cols-1` explícito en las cuadrículas responsive para evitar desbordes en móvil.
+
+## WCS Levante
+Identidad visual vigente desde el 19 dic 2026: **WCS Levante v1.0**. El kit vive en el repo privado `RaymonBil/wcsl-cerebro`, carpeta `marca/WCS_Levante_v1/`.
+
+«Antes de crear, editar o exportar cualquier diseño, lee íntegramente marca/WCS_Levante_v1/AGENTS.md, IDENTIDAD.md, CONTROL.md y MANIFIESTO.md de esa misma carpeta (en wcsl-cerebro). Abre y compara visualmente el PNG autorizado de 01_Logos. Si no puedes acceder a él, solicita el kit antes de diseñar. Aplica CONTROL.md al terminar.»
+
+- Logo del Pack A, siempre el PNG original: WCS domina, LEVANTE pequeño abajo a la derecha, una sola onda magenta a violeta. Sin L añadida, sin texto central, eslogan ni ciudades dentro. No deduzcas la geometría de mockups ni acabados.
+- La interfaz publicada todavía usa la identidad anterior (WCSL V1): migrarla es una tarea aparte, con el visto bueno de Ray.
