@@ -1,5 +1,6 @@
 "use client";
 
+import { NewsletterCta, OrganizerNote } from "@/components/NewsletterCta";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -325,7 +326,10 @@ export function FestivalDetail({ slug }: { slug: string }) {
 
         <BudgetCalculator festival={f} />
 
-        <footer className="rounded-3xl border border-white/10 p-5 text-xs text-slate-500">
+        <NewsletterCta />
+
+        <footer className="space-y-3 rounded-3xl border border-white/10 p-5 text-xs text-slate-500">
+          <OrganizerNote />
           <p>
             {L("Datos verificados el", "Data verified on")} {f.verified}.{" "}
             {L("Fuentes:", "Sources:")}{" "}

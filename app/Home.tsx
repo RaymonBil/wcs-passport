@@ -9,6 +9,7 @@ import { FestivalCard } from "@/components/festival/FestivalCard";
 import { Countdown } from "@/components/festival/Countdown";
 import { Poster } from "@/components/festival/bits";
 import { useInstall } from "@/components/shell/InstallPrompt";
+import { NewsletterCta } from "@/components/NewsletterCta";
 import { Button } from "@/components/ui/button";
 import { activeFestivals, festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
@@ -193,6 +194,8 @@ export function Home() {
             </Link>
           ))}
         </section>
+
+        <NewsletterCta />
 
         {canInstall && (
           <section className="glass flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">

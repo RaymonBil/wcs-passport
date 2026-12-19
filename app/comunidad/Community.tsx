@@ -3,6 +3,7 @@
 import QRCode from "react-qr-code";
 import { motion } from "framer-motion";
 import { Camera, ExternalLink, Globe, HandHeart, HeartPulse, MapPin, MessageCircle, PenLine, type LucideIcon } from "lucide-react";
+import { NewsletterCta } from "@/components/NewsletterCta";
 import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
 import { useLang } from "@/lib/i18n";
@@ -132,6 +133,10 @@ export function Community() {
           ))}
         </div>
       </section>
+
+      <div className="mt-10">
+        <NewsletterCta />
+      </div>
 
       {/* Apoyo */}
       <section className="mt-10 rounded-3xl border border-neon-magenta/30 bg-gradient-to-br from-neon-magenta/15 via-slate-950 to-neon-cyan/10 p-6 sm:p-8">
