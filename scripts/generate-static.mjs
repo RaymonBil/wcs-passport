@@ -105,7 +105,7 @@ for (const f of festivals) {
 }
 writeFileSync(join(publicDir, "calendario.ics"), calendar("WCS Passport 2027 · Festivales de West Coast Swing", festivals));
 
-const routes = ["", "agenda/", "explorar/", "pasaporte/", "guia/", "comunidad/", ...festivals.map((f) => `festival/${f.slug}/`)];
+const routes = ["", "agenda/", "explorar/", "pasaporte/", "guia/", "comunidad/", "unete/", "privacidad/", ...festivals.map((f) => `festival/${f.slug}/`)];
 writeFileSync(join(publicDir, "precache.json"), JSON.stringify(routes));
 
 // Datos abiertos para otras apps e IAs: festivales con su guía de ciudad incluida.
