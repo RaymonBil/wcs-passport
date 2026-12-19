@@ -16,7 +16,8 @@ import { type ViewMode, usePassport } from "@/lib/store";
 import { useToday } from "@/lib/use-today";
 import { cn } from "@/lib/utils";
 
-type Quick = "all" | "espana" | "europa" | "beginner" | "nopoints" | "lowcost" | "favorites";
+type Quick = "all" | "espana" | "europa" | "favorites";
+const QUICKS: Quick[] = ["all", "espana", "europa", "favorites"];
 type Sort = "date" | "distance" | "price" | "name";
 
 const searchable = festivals.map((f) => {
@@ -81,12 +82,12 @@ export function Explorer() {
   const [sort, setSort] = useState<Sort>("date");
   const [panel, setPanel] = useState(false);
 
-  // Permite enlazar búsquedas desde Inicio: /explorar/?q=paris o ?filtro=beginner
+  // Permite enlazar búsquedas desde Inicio: /explorar/?q=paris o ?filtro=espana
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     if (p.get("q")) setQ(p.get("q")!);
     const f = p.get("filtro") as Quick | null;
-    if (f) setQuick(f);
+    if (f && QUICKS.includes(f)) setQuick(f);
   }, []);
 
   const results = useMemo(() => {
@@ -94,9 +95,6 @@ export function Explorer() {
     if (!showPast) list = list.filter((f) => f.end >= today);
     if (quick === "espana") list = list.filter((f) => f.region === "espana");
     if (quick === "europa") list = list.filter((f) => f.region === "europa");
-    if (quick === "beginner") list = list.filter((f) => (f.beginner ?? 0) >= 4);
-    if (quick === "nopoints") list = list.filter((f) => f.wsdc === "none" || f.size === "boutique");
-    if (quick === "lowcost") list = list.filter((f) => f.costLevel === 1 || (f.priceRefEUR ?? 999) <= 150);
     if (quick === "favorites") list = list.filter((f) => favorites.includes(f.slug));
     if (country) list = list.filter((f) => f.country === country);
     if (month) list = list.filter((f) => monthKey(f.start) === month);
@@ -115,9 +113,6 @@ export function Explorer() {
     { id: "all", label: L("Todos", "All") },
     { id: "espana", label: L("🇪🇸 España", "🇪🇸 Spain") },
     { id: "europa", label: L("🌍 Europa", "🌍 Europe") },
-    { id: "beginner", label: L("✨ Para empezar", "✨ Beginner-friendly") },
-    { id: "lowcost", label: L("💸 Económicos", "💸 Budget") },
-    { id: "nopoints", label: L("🤍 Íntimos / sin puntos", "🤍 Intimate / no points") },
     { id: "favorites", label: L("❤️ Favoritos", "❤️ Favourites") },
   ];
 

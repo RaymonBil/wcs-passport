@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { ArrowRight, BookOpen, CalendarDays, Compass, Globe2, Heart, Map, Search, Sparkles, Stamp, Wallet } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarDays, Compass, Globe2, Heart, Map, Search, Sparkles, Stamp } from "lucide-react";
 import { FestivalCard } from "@/components/festival/FestivalCard";
 import { Countdown } from "@/components/festival/Countdown";
 import { Poster, WsdcBadge } from "@/components/festival/bits";
@@ -34,8 +34,8 @@ export function Home() {
   const tiles = [
     { href: "/explorar/?filtro=espana", icon: Sparkles, es: "Nacionales", en: "Spain", d: L(`${spain} en España`, `${spain} in Spain`) },
     { href: "/explorar/?filtro=europa", icon: Globe2, es: "Gigantes europeos", en: "European giants", d: L(`${countries} países`, `${countries} countries`) },
-    { href: "/explorar/?filtro=beginner", icon: Heart, es: "Para empezar", en: "Beginner-friendly", d: L("Tu primer J&J", "Your first J&J") },
-    { href: "/explorar/?filtro=lowcost", icon: Wallet, es: "Económicos", en: "Budget", d: L("Mucho baile, poco gasto", "Big dance, small spend") },
+    { href: "/explorar/?filtro=favorites", icon: Heart, es: "Favoritos", en: "Favourites", d: L("Los que sigues", "The ones you follow") },
+    { href: "/agenda/", icon: CalendarDays, es: "Agenda", en: "Calendar", d: L("Mes a mes", "Month by month") },
   ];
 
   return (
