@@ -27,7 +27,7 @@ import { BudgetCalculator } from "@/components/festival/BudgetCalculator";
 import { CalendarMenu, FlightsButton, QrButton, ShareButton, WebButton } from "@/components/festival/Actions";
 import { Countdown } from "@/components/festival/Countdown";
 import { OriginSelect } from "@/components/OriginSelect";
-import { costSymbol, festivals, getCity, getFestival, sizeLabel } from "@/lib/festivals";
+import { festivals, getCity, getFestival, sizeLabel } from "@/lib/festivals";
 import { formatNumber, formatRange } from "@/lib/format";
 import { distanceKm, origins } from "@/lib/geo";
 import { pick, useLang } from "@/lib/i18n";
@@ -156,7 +156,6 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <Fact icon={Star} label={L("Tipo", "Type")} value={<WsdcBadge festival={f} />} />
         <Fact icon={UserRound} label={L("Organiza", "Organiser")} value={f.organizer ?? L("No consta", "Not stated")} />
         {f.size && <Fact icon={Users} label={L("Tamaño", "Size")} value={sizeLabel[f.size][lang]} />}
-        {f.costLevel !== undefined && <Fact icon={Euro} label={L("Coste", "Cost")} value={costSymbol(f.costLevel)} />}
         <Fact
           icon={Navigation}
           label={L("Distancia", "Distance")}

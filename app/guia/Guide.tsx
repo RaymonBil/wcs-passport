@@ -2,8 +2,6 @@
 
 import Link from "next/link";
 import { BookOpen, ChevronDown, Clock, Compass, Gavel, Hash, HeartHandshake, Medal, PiggyBank, Shirt, Sparkles, Trophy, Users } from "lucide-react";
-import { festivals, flagEmoji } from "@/lib/festivals";
-import { formatRange } from "@/lib/format";
 import { useLang } from "@/lib/i18n";
 
 function Block({ icon: Icon, title, children, open }: { icon: typeof BookOpen; title: string; children: React.ReactNode; open?: boolean }) {
@@ -21,11 +19,8 @@ function Block({ icon: Icon, title, children, open }: { icon: typeof BookOpen; t
   );
 }
 
-const PICKS = ["madrid-westie-fest", "arousa-westie-fest", "swing-resolution", "king-swing", "swing-in-capital", "mediterranean-open", "trinity-swing", "detonation-dance"];
-
 export function Guide() {
   const { lang, L } = useLang();
-  const picks = PICKS.map((s) => festivals.find((f) => f.slug === s)!).filter(Boolean);
 
   const divisions = [
     { d: "Newcomer", es: "Si nunca has competido en un evento WSDC. Debes subir al conseguir 1 punto en Newcomer o 1 en Novice.", en: "If you have never competed at a WSDC event. Move up after 1 Newcomer or 1 Novice point." },
@@ -181,22 +176,6 @@ export function Guide() {
         </Block>
 
         <Block icon={Compass} title={L("¿Qué festival elijo para empezar?", "Which festival should I start with?")}>
-          <p>{L("Nuestras recomendaciones, por presión, precio y ambiente:", "Our picks, by pressure, price and vibe:")}</p>
-          <ul className="space-y-2">
-            {picks.map((f) => (
-              <li key={f.slug}>
-                <Link href={`/festival/${f.slug}/`} className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-3 hover:border-neon-cyan/40">
-                  <span className="min-w-0">
-                    <strong className="block truncate text-white">
-                      {flagEmoji(f.countryCode)} {f.name}
-                    </strong>
-                    <span className="text-xs text-slate-400">{formatRange(f, lang)}</span>
-                  </span>
-                  <span className="shrink-0 text-xs text-emerald-300">{"★".repeat(f.beginner ?? 0)}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
           <p className="text-sm">
             {L(
               "Para tu primera vez evita los gigantes (BudaFest, French Open, UK Championships) si tu objetivo es competir: son increíbles, pero las preliminares son masivas. Ve a disfrutarlos como espectador y bailarín social.",

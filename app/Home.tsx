@@ -7,12 +7,12 @@ import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, CalendarDays, Compass, Globe2, Heart, Map, Search, Sparkles, Stamp } from "lucide-react";
 import { FestivalCard } from "@/components/festival/FestivalCard";
 import { Countdown } from "@/components/festival/Countdown";
-import { Poster, WsdcBadge } from "@/components/festival/bits";
+import { Poster } from "@/components/festival/bits";
 import { useInstall } from "@/components/shell/InstallPrompt";
 import { Button } from "@/components/ui/button";
 import { activeFestivals, festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
-import { pick, useLang } from "@/lib/i18n";
+import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
 import { useToday } from "@/lib/use-today";
 
@@ -177,36 +177,6 @@ export function Home() {
               </div>
             ))}
           </div>
-        </section>
-
-        {/* Destacados Levante */}
-        <section aria-labelledby="picks-title" className="rounded-3xl border border-neon-magenta/30 bg-gradient-to-br from-neon-magenta/10 to-neon-cyan/5 p-5 sm:p-8">
-          <h2 id="picks-title" className="font-display text-2xl font-black">
-            {L("Recomendados para tu primer festival", "Recommended for your first festival")}
-          </h2>
-          <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {next
-              .filter((f) => !f.cancelled)
-              .filter((f) => (f.beginner ?? 0) >= 5 || ((f.beginner ?? 0) >= 4 && f.costLevel === 1))
-              .slice(0, 6)
-              .map((f) => (
-                <li key={f.slug}>
-                  <Link href={`/festival/${f.slug}/`} className="flex items-center gap-3 rounded-2xl bg-slate-950/50 p-3 hover:bg-slate-950/80">
-                    <span className="text-2xl">{flagEmoji(f.countryCode)}</span>
-                    <span className="min-w-0 flex-1">
-                      <strong className="block truncate">{f.name}</strong>
-                      <span className="block truncate text-xs text-slate-400">{pick(lang, f.summary)}</span>
-                    </span>
-                    <WsdcBadge festival={f} className="hidden sm:inline-flex" />
-                  </Link>
-                </li>
-              ))}
-          </ul>
-          <Button asChild variant="outline" className="mt-5">
-            <Link href="/guia/">
-              <BookOpen /> {L("Cómo preparar tu primer Jack & Jill", "How to prepare your first Jack & Jill")}
-            </Link>
-          </Button>
         </section>
 
         {/* Funciones */}

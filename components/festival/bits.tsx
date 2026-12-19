@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { CalendarCheck, Heart, Stamp, Trophy } from "lucide-react";
-import { type Festival, costSymbol, flagEmoji, posterGradient, wsdcLabel } from "@/lib/festivals";
+import { type Festival, flagEmoji, posterGradient, wsdcLabel } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
 import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
@@ -195,7 +195,6 @@ export function MetaLine({ festival }: { festival: Festival }) {
   return (
     <span className="text-sm text-slate-300">
       {formatRange(festival, lang)} · {festival.country}
-      {festival.costLevel ? <> · <span className="text-slate-400">{costSymbol(festival.costLevel)}</span></> : null}
     </span>
   );
 }
