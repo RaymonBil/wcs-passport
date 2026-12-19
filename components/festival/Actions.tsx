@@ -178,7 +178,7 @@ export function QrButton({ name }: { name: string }) {
                   <X className="h-5 w-5" />
                 </button>
               </div>
-              <div className="mx-auto w-fit rounded-2xl bg-snow p-3">{url && <QRCode value={url} size={200} fgColor="#020617" />}</div>
+              <div className="mx-auto w-fit rounded-2xl bg-snow p-3">{url && <QRCode value={url} size={200} fgColor="#130B20" />}</div>
               <p className="mt-3 text-xs text-slate-400">{L("Escanéalo con la cámara de otro móvil.", "Scan it with another phone's camera.")}</p>
               <Button
                 variant="ghost"

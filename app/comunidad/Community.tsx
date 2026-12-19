@@ -121,7 +121,7 @@ export function Community() {
                 </div>
               </div>
               <div className="mx-auto my-5 w-fit rounded-2xl bg-snow p-3">
-                <QRCode value={s.url} size={140} fgColor="#020617" aria-label={`QR ${s.title}`} />
+                <QRCode value={s.url} size={140} fgColor="#130B20" aria-label={`QR ${s.title}`} />
               </div>
               <Button asChild variant="outline" className="mt-auto w-full">
                 <a href={s.url} target="_blank" rel="noopener noreferrer">

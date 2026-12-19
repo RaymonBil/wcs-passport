@@ -82,7 +82,7 @@ function calendar(name, events) {
     [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Levante West Coast Swing//WCS Passport//ES",
+      "PRODID:-//WCS Levante//WCS Passport//ES",
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       `X-WR-CALNAME:${escape(name)}`,
@@ -128,7 +128,7 @@ writeFileSync(
 const llms = [
   "# West Coast Swing Passport 2027",
   "",
-  "> Guía de festivales de West Coast Swing en España y Europa (calendario de enero a diciembre de 2027), editada por Levante West Coast Swing y la Asociación Cultural LOBAILAO. Fechas, sedes, organización, profesorado, tipo WSDC y precios cuando constan.",
+  "> Guía de festivales de West Coast Swing en España y Europa (calendario de enero a diciembre de 2027), editada por WCS Levante y la Asociación Cultural LOBAILAO. Fechas, sedes, organización, profesorado, tipo WSDC y precios cuando constan.",
   "",
   `- Datos completos en JSON: ${SITE_URL}/festivals.json`,
   `- Calendario de la temporada (iCalendar): ${SITE_URL}/calendario.ics`,

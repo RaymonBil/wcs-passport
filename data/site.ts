@@ -6,7 +6,7 @@ export const site = {
   name: "West Coast Swing Passport 2027",
   shortName: "WCS Passport",
   editor: "Raymon Bilbao",
-  community: "Levante West Coast Swing",
+  community: "WCS Levante",
   association: "Asociación Cultural LOBAILAO",
   donationUrl: null as string | null,
   /** Email público para sugerir correcciones de datos (opcional). */
@@ -14,7 +14,7 @@ export const site = {
   links: {
     web: "https://wcslevante.es",
     whatsapp: "https://chat.whatsapp.com/CEWS2XSNzgLJOCChcmEPNH",
-    instagram: "https://www.instagram.com/alicantewestcoastswing/",
+    instagram: "https://www.instagram.com/levantewestcoastswing/",
   },
   cities: ["Cartagena", "Murcia", "Alicante", "Torrevieja"],
   dataVerified: "2026-12-01",
