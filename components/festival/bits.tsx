@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Heart, Sparkles, Stamp, Trophy } from "lucide-react";
+import { CalendarCheck, Heart, Stamp, Trophy } from "lucide-react";
 import { type Festival, costSymbol, flagEmoji, posterGradient, wsdcLabel } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
 import { useLang } from "@/lib/i18n";
@@ -109,6 +109,7 @@ export function StatusBadges({ festival }: { festival: Festival }) {
   const { L } = useLang();
   const today = useToday();
   const past = festival.end < today;
+  const inCalendar = usePassport((s) => s.calendar.includes(festival.slug));
   return (
     <>
       {festival.cancelled && (
@@ -126,10 +127,10 @@ export function StatusBadges({ festival }: { festival: Festival }) {
           {L("Agotado", "Sold out")}
         </span>
       )}
-      {!festival.cancelled && (festival.beginner ?? 0) >= 4 && (
+      {!festival.cancelled && !past && inCalendar && (
         <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
-          <Sparkles className="h-3 w-3" />
-          {L("Para empezar", "Beginner-friendly")}
+          <CalendarCheck className="h-3 w-3" />
+          {L("Añadido a tu calendario", "Added to your calendar")}
         </span>
       )}
       {past && (

@@ -13,7 +13,6 @@ import {
   Lightbulb,
   MapPin,
   Plane,
-  Sparkles,
   Star,
   Train,
   UserRound,
@@ -157,13 +156,6 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <Fact icon={Star} label={L("Tipo", "Type")} value={<WsdcBadge festival={f} />} />
         <Fact icon={UserRound} label={L("Organiza", "Organiser")} value={f.organizer ?? L("No consta", "Not stated")} />
         {f.size && <Fact icon={Users} label={L("Tamaño", "Size")} value={sizeLabel[f.size][lang]} />}
-        {f.beginner !== undefined && (
-          <Fact
-            icon={Sparkles}
-            label={L("Para empezar", "For beginners")}
-            value={<span aria-label={`${f.beginner}/5`}>{"★".repeat(f.beginner)}<span className="text-slate-600">{"★".repeat(5 - f.beginner)}</span></span>}
-          />
-        )}
         {f.costLevel !== undefined && <Fact icon={Euro} label={L("Coste", "Cost")} value={costSymbol(f.costLevel)} />}
         <Fact
           icon={Navigation}

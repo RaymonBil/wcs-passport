@@ -23,6 +23,8 @@ interface PassportState {
   attended: Record<string, string>;
   checklist: Record<string, boolean>;
   budgets: Record<string, BudgetEntry>;
+  /** Festivales que el usuario envió a su calendario (solo indica que pulsó, no que lo guardara). */
+  calendar: string[];
   setLang: (lang: Lang) => void;
   setOrigin: (origin: OriginId) => void;
   setView: (view: ViewMode) => void;
@@ -31,6 +33,8 @@ interface PassportState {
   toggleCheck: (id: string) => void;
   resetChecklist: () => void;
   setBudget: (slug: string, entry: BudgetEntry) => void;
+  markCalendar: (slug: string) => void;
+  unmarkCalendar: (slug: string) => void;
 }
 
 /** localStorage puede no existir o lanzar (modo privado, previews): la app debe funcionar igual. */
@@ -64,6 +68,7 @@ export const usePassport = create<PassportState>()(
       attended: {},
       checklist: {},
       budgets: {},
+      calendar: [],
       setLang: (lang) => set({ lang }),
       setOrigin: (origin) => set({ origin }),
       setView: (view) => set({ view }),
@@ -81,6 +86,8 @@ export const usePassport = create<PassportState>()(
       toggleCheck: (id) => set((s) => ({ checklist: { ...s.checklist, [id]: !s.checklist[id] } })),
       resetChecklist: () => set({ checklist: {} }),
       setBudget: (slug, entry) => set((s) => ({ budgets: { ...s.budgets, [slug]: { ...s.budgets[slug], ...entry } } })),
+      markCalendar: (slug) => set((s) => (s.calendar.includes(slug) ? s : { calendar: [...s.calendar, slug] })),
+      unmarkCalendar: (slug) => set((s) => ({ calendar: s.calendar.filter((x) => x !== slug) })),
     }),
     {
       name: "wcs-passport",
@@ -93,7 +100,7 @@ export const usePassport = create<PassportState>()(
       storage: createJSONStorage(() => safeStorage),
       // Se rehidrata tras el montaje (ver <Hydrator />) para no romper el HTML estático.
       skipHydration: true,
-      partialize: ({ lang, origin, view, favorites, attended, checklist, budgets }) => ({
+      partialize: ({ lang, origin, view, favorites, attended, checklist, budgets, calendar }) => ({
         lang,
         origin,
         view,
@@ -101,6 +108,7 @@ export const usePassport = create<PassportState>()(
         attended,
         checklist,
         budgets,
+        calendar,
       }),
     }
   )

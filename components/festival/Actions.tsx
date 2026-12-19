@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import QRCode from "react-qr-code";
-import { CalendarPlus, Check, Copy, ExternalLink, Plane, QrCode, Share2, X } from "lucide-react";
+import { CalendarCheck, CalendarPlus, Check, Copy, ExternalLink, Plane, QrCode, Share2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { googleCalendarUrl, icsPath } from "@/lib/calendar";
 import type { Festival } from "@/lib/festivals";
@@ -26,6 +26,13 @@ export function flightsUrl(f: Festival, originId: string) {
 export function CalendarMenu({ festival }: { festival: Festival }) {
   const { L } = useLang();
   const [open, setOpen] = useState(false);
+  const added = usePassport((s) => s.calendar.includes(festival.slug));
+  const markCalendar = usePassport((s) => s.markCalendar);
+  const unmarkCalendar = usePassport((s) => s.unmarkCalendar);
+  const choose = () => {
+    markCalendar(festival.slug);
+    setOpen(false);
+  };
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -37,8 +44,8 @@ export function CalendarMenu({ festival }: { festival: Festival }) {
 
   return (
     <div ref={ref} className="relative">
-      <Button variant="outline" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="w-full">
-        <CalendarPlus /> {L("Al calendario", "Add to calendar")}
+      <Button variant="outline" onClick={() => setOpen((o) => !o)} aria-expanded={open} className={added ? "w-full border-emerald-400/50 text-emerald-300" : "w-full"}>
+        {added ? <CalendarCheck /> : <CalendarPlus />} {added ? L("En tu calendario", "In your calendar") : L("Al calendario", "Add to calendar")}
       </Button>
       <AnimatePresence>
         {open && (
@@ -53,17 +60,29 @@ export function CalendarMenu({ festival }: { festival: Festival }) {
               target="_blank"
               rel="noopener noreferrer"
               className="block rounded-xl px-3 py-2.5 text-sm hover:bg-white/10"
-              onClick={() => setOpen(false)}
+              onClick={choose}
             >
               Google Calendar
             </a>
-            <a href={icsPath(festival.slug)} download className="block rounded-xl px-3 py-2.5 text-sm hover:bg-white/10" onClick={() => setOpen(false)}>
+            <a href={icsPath(festival.slug)} download className="block rounded-xl px-3 py-2.5 text-sm hover:bg-white/10" onClick={choose}>
               {L("iPhone / Outlook / otro (.ics)", "iPhone / Outlook / other (.ics)")}
             </a>
             {festival.dateStatus === "tentative" && (
               <p className="px-3 pb-2 pt-1 text-xs text-amber-300">
                 {L("Fechas estimadas: se añadirá como «Por confirmar».", "Estimated dates: it will be added as 'TBC'.")}
               </p>
+            )}
+            {added && (
+              <button
+                type="button"
+                className="block w-full rounded-xl px-3 py-2.5 text-left text-xs text-slate-400 hover:bg-white/10"
+                onClick={() => {
+                  unmarkCalendar(festival.slug);
+                  setOpen(false);
+                }}
+              >
+                {L("Quitar la marca «En tu calendario»", "Remove the 'In your calendar' mark")}
+              </button>
             )}
           </motion.div>
         )}
