@@ -1,6 +1,6 @@
 # West Coast Swing Passport 2027
 
-> Guía de festivales de West Coast Swing en España y Europa (calendario de enero a diciembre de 2027), editada por Levante West Coast Swing y la Asociación Cultural LOBAILAO. Fechas, sedes, organización, profesorado, tipo WSDC y precios cuando constan.
+> Guía de festivales de West Coast Swing en España y Europa (calendario de enero a diciembre de 2027), editada por WCS Levante y la Asociación Cultural LOBAILAO. Fechas, sedes, organización, profesorado, tipo WSDC y precios cuando constan.
 
 - Datos completos en JSON: https://raymonbil.github.io/wcs-passport/festivals.json
 - Calendario de la temporada (iCalendar): https://raymonbil.github.io/wcs-passport/calendario.ics
