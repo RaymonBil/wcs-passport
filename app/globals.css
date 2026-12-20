@@ -3,42 +3,44 @@
 @tailwind utilities;
 
 @layer base {
-  /* Tema claro (por defecto): blanco cálido + morado y magenta de West Coast Swing Levante */
+  /* Identidad WCS Levante v1.0 (19 dic 2026). Paleta: tinta #130B20 · morado #32124F · violeta #6200DE · magenta #EB009B · blanco.
+     Tema claro (por defecto): blanco + tinta + violeta. */
   :root {
-    --background: 36 23% 96%; /* #F7F5F2 */
-    --foreground: 264 19% 9%; /* #16131C */
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 264 49% 8%; /* #130B20 */
     --card: 0 0% 100%;
-    --card-foreground: 264 19% 9%;
-    --primary: 268 72% 49%; /* #7724D8 */
+    --card-foreground: 264 49% 8%;
+    --primary: 266 100% 44%; /* #6200DE */
     --primary-foreground: 0 0% 100%;
-    --secondary: 328 100% 42%;
+    --secondary: 320 100% 46%; /* #EB009B */
     --secondary-foreground: 0 0% 100%;
-    --muted: 270 20% 93%;
-    --muted-foreground: 264 8% 35%;
-    --accent: 270 20% 93%;
-    --accent-foreground: 264 19% 9%;
-    --border: 270 16% 86%;
-    --input: 270 16% 86%;
-    --ring: 268 72% 49%;
+    --muted: 268 30% 95%;
+    --muted-foreground: 266 10% 35%;
+    --accent: 268 30% 95%;
+    --accent-foreground: 264 49% 8%;
+    --border: 268 20% 88%;
+    --input: 268 20% 88%;
+    --ring: 266 100% 44%;
     --radius: 1rem;
 
-    --page: #f7f5f2;
-    --c-white: 22 19 28;
-    --c-slate-100: 30 27 38;
-    --c-slate-200: 40 36 50;
-    --c-slate-300: 58 53 68;
-    --c-slate-400: 84 78 96;
-    --c-slate-500: 100 94 112;
-    --c-slate-600: 150 144 160;
-    --c-slate-700: 205 200 212;
-    --c-slate-800: 232 228 238;
+    --page: #ffffff;
+    --logo-bg: #faf9fa; /* fondo de 01_Claro.png */
+    --c-white: 19 11 32;
+    --c-slate-100: 30 22 44;
+    --c-slate-200: 42 32 58;
+    --c-slate-300: 60 50 76;
+    --c-slate-400: 86 76 102;
+    --c-slate-500: 100 92 114;
+    --c-slate-600: 150 142 162;
+    --c-slate-700: 205 199 214;
+    --c-slate-800: 232 228 240;
     --c-slate-900: 255 255 255;
-    --c-slate-950: 247 245 242;
-    --c-neon-cyan: 119 36 216;
-    --c-neon-magenta: 214 0 120;
-    --c-cyan-300: 99 24 190;
-    --c-cyan-400: 119 36 216;
-    --c-sky-300: 160 40 200;
+    --c-slate-950: 255 255 255;
+    --c-neon-cyan: 98 0 222;
+    --c-neon-magenta: 235 0 155;
+    --c-cyan-300: 82 0 190;
+    --c-cyan-400: 98 0 222;
+    --c-sky-300: 150 0 190;
     --c-amber-100: 120 70 0;
     --c-amber-300: 150 90 0;
     --c-amber-400: 217 119 6;
@@ -47,48 +49,49 @@
     --c-rose-100: 159 18 57;
     --c-rose-300: 190 18 60;
     --c-rose-400: 244 63 94;
-    --c-violet-300: 109 40 217;
-    --c-violet-400: 139 92 246;
-    --c-fuchsia-300: 180 0 110;
+    --c-violet-300: 98 0 222;
+    --c-violet-400: 120 40 230;
+    --c-fuchsia-300: 176 0 116;
     color-scheme: light;
   }
 
-  /* Tema oscuro (opcional) y zonas que siempre van en oscuro (portadas de color) */
+  /* Tema oscuro (opcional) y zonas que siempre van en oscuro (portadas de color): tinta + blanco, acentos magenta y violeta */
   .dark,
   .theme-dark {
-    --background: 229 84% 5%; /* slate-950 #020617 */
-    --foreground: 210 40% 98%;
-    --card: 222 47% 11%;
-    --card-foreground: 210 40% 98%;
-    --primary: 189 94% 43%; /* cyan #06B6D4 */
-    --primary-foreground: 229 84% 5%;
-    --secondary: 292 84% 61%; /* magenta #D946EF */
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 70%;
-    --accent: 217 33% 17%;
-    --accent-foreground: 210 40% 98%;
-    --border: 217 33% 20%;
-    --input: 217 33% 20%;
-    --ring: 189 94% 43%;
+    --background: 264 49% 8%; /* #130B20 */
+    --foreground: 0 0% 100%;
+    --card: 264 43% 13%; /* #1D1330 */
+    --card-foreground: 0 0% 100%;
+    --primary: 320 100% 46%; /* #EB009B */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 266 100% 44%; /* #6200DE */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 266 40% 18%;
+    --muted-foreground: 266 15% 78%;
+    --accent: 266 40% 18%;
+    --accent-foreground: 0 0% 100%;
+    --border: 266 35% 22%;
+    --input: 266 35% 22%;
+    --ring: 320 100% 46%;
 
-    --page: #020617;
+    --page: #130b20;
+    --logo-bg: #000000; /* fondo de 02_Negro.png */
     --c-white: 255 255 255;
-    --c-slate-100: 241 245 249;
-    --c-slate-200: 226 232 240;
-    --c-slate-300: 203 213 225;
-    --c-slate-400: 148 163 184;
-    --c-slate-500: 100 116 139;
-    --c-slate-600: 71 85 105;
-    --c-slate-700: 51 65 85;
-    --c-slate-800: 30 41 59;
-    --c-slate-900: 15 23 42;
-    --c-slate-950: 2 6 23;
-    --c-neon-cyan: 6 182 212;
-    --c-neon-magenta: 217 70 239;
-    --c-cyan-300: 103 232 249;
-    --c-cyan-400: 34 211 238;
-    --c-sky-300: 125 211 252;
+    --c-slate-100: 245 243 248;
+    --c-slate-200: 230 226 238;
+    --c-slate-300: 208 202 219;
+    --c-slate-400: 165 157 181;
+    --c-slate-500: 126 117 144;
+    --c-slate-600: 88 78 108;
+    --c-slate-700: 62 49 86;
+    --c-slate-800: 42 28 66;
+    --c-slate-900: 29 19 48;
+    --c-slate-950: 19 11 32;
+    --c-neon-cyan: 235 0 155;
+    --c-neon-magenta: 98 0 222;
+    --c-cyan-300: 255 120 205;
+    --c-cyan-400: 245 60 180;
+    --c-sky-300: 255 150 215;
     --c-amber-100: 254 243 199;
     --c-amber-300: 252 211 77;
     --c-amber-400: 251 191 36;
@@ -97,9 +100,9 @@
     --c-rose-100: 255 228 230;
     --c-rose-300: 253 164 175;
     --c-rose-400: 251 113 133;
-    --c-violet-300: 196 181 253;
-    --c-violet-400: 167 139 250;
-    --c-fuchsia-300: 240 171 252;
+    --c-violet-300: 196 170 255;
+    --c-violet-400: 170 130 255;
+    --c-fuchsia-300: 255 150 215;
     color-scheme: dark;
   }
   .theme-dark {
@@ -121,7 +124,7 @@
   }
 
   ::selection {
-    background: rgba(217, 70, 239, 0.35);
+    background: rgba(235, 0, 155, 0.3);
   }
 }
 
@@ -136,19 +139,19 @@
   }
   :root:not(.dark) .glass {
     background-color: #fff;
-    box-shadow: 0 1px 2px rgba(22, 19, 28, 0.04), 0 6px 20px rgba(22, 19, 28, 0.06);
+    box-shadow: 0 1px 2px rgba(19, 11, 32, 0.04), 0 6px 20px rgba(19, 11, 32, 0.06);
   }
 
   /* Fondo de la portada de inicio */
   .hero-bg {
-    background-image: radial-gradient(ellipse at 15% 20%, rgba(119, 36, 216, 0.16) 0%, transparent 55%),
-      radial-gradient(ellipse at 85% 70%, rgba(245, 0, 137, 0.12) 0%, transparent 55%),
-      linear-gradient(180deg, #f7f5f2 0%, #efe9f6 100%);
+    background-image: radial-gradient(ellipse at 15% 20%, rgba(98, 0, 222, 0.12) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 70%, rgba(235, 0, 155, 0.08) 0%, transparent 55%),
+      linear-gradient(180deg, #ffffff 0%, #f4effb 100%);
   }
   .dark .hero-bg {
-    background-image: radial-gradient(ellipse at 15% 20%, rgba(6, 182, 212, 0.35) 0%, transparent 55%),
-      radial-gradient(ellipse at 85% 70%, rgba(217, 70, 239, 0.35) 0%, transparent 55%),
-      linear-gradient(180deg, #020617 0%, #0b1026 100%);
+    background-image: radial-gradient(ellipse at 15% 20%, rgba(98, 0, 222, 0.35) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 70%, rgba(235, 0, 155, 0.22) 0%, transparent 55%),
+      linear-gradient(180deg, #130b20 0%, #1d1330 100%);
   }
 
   .section-kicker {
@@ -156,7 +159,7 @@
   }
 
   :root:not(.dark) .noise {
-    background-image: radial-gradient(rgba(22, 19, 28, 0.035) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(19, 11, 32, 0.035) 1px, transparent 1px);
   }
   :root:not(.dark) .theme-dark .glass {
     background-color: rgba(255, 255, 255, 0.04);
@@ -187,11 +190,11 @@
 
 /* Mapa: teselas de OpenStreetMap (invertidas en modo oscuro) y popups con la estética de la app */
 .wcs-map .leaflet-container {
-  background: #e9e5ef;
-  font-family: var(--font-inter), system-ui, sans-serif;
+  background: #ece7f3;
+  font-family: var(--font-grotesk), system-ui, sans-serif;
 }
 .dark .wcs-map .leaflet-container {
-  background: #0b1026;
+  background: #1d1330;
 }
 .dark .wcs-map .leaflet-tile-pane {
   filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9) saturate(0.6);
@@ -217,3 +220,10 @@
   color: hsl(var(--card-foreground));
   border-color: hsl(var(--border));
 }
+
+/* Logo WCS Levante v1.0: PNG original completo sobre una zona de su mismo fondo (nunca recortado ni recoloreado) */
+.logo-wcs { background: var(--logo-bg); display: flex; justify-content: center; }
+.logo-wcs img { display: block; width: 240px; height: 160px; }
+.logo-wcs .logo-oscuro { display: none; }
+.dark .logo-wcs .logo-claro { display: none; }
+.dark .logo-wcs .logo-oscuro { display: block; }

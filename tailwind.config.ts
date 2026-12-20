@@ -10,8 +10,8 @@ const config: Config = {
     container: { center: true, padding: "1rem", screens: { "2xl": "1200px" } },
     extend: {
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-montserrat)", "var(--font-inter)", "sans-serif"],
+        sans: ["var(--font-grotesk)", "system-ui", "sans-serif"],
+        display: ["var(--font-grotesk)", "system-ui", "sans-serif"],
       },
       colors: {
         // Colores con tema: claro por defecto, oscuro con la clase .dark (o .theme-dark en una zona)

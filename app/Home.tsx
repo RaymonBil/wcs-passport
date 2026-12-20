@@ -10,6 +10,7 @@ import { Countdown } from "@/components/festival/Countdown";
 import { Poster } from "@/components/festival/bits";
 import { useInstall } from "@/components/shell/InstallPrompt";
 import { Button } from "@/components/ui/button";
+import { withBase } from "@/lib/base-path";
 import { activeFestivals, festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
 import { useLang } from "@/lib/i18n";
@@ -74,7 +75,7 @@ export function Home() {
             {L("El calendario de West Coast Swing de España y Europa, de enero a diciembre de 2027.", "The West Coast Swing calendar for Spain and Europe, January to December 2027.")}
           </p>
           <p className="mx-auto mt-5 inline-flex flex-wrap justify-center gap-x-2 rounded-full border border-white/15 bg-white/5 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-slate-200 backdrop-blur sm:text-xs">
-            <span>Edición Especial Levante West Coast Swing</span>
+            <span>Edición Especial WCS Levante</span>
             <span className="text-neon-magenta">|</span>
             <span>LOBAILAO</span>
           </p>
@@ -209,7 +210,13 @@ export function Home() {
           <p className="font-display text-sm font-black uppercase tracking-widest text-slate-300">
             <span className="text-neon-gradient">WCS Passport</span> 2027
           </p>
-          <p className="mt-2">Levante West Coast Swing · Asociación Cultural LOBAILAO</p>
+          <div className="logo-wcs mx-auto mt-4 w-fit">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="logo-claro" src={withBase("/brand/wcs-levante-claro.png")} alt="WCS Levante" width={240} height={160} />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="logo-oscuro" src={withBase("/brand/wcs-levante-negro.png")} alt="WCS Levante" width={240} height={160} />
+          </div>
+          <p className="mt-2">WCS Levante · Asociación Cultural LOBAILAO</p>
           <p className="mt-1">
             <Link href="/comunidad/" className="underline hover:text-slate-300">
               {L("Comunidad y créditos", "Community & credits")}

@@ -39,7 +39,7 @@ export default function FestivalMap({ festivals, height = 520 }: { festivals: Fe
               pathOptions={{
                 color: "#ffffff",
                 weight: 1.5,
-                fillColor: fav ? "#D946EF" : f.region === "espana" ? "#f59e0b" : "#06B6D4",
+                fillColor: fav ? "#EB009B" : f.region === "espana" ? "#f59e0b" : "#6200DE",
                 fillOpacity: 0.9,
               }}
             >
