@@ -1,28 +1,31 @@
 "use client";
 
-import { Calculator, Info } from "lucide-react";
+import { Calculator, Info, Plus, Trash2 } from "lucide-react";
 import { type Festival, nights } from "@/lib/festivals";
 import { formatEUR } from "@/lib/format";
 import { distanceKm, origins, travelEstimateEUR } from "@/lib/geo";
 import { useLang } from "@/lib/i18n";
-import { type BudgetEntry, usePassport } from "@/lib/store";
+import { type BudgetEntry, type BudgetExtra, usePassport } from "@/lib/store";
 
-const HOTEL_BY_COST = [0, 60, 90, 130];
-const FOOD_BY_COST = [0, 25, 35, 50];
+/** Valores iniciales iguales para todos los festivales (sin valoraciones propias de coste); el usuario los cambia. */
+const HOTEL_PER_NIGHT = 90;
+const FOOD_PER_DAY = 35;
 
 /** Valores por defecto orientativos; el usuario los ajusta y se guardan en su dispositivo. */
 export function budgetDefaults(f: Festival, originCoords: readonly [number, number]): Required<BudgetEntry> {
   return {
     pass: f.priceRefEUR ?? 0,
     travel: travelEstimateEUR(distanceKm(originCoords, f.coords)),
-    hotelPerNight: HOTEL_BY_COST[f.costLevel ?? 0] ?? 90,
-    foodPerDay: FOOD_BY_COST[f.costLevel ?? 0] ?? 35,
+    hotelPerNight: HOTEL_PER_NIGHT,
+    foodPerDay: FOOD_PER_DAY,
+    extras: [],
   };
 }
 
 export function budgetTotal(f: Festival, b: Required<BudgetEntry>) {
   const n = nights(f);
-  return b.pass + b.travel + b.hotelPerNight * n + b.foodPerDay * (n + 1);
+  const extras = b.extras.reduce((sum, x) => sum + (Number.isFinite(x.amount) ? x.amount : 0), 0);
+  return b.pass + b.travel + b.hotelPerNight * n + b.foodPerDay * (n + 1) + extras;
 }
 
 /** Valores efectivos: los guardados por el usuario sobre los valores por defecto. */
@@ -47,7 +50,13 @@ export function BudgetCalculator({ festival }: { festival: Festival }) {
   const { values, total } = useBudget(festival);
   const n = nights(festival);
 
-  const fields: { key: keyof BudgetEntry; label: string; hint: string }[] = [
+  const extras = values.extras;
+  const saveExtras = (next: BudgetExtra[]) => setBudget(festival.slug, { extras: next });
+  const addExtra = () => saveExtras([...extras, { id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, label: "", amount: 0 }]);
+  const updateExtra = (id: string, patch: Partial<BudgetExtra>) => saveExtras(extras.map((x) => (x.id === id ? { ...x, ...patch } : x)));
+  const removeExtra = (id: string) => saveExtras(extras.filter((x) => x.id !== id));
+
+  const fields: { key: Exclude<keyof BudgetEntry, "extras">; label: string; hint: string }[] = [
     {
       key: "pass",
       label: L("Pase (Full Pass)", "Pass (Full Pass)"),
@@ -81,6 +90,52 @@ export function BudgetCalculator({ festival }: { festival: Festival }) {
             <span className="mt-1 block text-xs text-slate-500">{f.hint}</span>
           </label>
         ))}
+      </div>
+      <div className="mt-4 space-y-2">
+        <p className="text-sm font-medium text-slate-200">{L("Otros gastos", "Other expenses")}</p>
+        {extras.length === 0 && (
+          <p className="text-xs text-slate-500">{L("Cena de gala, taxis, ropa, clases privadas… Añade los que quieras.", "Gala dinner, taxis, outfits, private lessons… Add as many as you like.")}</p>
+        )}
+        {extras.map((x, i) => (
+          <div key={x.id} className="flex items-center gap-2">
+            <input
+              type="text"
+              value={x.label}
+              onChange={(e) => updateExtra(x.id, { label: e.target.value })}
+              placeholder={L(`Gasto ${i + 1}`, `Expense ${i + 1}`)}
+              aria-label={L(`Concepto del gasto ${i + 1}`, `Expense ${i + 1} description`)}
+              className="min-w-0 flex-1 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-base outline-none focus:border-neon-cyan"
+            />
+            <div className="flex w-28 shrink-0 items-center rounded-xl border border-white/15 bg-white/5 focus-within:border-neon-cyan">
+              <input
+                type="number"
+                inputMode="decimal"
+                min={0}
+                value={x.amount || ""}
+                placeholder="0"
+                onChange={(e) => updateExtra(x.id, { amount: e.target.value === "" ? 0 : Math.max(0, Number(e.target.value)) })}
+                aria-label={L(`Importe del gasto ${i + 1}`, `Expense ${i + 1} amount`)}
+                className="w-full min-w-0 bg-transparent px-3 py-2.5 text-base tabular-nums outline-none"
+              />
+              <span className="pr-3 text-slate-400">€</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => removeExtra(x.id)}
+              aria-label={L(`Borrar gasto ${i + 1}`, `Delete expense ${i + 1}`)}
+              className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-white/15 text-slate-400 hover:border-rose-400/60 hover:text-rose-300"
+            >
+              <Trash2 className="h-4 w-4" />
+            </button>
+          </div>
+        ))}
+        <button
+          type="button"
+          onClick={addExtra}
+          className="inline-flex items-center gap-1.5 rounded-xl border border-dashed border-white/25 px-3 py-2 text-sm font-semibold text-neon-cyan hover:border-neon-cyan"
+        >
+          <Plus className="h-4 w-4" /> {L("Añadir gasto", "Add expense")}
+        </button>
       </div>
       <div className="mt-5 flex items-end justify-between gap-4 rounded-2xl bg-gradient-to-r from-neon-cyan/15 to-neon-magenta/15 p-4">
         <span className="text-sm text-slate-300">{L("Total estimado por persona", "Estimated total per person")}</span>

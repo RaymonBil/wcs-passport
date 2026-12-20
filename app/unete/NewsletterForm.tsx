@@ -22,9 +22,9 @@ const PROFILES = [
 
 type Status = "idle" | "sending" | "done" | "error";
 
-/** Formulario de suscripción que envía directamente al formulario de Acumbamail configurado en data/site.ts. */
+/** Formulario de suscripción: envía al webhook de Make configurado en data/site.ts (alta en Acumbamail + bienvenida). */
 export function NewsletterForm() {
-  const { L } = useLang();
+  const { lang, L } = useLang();
   const cfg = site.newsletter;
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
@@ -59,35 +59,25 @@ export function NewsletterForm() {
       return;
     }
     setStatus("sending");
-    const f = cfg.fields;
-    const data: Record<string, string> = {
-      [f.email]: email.trim(),
-      [f.name]: name.trim(),
-      [f.country]: finalCountry,
-      [f.postalCode]: inSpain ? cp.trim() : "",
-      [f.province]: place?.province ?? "",
-      [f.region]: inSpain ? (place?.region ?? "") : "Fuera de España",
-      [f.profile]: profile,
-      [f.thirdParty]: thirdParty ? "Sí" : "No",
-      [f.source]: cfg.sourceValue,
-      signup_form_id: String(cfg.formId ?? ""),
-      signup_url: window.location.href,
-      ok_redirect: "",
-    };
-    for (const h of cfg.honeypots) data[h] = "";
-    delete data[""]; // campos sin configurar
-    const body = new URLSearchParams(data);
+    const body = new URLSearchParams({
+      key: cfg.key,
+      email: email.trim(),
+      nombre: name.trim(),
+      pais: finalCountry,
+      cp: inSpain ? cp.trim() : "",
+      provincia: place?.province ?? "",
+      comunidad: inSpain ? (place?.region ?? "") : "Fuera de España",
+      perfil: profile,
+      terceros: thirdParty ? "Sí" : "No",
+      consentimiento: "Sí",
+      idioma: lang,
+      url: window.location.href,
+    });
     try {
       const res = await fetch(cfg.endpoint, { method: "POST", body });
       setStatus(res.ok ? "done" : "error");
     } catch {
-      // Si el navegador no puede leer la respuesta (CORS), el envío igualmente llega a Acumbamail.
-      try {
-        await fetch(cfg.endpoint, { method: "POST", body, mode: "no-cors" });
-        setStatus("done");
-      } catch {
-        setStatus("error");
-      }
+      setStatus("error");
     }
   }
 
@@ -99,11 +89,11 @@ export function NewsletterForm() {
       {status === "done" ? (
         <motion.div key="ok" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="glass rounded-3xl p-6 text-center sm:p-8" role="status">
           <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-400" />
-          <h3 className="mt-3 font-display text-2xl font-black">{L("¡Casi está!", "Almost there!")}</h3>
+          <h3 className="mt-3 font-display text-2xl font-black">{L("¡Ya eres parte!", "You're in!")}</h3>
           <p className="mt-2 text-slate-300">
             {L(
-              "Te hemos enviado un correo para confirmar la suscripción. Si no lo ves en unos minutos, mira en promociones o spam.",
-              "We've sent you an email to confirm your subscription. If you can't see it in a few minutes, check promotions or spam."
+              "Te acabamos de enviar un correo de bienvenida con tu regalo. Si no lo ves en unos minutos, mira en promociones o spam.",
+              "We've just sent you a welcome email with your gift. If you can't see it in a few minutes, check promotions or spam."
             )}
           </p>
           <Button asChild className="mt-5">

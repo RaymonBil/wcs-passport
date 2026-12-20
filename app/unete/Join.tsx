@@ -42,17 +42,17 @@ export function Join() {
 
   const features: { icon: LucideIcon; es: [string, string]; en: [string, string] }[] = [
     { icon: Compass, es: [`${count} festivales con ficha clara`, "Fechas, sede, precios, organización, profesorado y fuentes, todo en el mismo sitio."], en: [`${count} festivals, clearly laid out`, "Dates, venue, prices, organisers, teachers and sources in one place."] },
-    { icon: Search, es: ["Buscador y filtros", "Por país, mes, tipo WSDC, precio o «para empezar». Tolera las erratas."], en: ["Search and filters", "By country, month, WSDC type, price or 'beginner-friendly'. Typo-proof."] },
+    { icon: Search, es: ["Buscador y filtros", "Por nombre, ciudad, país, mes o tipo WSDC. Tolera las erratas."], en: ["Search and filters", "By name, city, country, month or WSDC type. Typo-proof."] },
     { icon: MapIcon, es: ["Mapa de Europa", "Mira qué tienes cerca y a cuántos kilómetros de casa."], en: ["Map of Europe", "See what's near you and how far from home."] },
     { icon: CalendarCheck2, es: ["Agenda que se actualiza sola", "Suscríbete una vez y la temporada entera aparece en tu calendario."], en: ["A calendar that updates itself", "Subscribe once and the whole season shows up in your calendar."] },
     { icon: Stamp, es: ["Tu pasaporte westie", "Favoritos, sellos de los festivales a los que vas y estadísticas de tu temporada."], en: ["Your westie passport", "Favourites, stamps for the festivals you attend and season stats."] },
-    { icon: Wallet, es: ["Presupuesto de cada viaje", "Pase, transporte, alojamiento y comida, con el total de tu temporada."], en: ["Budget for every trip", "Pass, travel, accommodation and food, with your season total."] },
+    { icon: Wallet, es: ["Presupuesto de cada viaje", "Pase, transporte, alojamiento, comida y los gastos que quieras añadir, con el total de tu temporada."], en: ["Budget for every trip", "Pass, travel, accommodation, food and any expenses you add, with your season total."] },
     { icon: BookOpen, es: ["Guía para empezar a competir", "Qué es la WSDC, cómo funcionan los puntos y cómo preparar tu primer Jack & Jill."], en: ["A guide to start competing", "What the WSDC is, how points work and how to prepare your first Jack & Jill."] },
     { icon: WifiOff, es: ["Se instala y funciona sin conexión", "En el móvil o el PC, como una app. También en el avión."], en: ["Installs and works offline", "On your phone or computer, like an app. Even on the plane."] },
   ];
 
   const audiences: { icon: LucideIcon; es: [string, string]; en: [string, string] }[] = [
-    { icon: Sparkles, es: ["Si acabas de empezar", "Descubre qué festivales hay, cuáles son amables para debutar y cuánto cuesta ir."], en: ["If you've just started", "Find out what festivals exist, which are friendly for a first one and what it costs."] },
+    { icon: Sparkles, es: ["Si acabas de empezar", "Descubre qué festivales hay, cuándo son y cuánto te costaría ir."], en: ["If you've just started", "Find out what festivals exist, when they are and what it would cost you to go."] },
     { icon: Users, es: ["Si bailas o compites", "Planifica la temporada, compara precios y no se te pase ningún early bird."], en: ["If you dance or compete", "Plan your season, compare prices and never miss an early bird."] },
     { icon: GraduationCap, es: ["Si das clases", "Una ficha clara y sencilla de cada festival para recomendar a tus alumnos."], en: ["If you teach", "A clear, simple page for every festival to recommend to your students."] },
   ];
@@ -68,7 +68,7 @@ export function Join() {
         />
         <div className="mx-auto max-w-3xl text-center">
           <p className="mx-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-slate-200">
-            <Gift className="h-4 w-4 text-neon-magenta" /> {L("Gratis · Nuestro regalo a la comunidad", "Free · Our gift to the community")}
+            <Gift className="h-4 w-4 text-neon-magenta" /> {L("🎄 Nuestro regalo de Navidad · Gratis", "🎄 Our Christmas gift · Free")}
           </p>
           <h1 className="mt-5 font-display text-4xl font-black leading-[1.05] sm:text-6xl">
             {L("Tu pasaporte al ", "Your passport to ")}
@@ -77,8 +77,8 @@ export function Join() {
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-lg text-slate-300">
             {L(
-              `Lo hicimos pensando en el Levante y hemos decidido abrirlo a toda la comunidad westie, de aquí y de fuera. ${count} festivales de ${countries} países, gratis y sin registrarte.`,
-              `We built it for the Levante community and decided to open it to every westie, here and abroad. ${count} festivals in ${countries} countries, free and with no sign-up.`
+              `Lo hicimos pensando en el Levante y, por Navidad, se lo regalamos a toda la comunidad westie, de aquí y de fuera. ${count} festivales de ${countries} países, gratis y sin registrarte.`,
+              `We built it for the Levante community and, this Christmas, we're giving it to every westie, here and abroad. ${count} festivals in ${countries} countries, free and with no sign-up.`
             )}
           </p>
           <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">

@@ -43,14 +43,15 @@ export default function PrivacyPage() {
 
       <h2 className={h2}>Base legal</h2>
       <p className="mt-2">
-        Tu consentimiento, que das al marcar las casillas del formulario y confirmar la suscripción en el correo que te enviamos. Puedes retirarlo cuando
+        Tu consentimiento, que das al marcar las casillas del formulario. Puedes retirarlo cuando
         quieras sin que afecte a lo enviado antes.
       </p>
 
       <h2 className={h2}>Quién más los trata</h2>
       <p className="mt-2">
-        Usamos Acumbamail (Acumbamail S.L., España) para gestionar la lista y enviar los correos, como encargado del tratamiento. Los datos se alojan en
-        la Unión Europea. No vendemos ni cedemos tus datos a terceros.
+        Usamos Acumbamail (Acumbamail S.L., España) para gestionar la lista y enviar la newsletter, y Make (make.com) para recibir el formulario y
+        enviarte el correo de bienvenida. Los dos actúan como encargados del tratamiento y alojan los datos en la Unión Europea. No vendemos ni cedemos tus
+        datos a terceros.
       </p>
 
       <h2 className={h2}>Cuánto tiempo los guardamos</h2>
@@ -62,7 +63,7 @@ export default function PrivacyPage() {
         <a className="text-neon-cyan underline" href={`mailto:${legal.email}`}>
           {legal.email}
         </a>
-        . Para darte de baja basta con el enlace que aparece al final de cada correo. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la
+        . Para darte de baja basta con el enlace que aparece al final de cada newsletter o con responder «BAJA» a cualquier correo nuestro. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la
         Agencia Española de Protección de Datos (aepd.es).
       </p>
     </article>

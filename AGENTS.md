@@ -32,8 +32,9 @@ Hay herramientas de línea de comandos en `herramientas/` para validar los datos
 | Guías de ciudad | `data/cities.json` (cada festival apunta con `cityId`) |
 | Tipos y helpers de datos | `lib/festivals.ts` |
 | Configuración (enlaces, donaciones) | `data/site.ts` |
-| Páginas | `app/` (inicio, `agenda`, `explorar`, `festival/[slug]`, `pasaporte`, `guia`, `comunidad`) |
+| Páginas | `app/` (inicio, `agenda`, `explorar`, `festival/[slug]`, `pasaporte`, `guia`, `comunidad`, `unete` (captación de newsletter), `privacidad`) |
 | Componentes | `components/shell` (navegación, PWA), `components/festival`, `components/ui` (shadcn) |
+| Newsletter | `data/site.ts` → `newsletter`: el formulario de `/unete` envía a un webhook de Make (escenario «WCSL \| Passport · Alta en la newsletter»), que da de alta en Acumbamail y manda la bienvenida |
 | Service worker | `public/sw.js` |
 | Despliegue | `.github/workflows/deploy.yml`: cada push a `main` publica en la rama `gh-pages` |
 

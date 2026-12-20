@@ -20,27 +20,13 @@ export const site = {
     email: "info@wcslevante.es",
   },
   /**
-   * Formulario de Acumbamail de la lista «LWCS | Lista maestra · Comunidad» (id 1202529).
-   * endpoint: URL «newform/js/subscribe/...» del formulario; fields: nombre interno de cada campo en ese formulario.
-   * Mientras endpoint sea null, la landing muestra el formulario pero no lo envía.
+   * Alta en la newsletter: el formulario de /unete envía a un webhook de Make (escenario 10373955,
+   * «WCSL | Passport · Alta en la newsletter»), que da de alta en Acumbamail (lista maestra 1202529,
+   * Fuente=passport) y manda el correo de bienvenida. Si endpoint es null, el formulario no envía nada.
    */
   newsletter: {
-    endpoint: null as string | null,
-    formId: null as number | null,
-    fields: {
-      email: "email_1",
-      name: "",
-      country: "",
-      postalCode: "",
-      province: "",
-      region: "",
-      profile: "",
-      thirdParty: "",
-      source: "",
-    },
-    /** Campos trampa anti-bots del formulario (deben ir vacíos). */
-    honeypots: [] as string[],
-    sourceValue: "passport",
+    endpoint: "https://hook.eu2.make.com/26yo4adn8a5jg89278hepdshbev6wgrq" as string | null,
+    key: "wcs-passport-2027",
   },
   links: {
     web: "https://wcslevante.es",

@@ -15,9 +15,9 @@ export function NewsletterCta() {
         <Mail className="h-6 w-6" />
       </span>
       <div className="flex-1">
-        <p className="font-display text-lg font-bold">{L("Recibe las novedades del Passport", "Get Passport updates")}</p>
+        <p className="font-display text-lg font-bold">{L("🎄 El Passport es nuestro regalo de Navidad", "🎄 The Passport is our Christmas gift")}</p>
         <p className="text-sm text-slate-400">
-          {L("Contenido sobre West y cada función nueva que añadamos. Gratis, sin spam.", "West content and every new feature we add. Free, no spam.")}
+          {L("Apúntate a la newsletter y te contamos cada función nueva, con contenido útil para tu West. Gratis, sin spam.", "Join the newsletter for every new feature and useful West content. Free, no spam.")}
         </p>
       </div>
       <Button asChild>

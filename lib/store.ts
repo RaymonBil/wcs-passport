@@ -12,6 +12,14 @@ export interface BudgetEntry {
   travel?: number;
   hotelPerNight?: number;
   foodPerDay?: number;
+  /** Gastos que añade el usuario (cena de gala, taxi, ropa…), tantos como quiera. */
+  extras?: BudgetExtra[];
+}
+
+export interface BudgetExtra {
+  id: string;
+  label: string;
+  amount: number;
 }
 
 interface PassportState {
