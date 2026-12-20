@@ -55,6 +55,12 @@ export function NewsletterForm() {
   }, [activate, router]);
 
   useEffect(() => {
+    if (state === "opening" || state === "invalid" || state === "sent") {
+      document.getElementById("suscribete")?.scrollIntoView({ behavior: "instant", block: "center" });
+    }
+  }, [state]);
+
+  useEffect(() => {
     if (!lastEmail) return;
     const id = setTimeout(() => setLastEmail(""), 300000);
     return () => clearTimeout(id);
@@ -105,7 +111,7 @@ export function NewsletterForm() {
       <input className={field} inputMode="numeric" autoComplete="postal-code" placeholder="03001" required maxLength={5} pattern="(0[1-9]|[1-4][0-9]|5[0-2])[0-9]{3}" title={L("Cinco cifras, del 01 al 52 al inicio","Five digits starting with 01 to 52")} value={cp} onChange={e=>setCp(e.target.value)}/>
     </label>}
     <label className="flex items-center gap-2"><input className="h-5 w-5 accent-[#6200de]" type="checkbox" checked={foreign} onChange={e=>setForeign(e.target.checked)}/>{L("Vivo fuera de España","I live outside Spain")}</label>
-    <p className="text-slate-300">{L("Recibe el Passport y la newsletter mensual de WCS Levante con inscripciones, precios early bird, profes y próximas citas. Puedes darte de baja cuando quieras.","Get your Passport and a monthly email from WCS Levante with registration dates, early bird prices, teachers and upcoming festivals. Unsubscribe anytime.")}</p>
+    <p className="text-slate-300">{L("Recibirás un resumen mensual de festivales. Puedes darte de baja cuando quieras.","You’ll get a monthly festival digest. Unsubscribe anytime.")}</p>
     <label className="flex items-center gap-2"><input className="h-5 w-5 accent-[#6200de]" type="checkbox" required name="privacidad"/><span>{L("Acepto la ","I accept the ")}<a className="font-bold underline" target="_blank" rel="noopener" href={withBase("/privacidad/")}>{L("política de privacidad","privacy policy")}</a></span></label>
     <button className={action} disabled={state==="sending" || cooldown}>{state==="sending" ? <LoaderCircle aria-label="…" className="animate-spin"/> : <>{L("Suscribirme y recibir mi Passport","Subscribe and get my Passport")} <ArrowRight size={18}/></>}</button>
     {cooldown && <p role="status">{L("Espera cinco minutos para solicitar otro enlace al mismo correo.","Wait five minutes before requesting a link at the same address.")}</p>}
