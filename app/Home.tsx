@@ -119,6 +119,9 @@ export function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl space-y-12 px-4">
+        {/* Regalo de Navidad: captación de la newsletter */}
+        <NewsletterCta />
+
         {/* Próximo festival */}
         {nextConfirmed && (
           <section aria-labelledby="next-title">
@@ -196,7 +199,6 @@ export function Home() {
           ))}
         </section>
 
-        <NewsletterCta />
 
         {canInstall && (
           <section className="glass flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
