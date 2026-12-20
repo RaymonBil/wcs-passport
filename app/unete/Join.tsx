@@ -1,223 +1,80 @@
 "use client";
 
-import Link from "next/link";
-import { motion } from "framer-motion";
-import {
-  BookOpen,
-  CalendarCheck2,
-  Compass,
-  Download,
-  Gift,
-  Globe2,
-  GraduationCap,
-  Map as MapIcon,
-  Megaphone,
-  Search,
-  Sparkles,
-  Stamp,
-  Users,
-  Wallet,
-  WifiOff,
-  type LucideIcon,
-} from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { site } from "@/data/site";
-import { activeFestivals } from "@/lib/festivals";
+import { useEffect, useState } from "react";
+import { CalendarDays, MapPin, Wallet, Gift, Stamp } from "lucide-react";
 import { useLang } from "@/lib/i18n";
+import { usePassport } from "@/lib/store";
+import { activeFestivals } from "@/lib/festivals";
+import { withBase } from "@/lib/base-path";
+import { ThemeToggle } from "@/components/shell/ThemeToggle";
 import { NewsletterForm } from "./NewsletterForm";
 
 const count = activeFestivals.length;
-const countries = new Set(activeFestivals.map((f) => f.country)).size;
-
-function Reveal({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
-  return (
-    <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay }}>
-      {children}
-    </motion.div>
-  );
-}
+const countries = new Set(activeFestivals.map(f => f.country)).size;
 
 export function Join() {
-  const { L } = useLang();
-
-  const features: { icon: LucideIcon; es: [string, string]; en: [string, string] }[] = [
-    { icon: Compass, es: [`${count} festivales con ficha clara`, "Fechas, sede, precios, organización, profesorado y fuentes, todo en el mismo sitio."], en: [`${count} festivals, clearly laid out`, "Dates, venue, prices, organisers, teachers and sources in one place."] },
-    { icon: Search, es: ["Buscador y filtros", "Por nombre, ciudad, país, mes o tipo WSDC. Tolera las erratas."], en: ["Search and filters", "By name, city, country, month or WSDC type. Typo-proof."] },
-    { icon: MapIcon, es: ["Mapa de Europa", "Mira qué tienes cerca y a cuántos kilómetros de casa."], en: ["Map of Europe", "See what's near you and how far from home."] },
-    { icon: CalendarCheck2, es: ["Agenda que se actualiza sola", "Suscríbete una vez y la temporada entera aparece en tu calendario."], en: ["A calendar that updates itself", "Subscribe once and the whole season shows up in your calendar."] },
-    { icon: Stamp, es: ["Tu pasaporte westie", "Favoritos, sellos de los festivales a los que vas y estadísticas de tu temporada."], en: ["Your westie passport", "Favourites, stamps for the festivals you attend and season stats."] },
-    { icon: Wallet, es: ["Presupuesto de cada viaje", "Pase, transporte, alojamiento, comida y los gastos que quieras añadir, con el total de tu temporada."], en: ["Budget for every trip", "Pass, travel, accommodation, food and any expenses you add, with your season total."] },
-    { icon: BookOpen, es: ["Guía para empezar a competir", "Qué es la WSDC, cómo funcionan los puntos y cómo preparar tu primer Jack & Jill."], en: ["A guide to start competing", "What the WSDC is, how points work and how to prepare your first Jack & Jill."] },
-    { icon: WifiOff, es: ["Se instala y funciona sin conexión", "En el móvil o el PC, como una app. También en el avión."], en: ["Installs and works offline", "On your phone or computer, like an app. Even on the plane."] },
-  ];
-
-  const audiences: { icon: LucideIcon; es: [string, string]; en: [string, string] }[] = [
-    { icon: Sparkles, es: ["Si acabas de empezar", "Descubre qué festivales hay, cuándo son y cuánto te costaría ir."], en: ["If you've just started", "Find out what festivals exist, when they are and what it would cost you to go."] },
-    { icon: Users, es: ["Si bailas o compites", "Planifica la temporada, compara precios y no se te pase ningún early bird."], en: ["If you dance or compete", "Plan your season, compare prices and never miss an early bird."] },
-    { icon: GraduationCap, es: ["Si das clases", "Una ficha clara y sencilla de cada festival para recomendar a tus alumnos."], en: ["If you teach", "A clear, simple page for every festival to recommend to your students."] },
-  ];
-
-  return (
-    <div className="pb-6">
-      {/* Cabecera */}
-      <section className="relative isolate overflow-hidden px-4 pb-12 pt-12 sm:pt-16">
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10"
-          style={{ backgroundImage: "radial-gradient(ellipse at 15% 15%, rgba(6,182,212,0.25) 0%, transparent 55%), radial-gradient(ellipse at 85% 75%, rgba(217,70,239,0.25) 0%, transparent 55%)" }}
-        />
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="mx-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-slate-200">
-            <Gift className="h-4 w-4 text-neon-magenta" /> {L("🎄 Nuestro regalo de Navidad · Gratis", "🎄 Our Christmas gift · Free")}
-          </p>
-          <h1 className="mt-5 font-display text-4xl font-black leading-[1.05] sm:text-6xl">
-            {L("Tu pasaporte al ", "Your passport to ")}
-            <span className="text-neon-gradient">West Coast Swing</span>
-            {L(" en Europa", " in Europe")}
-          </h1>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-slate-300">
-            {L(
-              `Lo hicimos pensando en el Levante y, por Navidad, se lo regalamos a toda la comunidad westie, de aquí y de fuera. ${count} festivales de ${countries} países, gratis y sin registrarte.`,
-              `We built it for the Levante community and, this Christmas, we're giving it to every westie, here and abroad. ${count} festivals in ${countries} countries, free and with no sign-up.`
-            )}
-          </p>
-          <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
-            <Button asChild size="lg">
-              <a href="#suscribete">{L("Quiero las novedades", "Keep me posted")}</a>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <Link href="/">{L("Abrir la app", "Open the app")}</Link>
-            </Button>
-          </div>
-        </div>
+  const { lang, L } = useLang();
+  const setLang = usePassport(s => s.setLang);
+  const [christmas,setChristmas] = useState(false);
+  useEffect(() => {
+    const day = new Date().toISOString().slice(0,10);
+    setChristmas(day >= "2026-12-19" && day <= "2027-01-06");
+  }, []);
+  const benefits = [
+    [MapPin, L("Elige dónde bailar","Pick a destination"), L("Busca por ciudad, mes o país y comprueba qué fechas están confirmadas.","Search by city, month or country and check which dates are confirmed.")],
+    [CalendarDays, L("Guarda el fin de semana","Save the weekend"), L("Marca favoritos y añade la cita a tu calendario. Consulta las fichas también sin conexión.","Save favourites and add dates to your calendar. Read festival profiles offline too.")],
+    [Wallet, L("Haz cuentas antes de reservar","Budget before booking"), L("Suma el pase, el viaje, la habitación y tus propios gastos. Compara el total de la temporada.","Add your pass, travel, room and personal expenses. See your season total.")],
+  ] as const;
+  return <div className="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
+    <header className="flex items-center gap-3 border-b py-4">
+      <Stamp size={22} className="text-cyan-300"/>
+      <span className="mr-auto text-sm font-bold tracking-wider">PASSPORT 2027</span>
+      <ThemeToggle/>
+      <button className="rounded-full border px-3 py-1 text-sm font-bold" onClick={()=>setLang(lang==="es"?"en":"es")}>{lang==="es"?"EN":"ES"}</button>
+    </header>
+    <div className="grid items-center gap-6 py-7 md:grid-cols-[1.15fr_1fr] md:gap-12 md:py-16">
+      <section>
+        <p className="flex items-center gap-2 text-sm font-bold text-cyan-300"><Gift size={18}/>{christmas ? L("Regalo de Navidad de WCS Levante","A Christmas gift from WCS Levante") : L("Un regalo de WCS Levante","A gift from WCS Levante")}</p>
+        <h1 className="mt-4 text-[clamp(2.4rem,5.5vw,4.6rem)] font-bold leading-[1.02] tracking-tight">{L("¿Dónde vas a bailar en 2027?","Where will you dance in 2027?")}</h1>
+        <p className="mt-4 max-w-md text-lg leading-snug text-slate-300">{L("Tu West Coast Swing Passport reúne los festivales de Europa. Compara fechas y calcula el viaje antes de comprar el pase.","Use your West Coast Swing Passport to compare festivals, save dates and plan your travel budget.")}</p>
+        <p className="mt-4 font-bold">{count} {L("festivales","festivals")} <span className="px-1 text-cyan-300">/</span> {countries} {L("países","countries")} <span className="px-1 text-cyan-300">/</span> {L("Gratis","Free")}</p>
       </section>
-
-      <div className="mx-auto max-w-5xl space-y-16 px-4">
-        {/* No es un calendario */}
-        <section aria-labelledby="no-calendario">
-          <Reveal>
-            <h2 id="no-calendario" className="font-display text-3xl font-black sm:text-4xl">
-              {L("No es un calendario de eventos.", "It's not just an events calendar.")}
-            </h2>
-            <p className="mt-3 max-w-2xl text-slate-300">
-              {L(
-                "Es todo lo que necesitas para elegir, planificar y disfrutar tus festivales, en una app que llevas en el bolsillo. Y es solo el principio: iremos sumando funciones.",
-                "It's everything you need to choose, plan and enjoy your festivals, in an app that fits in your pocket. And it's only the beginning: we'll keep adding features."
-              )}
-            </p>
-          </Reveal>
-          <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {features.map((f, i) => (
-              <li key={f.es[0]}>
-                <Reveal delay={i * 0.04}>
-                  <div className="glass h-full rounded-3xl p-5">
-                    <f.icon className="h-6 w-6 text-neon-cyan" />
-                    <p className="mt-3 font-display font-bold">{L(f.es[0], f.en[0])}</p>
-                    <p className="mt-1 text-sm text-slate-400">{L(f.es[1], f.en[1])}</p>
-                  </div>
-                </Reveal>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Para quién */}
-        <section aria-labelledby="para-quien">
-          <Reveal>
-            <h2 id="para-quien" className="font-display text-3xl font-black sm:text-4xl">
-              {L("Para quien baila West, lleve un mes o diez años", "For anyone who dances West, one month in or ten years")}
-            </h2>
-          </Reveal>
-          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
-            {audiences.map((a) => (
-              <li key={a.es[0]} className="glass rounded-3xl p-5">
-                <a.icon className="h-6 w-6 text-neon-magenta" />
-                <p className="mt-3 font-display font-bold">{L(a.es[0], a.en[0])}</p>
-                <p className="mt-1 text-sm text-slate-400">{L(a.es[1], a.en[1])}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Suscripción */}
-        <section id="suscribete" aria-labelledby="que-recibes" className="scroll-mt-20">
-          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-2">
-            <Reveal>
-              <h2 id="que-recibes" className="font-display text-3xl font-black sm:text-4xl">
-                {L("Déjanos tu correo y te contamos lo que vaya llegando", "Leave your email and we'll tell you what's coming")}
-              </h2>
-              <ul className="mt-5 space-y-3 text-slate-300">
-                {[
-                  L("Contenido útil sobre West Coast Swing: técnica, festivales, competición y comunidad.", "Useful West Coast Swing content: technique, festivals, competing and community."),
-                  L("Cada novedad que integremos en el Passport, antes que nadie.", "Every new Passport feature, before anyone else."),
-                  L("Sin spam: pocos correos y con algo que contar. Te das de baja con un clic.", "No spam: few emails, each worth reading. Unsubscribe in one click."),
-                ].map((t) => (
-                  <li key={t} className="flex gap-3">
-                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-gradient-to-r from-neon-cyan to-neon-magenta" /> {t}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-5 text-sm text-slate-500">
-                {L("La app seguirá siendo gratis y abierta, te suscribas o no.", "The app stays free and open whether you subscribe or not.")}
-              </p>
-            </Reveal>
-            <NewsletterForm />
-          </div>
-        </section>
-
-        {/* Organizadores */}
-        <section aria-labelledby="organizadores" className="rounded-3xl border border-neon-cyan/30 bg-gradient-to-br from-neon-cyan/10 to-neon-magenta/10 p-6 sm:p-8">
-          <h2 id="organizadores" className="flex items-center gap-2 font-display text-2xl font-black">
-            <Megaphone className="h-6 w-6 text-neon-cyan" /> {L("¿Organizas un festival y no lo ves?", "Running a festival and can't find it?")}
-          </h2>
-          <p className="mt-3 max-w-2xl text-slate-300">
-            {L(
-              "Escríbenos con la web, las fechas y la sede, y lo publicamos. Si ya está y algún dato ha cambiado (fechas, precios, profesorado), avísanos y lo corregimos.",
-              "Email us the website, dates and venue and we'll add it. If it's already listed and something changed (dates, prices, teachers), tell us and we'll fix it."
-            )}
-          </p>
-          {site.contactEmail && (
-            <Button asChild className="mt-5">
-              <a href={`mailto:${site.contactEmail}?subject=${encodeURIComponent("Mi festival en el WCS Passport")}`}>
-                {L("Escribir a ", "Email ")}
-                {site.contactEmail}
-              </a>
-            </Button>
-          )}
-        </section>
-
-        {/* Preguntas */}
-        <section aria-labelledby="faq">
-          <h2 id="faq" className="font-display text-2xl font-black">
-            {L("Preguntas rápidas", "Quick questions")}
-          </h2>
-          <dl className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-            {[
-              [L("¿Es gratis?", "Is it free?"), L("Sí, y lo seguirá siendo.", "Yes, and it will stay free.")],
-              [L("¿Tengo que suscribirme para usarla?", "Do I have to subscribe to use it?"), L("No. La suscripción es para recibir novedades y contenido.", "No. Subscribing is for updates and content.")],
-              [L("¿Cómo la instalo en el móvil?", "How do I install it on my phone?"), L("Ábrela y pulsa «Instalar» o, en iPhone, Compartir → «Añadir a pantalla de inicio».", "Open it and tap 'Install' or, on iPhone, Share → 'Add to Home Screen'.")],
-              [L("¿Quién está detrás?", "Who's behind it?"), L(`${site.community} y la ${site.association}.`, `${site.community} and the ${site.association}.`)],
-            ].map(([q, a]) => (
-              <div key={q} className="glass rounded-2xl p-4">
-                <dt className="font-semibold text-white">{q}</dt>
-                <dd className="mt-1 text-sm text-slate-400">{a}</dd>
-              </div>
-            ))}
-          </dl>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Button asChild variant="outline">
-              <Link href="/explorar/">
-                <Globe2 /> {L("Ver los festivales", "See the festivals")}
-              </Link>
-            </Button>
-            <Button asChild variant="outline">
-              <Link href="/">
-                <Download /> {L("Abrir e instalar la app", "Open and install the app")}
-              </Link>
-            </Button>
-          </div>
-        </section>
+      <div id="suscribete" className="rounded-3xl border bg-card p-5 shadow-[0_12px_60px_#6200de12] sm:p-7">
+        <NewsletterForm/>
       </div>
     </div>
-  );
+    <section className="mb-10 border-t pt-9" aria-labelledby="boletin">
+      <p className="mb-2 text-sm font-bold text-cyan-300">{L("Newsletter mensual de WCS Levante","The WCS Levante monthly newsletter")}</p>
+      <h2 id="boletin" className="text-3xl font-bold">{L("¿Abren inscripciones? ¿Sube el precio del pase?","Registration opening? Pass price going up?")}</h2>
+      <p className="mt-3 max-w-2xl text-slate-300">{L("Revisamos las webs de los festivales y reunimos los cambios que te ayudan a decidir. Cada noticia incluye el enlace oficial para que puedas comprobarla y reservar.","We check festival websites for changes that help you decide. Each update includes an official link so you can check the details and book.")}</p>
+      <div className="my-6 grid gap-5 md:grid-cols-3">
+        {[
+          [L("Inscripciones y early bird","Registration and early birds"), L("Cuándo se abre el registro, cuánto cuesta el pase y hasta qué día puedes ahorrar, si el festival lo ha publicado.","Opening dates, pass prices and savings deadlines when the organisers publish them.")],
+          [L("Profes y talleres","Teachers and workshops"), L("Quién se suma al cartel y qué talleres se han anunciado para elegir dónde formarte.","See who has joined the line-up and which workshops have been announced.")],
+          [L("Próximas citas","Coming up"), L("Fechas confirmadas y cambios de sede para que sepas qué fin de semana reservar y adónde viajar.","Confirmed dates and venue changes so you can plan the right weekend and destination.")],
+        ].map(([title,body])=><div key={title} className="border-l-2 border-violet-400 pl-4"><h3 className="font-bold">{title}</h3><p className="mt-1 text-sm text-slate-300">{body}</p></div>)}
+      </div>
+      <a className="font-bold text-cyan-300 underline" href="#suscribete">{L("Recibir las novedades y mi Passport","Get the news and my Passport")}</a>
+    </section>
+    <section className="grid items-center gap-8 rounded-3xl bg-muted px-5 py-9 md:grid-cols-2 md:p-12">
+      <div>
+        <h2 className="text-3xl font-bold">{L("Del «¿vamos?» a la pista","From “shall we?” to the dance floor")}</h2>
+        {benefits.map(([Icon,title,body])=><div key={title} className="mt-6 flex gap-3"><Icon className="shrink-0 text-cyan-300"/><div><h3 className="font-bold">{title}</h3><p className="text-sm text-slate-300">{body}</p></div></div>)}
+      </div>
+      <div className="flex items-start justify-center gap-3">
+        {["festival","agenda"].map((item,i)=><img key={item} src={withBase("/vistas/"+item+".png")} alt={i?L("Agenda del Passport","Passport calendar"):L("Ficha del Arousa Westie Fest","Arousa Westie Fest details")} className={"w-[46%] max-w-[190px] rounded-2xl border-4 border-[#130b20] shadow-lg "+(i?"mt-8":"")} width={390} height={750}/>)}
+      </div>
+    </section>
+    <footer className="mx-auto mt-10 max-w-xl space-y-4 text-center">
+      <p className="text-xl font-bold">{L("Nació en el Levante. Hoy lo compartimos con toda la comunidad westie.","Born in Levante. Now shared with every westie.")}</p>
+      <p>{L("Instálalo en tu móvil o úsalo en el navegador. Si cambias de dispositivo, solicita otro enlace con tu correo.","Install it on your phone or use your browser. Request a new link on another device.")}</p>
+      <a className="inline-block font-bold text-cyan-300 underline" href="#suscribete">{L("Quiero mi Passport","Get my Passport")}</a>
+      <p className="text-sm">{L("¿Falta tu festival? ","Festival missing? ")}<a className="underline" href="mailto:info@wcslevante.es">info@wcslevante.es</a></p>
+      <div className="logo-wcs mx-auto w-fit">
+        <img className="logo-claro" src={withBase("/brand/wcs-levante-claro.png")} alt="WCS Levante" width={240} height={160}/>
+        <img className="logo-oscuro" src={withBase("/brand/wcs-levante-negro.png")} alt="WCS Levante" width={240} height={160}/>
+      </div>
+      <p className="text-sm">Asociación Cultural LOBAILAO</p>
+    </footer>
+  </div>;
 }

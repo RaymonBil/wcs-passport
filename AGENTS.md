@@ -34,7 +34,7 @@ Hay herramientas de línea de comandos en `herramientas/` para validar los datos
 | Configuración (enlaces, donaciones) | `data/site.ts` |
 | Páginas | `app/` (inicio, `agenda`, `explorar`, `festival/[slug]`, `pasaporte`, `guia`, `comunidad`, `unete` (captación de newsletter), `privacidad`) |
 | Componentes | `components/shell` (navegación, PWA), `components/festival`, `components/ui` (shadcn) |
-| Newsletter | `data/site.ts` → `newsletter`: el formulario de `/unete` envía a un webhook de Make (escenario «WCSL \| Passport · Alta en la newsletter»), que da de alta en Acumbamail y manda la bienvenida |
+| Newsletter | `data/site.ts` → `newsletter` · Make 10378212. El enlace personal confirma la suscripción antes del alta en Acumbamail. La campaña requiere aprobación de Ray. |
 | Service worker | `public/sw.js` |
 | Despliegue | `.github/workflows/deploy.yml`: cada push a `main` publica en la rama `gh-pages` |
 
@@ -66,3 +66,11 @@ Identidad visual vigente desde el 19 dic 2026: **WCS Levante v1.0**. El kit vive
 
 - Logo del Pack A, siempre el PNG original: WCS domina, LEVANTE pequeño abajo a la derecha, una sola onda magenta a violeta. Sin L añadida, sin texto central, eslogan ni ciudades dentro. No deduzcas la geometría de mockups ni acabados.
 - Aplicado en la app (19 dic 2026): paleta WCS Levante en `app/globals.css` (variables `--c-*` para claro y oscuro), Space Grotesk local del kit en `app/fonts/` (OFL), logo PNG en el pie de inicio (`public/brand/`, copias 480×320 de 01_Claro y 02_Negro a 240 px sobre su mismo fondo, clase `.logo-wcs`). El icono de la app (PASSPORT 2027) es propio del Passport; no escribas las siglas WCS con una fuente imitando el logo.
+
+
+## Criterio editorial y de producto
+El valor real para quien baila guía cada decisión y fideliza. Una noticia debe permitir elegir una fecha, ahorrar dinero, descubrir un profesor o evitar un error de viaje. Consulta las fuentes del organizador, comprueba el año y explica qué cambia, para quién y hasta cuándo. Nunca presentes una primera lectura como novedad, ni una oferta vencida como actual. Omite las secciones vacías. Si no hay nada útil, propón saltar la edición. Distingue siempre publicidad y selección editorial. No prometas personalización por favoritos locales ni descuentos sin acuerdo.
+
+Antes de preparar la newsletter, ejecuta `node herramientas/vigilar-festivales.mjs data`. Revisa a mano los cambios, errores y plazos, y consulta el criterio de marketing/embudo-passport-navidad.md. Ray revisa cada campaña antes de difundirla.
+
+Fuente oficial de marca de WCS Levante aprobada el 19/12/2026: https://drive.google.com/drive/folders/108-PMw0J36hNhhPch_XP69mzQ3BwvL7Y. Contrasta los documentos y originales de 01_Logos con esta carpeta antes de diseñar. Conserva íntegros los PNG.

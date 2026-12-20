@@ -10,3 +10,6 @@ Están en `herramientas/` (Node.js, sin dependencias; funcionan igual en Windows
 - Después de subir cambios a `main`, en vez de comprobar la web a mano corre `node herramientas/comprobar-web.mjs data` (espera unos 2 minutos al despliegue). Si la web no es accesible desde el entorno, descarga el publicado con `gh api "repos/RaymonBil/wcs-passport/contents/festivals.json?ref=gh-pages" -H "Accept: application/vnd.github.raw" > <archivo>` y pásalo con `--web <archivo>`.
 
 Cada herramienta muestra su ayuda con `--ayuda`.
+
+- Antes de buscar novedades del Passport a mano, corre `node herramientas/vigilar-festivales.mjs data`. Lee el informe y verifica las noticias en las webs oficiales antes de redactar.
+- Antes de seleccionar destinatarios a mano, corre `node herramientas/segmento-passport.mjs make.json --lista estados.json` con datos actuales y revisa el resultado privado. No se envía nada.

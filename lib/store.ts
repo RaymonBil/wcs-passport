@@ -23,6 +23,8 @@ export interface BudgetExtra {
 }
 
 interface PassportState {
+  activated: boolean;
+  activate: () => void;
   lang: Lang;
   origin: OriginId;
   view: ViewMode;
@@ -69,6 +71,8 @@ const safeStorage: StateStorage = {
 export const usePassport = create<PassportState>()(
   persist(
     (set) => ({
+      activated: false,
+      activate: () => set({ activated: true }),
       lang: "es",
       origin: "madrid",
       view: "grid",
@@ -108,7 +112,8 @@ export const usePassport = create<PassportState>()(
       storage: createJSONStorage(() => safeStorage),
       // Se rehidrata tras el montaje (ver <Hydrator />) para no romper el HTML estático.
       skipHydration: true,
-      partialize: ({ lang, origin, view, favorites, attended, checklist, budgets, calendar }) => ({
+      partialize: ({ activated, lang, origin, view, favorites, attended, checklist, budgets, calendar }) => ({
+        activated,
         lang,
         origin,
         view,

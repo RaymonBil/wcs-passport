@@ -1,10 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
-import { BottomNav } from "@/components/shell/BottomNav";
 import { Hydrator } from "@/components/shell/Hydrator";
-import { InstallProvider } from "@/components/shell/InstallPrompt";
-import { TopBar } from "@/components/shell/TopBar";
+import { PassportShell } from "@/components/shell/PassportShell";
 import { withBase } from "@/lib/base-path";
 import "./globals.css";
 
@@ -55,11 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>
       <body className="overflow-x-hidden">
-        <InstallProvider>
-          <TopBar />
-          <main className="min-h-[100svh] pb-[calc(5rem+env(safe-area-inset-bottom))]">{children}</main>
-          <BottomNav />
-        </InstallProvider>
+        <PassportShell>{children}</PassportShell>
         <Hydrator />
         <ServiceWorkerRegister />
       </body>

@@ -1,29 +1,19 @@
 "use client";
 
-import Link from "next/link";
-import { Mail, Megaphone } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Share2, Megaphone } from "lucide-react";
+import { withBase } from "@/lib/base-path";
 import { site } from "@/data/site";
 import { useLang } from "@/lib/i18n";
 
-/** Invitación discreta a la newsletter (enlaza a la landing «Únete»). */
+/** Comparte siempre la página pública, nunca el enlace personal. */
 export function NewsletterCta() {
   const { L } = useLang();
+  const url = "https://raymonbil.github.io" + withBase("/unete/?origen=amigos");
   return (
-    <section className="glass flex flex-col items-start gap-4 rounded-3xl p-5 sm:flex-row sm:items-center sm:p-6">
-      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta text-snow">
-        <Mail className="h-6 w-6" />
-      </span>
-      <div className="flex-1">
-        <p className="font-display text-lg font-bold">{L("🎄 El Passport es nuestro regalo de Navidad", "🎄 The Passport is our Christmas gift")}</p>
-        <p className="text-sm text-slate-400">
-          {L("Apúntate a la newsletter y te contamos cada función nueva, con contenido útil para tu West. Gratis, sin spam.", "Join the newsletter for every new feature and useful West content. Free, no spam.")}
-        </p>
-      </div>
-      <Button asChild>
-        <Link href="/unete/">{L("Quiero las novedades", "Keep me posted")}</Link>
-      </Button>
-    </section>
+    <a className="glass flex items-center justify-center gap-3 rounded-2xl p-4 font-bold" target="_blank" rel="noopener noreferrer"
+      href={"https://wa.me/?text="+encodeURIComponent(L("¿Qué festival hacemos juntos? Este es el Passport 2027 de WCS Levante. ", "Which festival should we go to together? Here's WCS Levante’s Passport 2027. ")+url)}>
+      <Share2 size={18}/>{L("Invita a otro westie por WhatsApp","Invite a westie on WhatsApp")}
+    </a>
   );
 }
 

@@ -19,14 +19,10 @@ export const site = {
     address: "Calle María de Molina 14, Barrio de Peral, 30300 Cartagena (Murcia), España",
     email: "info@wcslevante.es",
   },
-  /**
-   * Alta en la newsletter: el formulario de /unete envía a un webhook de Make (escenario 10373955,
-   * «WCSL | Passport · Alta en la newsletter»), que da de alta en Acumbamail (lista maestra 1202529,
-   * Fuente=passport) y manda el correo de bienvenida. Si endpoint es null, el formulario no envía nada.
-   */
+  // Webhook público. No contiene credenciales de Acumbamail.
   newsletter: {
-    endpoint: "https://hook.eu2.make.com/26yo4adn8a5jg89278hepdshbev6wgrq" as string | null,
-    key: "wcs-passport-2027",
+    endpoint: "https://hook.eu2.make.com/kresnxsqlb0st5tl8v4geqbn2nry5vde",
+    version: "passport-2026-12",
   },
   links: {
     web: "https://wcslevante.es",

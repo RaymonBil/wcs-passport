@@ -3,10 +3,10 @@ import { site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Política de privacidad",
-  description: `Cómo trata ${site.legal.entity} los datos de la newsletter de Levante West Coast Swing y del WCS Passport.`,
+  description: `Cómo trata ${site.legal.entity} los datos de la newsletter de WCS Levante y del WCS Passport.`,
 };
 
-const UPDATED = "18 de diciembre de 2026";
+const UPDATED = "20 de diciembre de 2026";
 
 export default function PrivacyPage() {
   const { legal } = site;
@@ -27,35 +27,31 @@ export default function PrivacyPage() {
 
       <h2 className={h2}>Qué datos tratamos</h2>
       <p className="mt-2">
-        Si te suscribes: tu email y, si los indicas, tu nombre, país, código postal (y la provincia y comunidad autónoma que se deducen de él) y tu perfil
-        de baile. También el origen de la suscripción, la fecha y las interacciones con nuestros correos (aperturas y clics).
+        Para solicitar el Passport recogemos tu correo, idioma y código postal en España (del que deducimos provincia y comunidad) o tu país si vives fuera. Registramos el canal de llegada, la fecha de solicitud, la versión del formulario y la confirmación del enlace. Acumbamail puede registrar aperturas y clics.
       </p>
       <p className="mt-2">
-        Usar la app no requiere ningún dato personal. Los favoritos, sellos, presupuestos y preferencias se guardan solo en tu dispositivo y no nos llegan.
+        Guardamos en este dispositivo la activación del Passport para que puedas volver sin contraseña. Tus favoritos, sellos, presupuestos y preferencias se guardan localmente.
       </p>
 
       <h2 className={h2}>Para qué los usamos</h2>
-      <ul className="mt-2 list-disc space-y-1 pl-5">
-        <li>Enviarte la newsletter de WCSL: contenido sobre West Coast Swing, novedades del Passport y actividades de {site.community} y la asociación (clases, talleres, eventos).</li>
-        <li>Adaptar los envíos a tu zona y perfil (por ejemplo, avisar de actividades cerca de ti).</li>
-        <li>Solo si marcaste la casilla correspondiente: enviarte propuestas de festivales, escuelas y marcas relacionadas con el baile que colaboren con nosotros. Nunca les cedemos tus datos: el envío lo hacemos nosotros.</li>
-      </ul>
+      <p className="mt-2">
+        Te enviamos un enlace personal de 48 horas. Al abrirlo confirmas la suscripción mensual a WCS Levante y recibes acceso a la guía. Te escribiremos sobre festivales, viajes, novedades del Passport y actividades de la asociación en tu zona. No cedemos tu dirección a anunciantes.
+      </p>
 
       <h2 className={h2}>Base legal</h2>
       <p className="mt-2">
-        Tu consentimiento, que das al marcar las casillas del formulario. Puedes retirarlo cuando
-        quieras sin que afecte a lo enviado antes.
+        Tu consentimiento al solicitar la suscripción y confirmarla por correo. Puedes retirarlo en cualquier momento sin que afecte al tratamiento anterior ni desactive el Passport en este dispositivo.
       </p>
 
       <h2 className={h2}>Quién más los trata</h2>
       <p className="mt-2">
         Usamos Acumbamail (Acumbamail S.L., España) para gestionar la lista y enviar la newsletter, y Make (make.com) para recibir el formulario y
-        enviarte el correo de bienvenida. Los dos actúan como encargados del tratamiento y alojan los datos en la Unión Europea. No vendemos ni cedemos tus
+        enviar y verificar el enlace de acceso y conservar constancia de la solicitud y su confirmación. No vendemos ni cedemos tus
         datos a terceros.
       </p>
 
       <h2 className={h2}>Cuánto tiempo los guardamos</h2>
-      <p className="mt-2">Mientras sigas suscrito. Si te das de baja, dejamos de enviarte correos y eliminamos o bloqueamos tus datos según la ley.</p>
+      <p className="mt-2">Conservamos los datos de suscripción mientras sigas suscrito. Las solicitudes sin confirmar se revisan para su eliminación mensual al caducar. Si te das de baja, dejamos de enviarte correos y eliminamos o bloqueamos tus datos según la ley.</p>
 
       <h2 className={h2}>Tus derechos</h2>
       <p className="mt-2">
