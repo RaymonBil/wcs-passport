@@ -8,7 +8,7 @@ import { FestivalCard, FestivalRow } from "@/components/festival/FestivalCard";
 import { MapView } from "@/components/festival/MapView";
 import { OriginSelect } from "@/components/OriginSelect";
 import { Button } from "@/components/ui/button";
-import { type Festival, countries, festivals, getCity } from "@/lib/festivals";
+import { type Festival, countries, countryName, festivals, getCity } from "@/lib/festivals";
 import { formatMonth, monthKey } from "@/lib/format";
 import { distanceKm, origins } from "@/lib/geo";
 import { useLang } from "@/lib/i18n";
@@ -22,7 +22,7 @@ type Sort = "date" | "distance" | "price" | "name";
 
 const searchable = festivals.map((f) => {
   const c = getCity(f);
-  return { ...f, cityName: c.name, cityRegion: c.region, teacherText: [...(f.teachers ?? []), f.organizer ?? ""].join(" "), tagText: f.tags.join(" ") };
+  return { ...f, cityName: c.name, cityRegion: c.region, teacherText: [...(f.teachersStatus === "confirmed" ? f.teachers ?? [] : []), f.organizer ?? ""].join(" "), tagText: f.tags.join(" ") };
 });
 
 const fuse = new Fuse(searchable, {
@@ -85,10 +85,11 @@ export function Explorer() {
   // Permite enlazar búsquedas desde Inicio: /explorar/?q=paris o ?filtro=espana
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
+    if (p.get("vista") === "map") setView("map");
     if (p.get("q")) setQ(p.get("q")!);
     const f = p.get("filtro") as Quick | null;
     if (f && QUICKS.includes(f)) setQuick(f);
-  }, []);
+  }, [setView]);
 
   const results = useMemo(() => {
     let list: Festival[] = q.trim() ? searchFestivals(q.trim()) : [...festivals];
@@ -96,7 +97,7 @@ export function Explorer() {
     if (quick === "espana") list = list.filter((f) => f.region === "espana");
     if (quick === "europa") list = list.filter((f) => f.region === "europa");
     if (quick === "favorites") list = list.filter((f) => favorites.includes(f.slug));
-    if (country) list = list.filter((f) => f.country === country);
+    if (country) list = list.filter((f) => countryName(f) === country);
     if (month) list = list.filter((f) => monthKey(f.start) === month);
     if (wsdc) list = list.filter((f) => f.wsdc === wsdc);
     if (onlyConfirmed) list = list.filter((f) => f.dateStatus === "confirmed");
@@ -109,6 +110,7 @@ export function Explorer() {
     return list;
   }, [q, quick, country, month, wsdc, onlyConfirmed, showPast, sort, today, favorites, origin]);
 
+  const cancellations = results.filter(f => f.cancelled).length;
   const quicks: { id: Quick; label: string }[] = [
     { id: "all", label: L("Todos", "All") },
     { id: "espana", label: L("🇪🇸 España", "🇪🇸 Spain") },
@@ -223,7 +225,7 @@ export function Explorer() {
                   <option value="">{L("Todos", "All")}</option>
                   <option value="registry">WSDC Registry</option>
                   <option value="trial">WSDC Trial</option>
-                  <option value="none">{L("Sin puntos WSDC", "No WSDC points")}</option>
+                  <option value="none">{L("WSDC sin verificar", "WSDC unverified")}</option>
                 </select>
               </label>
               <label className="space-y-1">
@@ -231,7 +233,7 @@ export function Explorer() {
                 <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className={select}>
                   <option value="date">{L("Fecha", "Date")}</option>
                   <option value="distance">{L("Distancia", "Distance")}</option>
-                  <option value="price">{L("Precio del pase", "Pass price")}</option>
+                  <option value="price">{L("Precio de referencia", "Reference price")}</option>
                   <option value="name">{L("Nombre", "Name")}</option>
                 </select>
               </label>
@@ -249,10 +251,14 @@ export function Explorer() {
         )}
       </AnimatePresence>
 
+      {sort === "price" && <p className="mt-3 text-xs text-slate-400">
+        {L("Se usan precios de referencia, incluidos los de años anteriores. Comprueba el año en cada ficha.", "Reference prices include previous editions. Check the year on each event page.")}
+      </p>}
       {/* Resultados */}
       <div className="mb-4 mt-5 flex items-center justify-between gap-3">
         <p className="text-sm text-slate-400" aria-live="polite">
-          <strong className="text-white">{results.length}</strong> {L(results.length === 1 ? "festival" : "festivales", results.length === 1 ? "festival" : "festivals")}
+          <strong className="text-white">{results.length - cancellations}</strong> {L(results.length - cancellations === 1 ? "festival" : "festivales", results.length - cancellations === 1 ? "festival" : "festivals")}
+          {cancellations > 0 && view !== "map" && <span className="block text-xs">{L(`+ ${cancellations} con edición cancelada`, `+ ${cancellations} cancelled`)}</span>}
         </p>
         <div className="flex rounded-full border border-white/15 p-1" role="group" aria-label={L("Vista", "View")}>
           {views.map((v) => (

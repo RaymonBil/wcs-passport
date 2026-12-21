@@ -17,14 +17,11 @@
     "dateStatus": "confirmed",
     "dateNote": "10.ª edición. Un listado indica del 31 de diciembre al 4 de enero.",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "Nochevieja",
       "hotel",
       "aeropuerto"
     ],
-    "beginner": 3,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pases",
@@ -37,16 +34,9 @@
       "J'Em (intensivo del 30 de diciembre)"
     ],
     "summary": {
-      "es": "Despide el año bailando en Londres: Nochevieja, workshops con profesores top y Jack & Jill de Newcomer a Masters.",
-      "en": "Ring in the New Year dancing in London: NYE party, top pros and Jack & Jills from Newcomer to Masters."
+      "es": "Fiesta de Nochevieja, talleres y Jack & Jill en Londres.",
+      "en": "New Year’s Eve party, workshops and Jack & Jill in London."
     },
-    "description": "El New Year's Swing Fling celebra en 2026 su décima edición con fiesta de Nochevieja, workshops de alto nivel, competiciones WSDC (de Newcomer a Masters, más Hi-Lo Strictly) y sociales hasta tarde. El 30 de diciembre hay un intensivo con J'Em.",
-    "highlights": [
-      "Fiesta de Nochevieja bailando.",
-      "Jack & Jill WSDC de Newcomer a Masters.",
-      "Hi-Lo Strictly Swing."
-    ],
-    "levanteTip": "Compite con SwingVester (Austria) por el fin de año.",
     "access": "Shuttle o bus local desde las terminales de Heathrow.",
     "sources": [
       "https://www.nysf.uk/"
@@ -54,7 +44,7 @@
     "verified": "2026-12-01",
     "organizer": "Steve Hunt y Kate",
     "teachersStatus": "confirmed",
-    "teachersNote": "Es el único nombre publicado por ahora para la edición 2026–27."
+    "teachersNote": "Profesorado publicado para la edición 2026–27."
   },
   {
     "slug": "swing-resolution",
@@ -73,15 +63,12 @@
     "end": "2027-01-25",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "amigable",
       "temático",
       "3 salones",
       "invierno"
     ],
-    "beginner": 5,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Full Pass",
@@ -101,17 +88,10 @@
     "priceNote": "El pase no incluye hotel. En 2026 hubo paquete pase + A&O Hotel, justo detrás de la sede.",
     "website": "https://swingresolution.com/",
     "summary": {
-      "es": "Cuatro noches de WCS en Edimburgo: el evento más amigable del circuito, con temática, tartas y tres salones.",
-      "en": "Four nights of WCS in Edinburgh: the friendliest event on the circuit, themed nights, cakes and three ballrooms."
+      "es": "Cuatro noches de West Coast Swing en Edimburgo, con fiestas temáticas.",
+      "en": "Four nights of West Coast Swing in Edinburgh, including themed parties."
     },
-    "description": "Swing Resolution tiene fama de ser uno de los eventos más acogedores de Europa: noches temáticas, detalles caseros (las tartas son ya una leyenda) y tres salones de baile para que siempre haya hueco en la pista. Son cuatro noches de social, workshops inspiradores y competiciones WSDC en el corazón de Escocia.",
-    "highlights": [
-      "Ambiente súper acogedor, ideal si viajas por primera vez.",
-      "Noches temáticas y de disfraces.",
-      "Pase de estudiante a 50 £.",
-      "Edimburgo, una de las ciudades más bonitas de Europa."
-    ],
-    "levanteTip": "Muy recomendable como primer evento internacional. Saca la ETA británica con tiempo y lleva pasaporte.",
+    "levanteTip": "Consulta los requisitos de entrada en el Reino Unido para tu nacionalidad y las fechas del viaje.",
     "access": "Tranvía o Airlink desde el aeropuerto de Edimburgo hasta el centro (≈ 30 min).",
     "sources": [
       "https://swingresolution.com/",
@@ -137,15 +117,11 @@
     "end": "2027-02-07",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "boutique",
     "tags": [
       "spa",
       "hotel",
-      "primer WSDC de Irlanda",
       "aforo limitado"
     ],
-    "beginner": 5,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Pases",
@@ -155,16 +131,10 @@
     "priceYear": "2027",
     "website": "https://www.trinityswing.com/",
     "summary": {
-      "es": "El primer evento WSDC de Irlanda, en un hotel-spa: 4 niveles de workshops, 3 noches y 2 salones.",
-      "en": "Ireland's first WSDC event, at a spa hotel: 4 workshop levels, 3 party nights and 2 ballrooms."
+      "es": "Clases y tres noches de baile en un hotel con spa en Dundalk, Irlanda.",
+      "en": "Workshops and three nights of dancing at a spa hotel in Dundalk, Ireland."
     },
-    "description": "Tras su edición Trial, Trinity Swing se convirtió en el primer evento registrado WSDC de Irlanda. La tercera edición vuelve al Carrickdale Hotel & Spa, con 4 niveles de workshops, 3 noches de fiesta y 2 salones. Tras llenarse el año pasado, este año limitan las entradas.",
-    "highlights": [
-      "Spa en el hotel para recuperar después de bailar.",
-      "Formato boutique y aforo limitado.",
-      "4 niveles de workshops."
-    ],
-    "levanteTip": "Compra pronto: el aforo es limitado. Irlanda está en la UE: basta el DNI.",
+    "levanteTip": "Si viajas a través de Belfast, revisa también los requisitos de entrada en el Reino Unido.",
     "access": "Bus o coche desde el aeropuerto de Dublín (≈ 1 h).",
     "sources": [
       "https://www.trinityswing.com/",
@@ -199,14 +169,10 @@
     "end": "2027-03-29",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "masivo",
     "tags": [
       "campeonato nacional",
-      "nivel élite",
       "aeropuerto"
     ],
-    "beginner": 2,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Full Pass (edición anterior)",
@@ -221,15 +187,9 @@
     "priceRefEUR": 210,
     "website": "https://www.ukwcschamps.com/",
     "summary": {
-      "es": "El campeonato británico: un gigante con muchísimos competidores, incluidos muchos de Estados Unidos.",
-      "en": "The British championship: a giant event drawing many competitors, including many from the US."
+      "es": "Campeonato británico de West Coast Swing junto al aeropuerto de Heathrow.",
+      "en": "UK West Coast Swing championships near Heathrow Airport."
     },
-    "description": "El UK Championships es uno de los eventos de referencia de Europa y atrae a muchos competidores estadounidenses. Se celebra en un hotel pegado a Heathrow. Para 2027 el registro ya figura como completo, así que solo queda vigilar la lista de espera o las reventas oficiales.",
-    "highlights": [
-      "Nivel élite europeo y estadounidense.",
-      "Logística facilísima junto a Heathrow.",
-      "Uno de los «tres grandes» de Europa."
-    ],
     "access": "Shuttle o bus local desde Heathrow (≈ 5–10 min).",
     "sources": [
       "https://www.ukwcschamps.com/registration",
@@ -270,14 +230,11 @@
     "end": "2027-04-26",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "grande",
     "tags": [
       "aeropuerto",
       "Zero to Hero",
       "Strictly"
     ],
-    "beginner": 4,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Full Pass internacional",
@@ -296,16 +253,10 @@
     "priceRefEUR": 175,
     "website": "https://detonationdance.com/",
     "summary": {
-      "es": "Weekender de primavera junto al aeropuerto de Manchester, con Jack & Jill WSDC, Strictly y programa «Zero to Hero».",
-      "en": "Spring weekender by Manchester Airport with WSDC Jack & Jills, Strictly and a 'Zero to Hero' track."
+      "es": "Jack & Jill y Strictly Swing cerca del aeropuerto de Manchester.",
+      "en": "Jack & Jill and Strictly Swing near Manchester Airport."
     },
-    "description": "Detonation Dance, organizado por Easton Swing, es uno de los grandes eventos británicos de primavera. Hay Jack & Jill WSDC, Strictly Swing y un programa específico para principiantes (Zero to Hero). Los internacionales tienen precio propio, más bajo.",
-    "highlights": [
-      "Tarifa especial para internacionales.",
-      "Programa Zero to Hero para quien empieza.",
-      "Hotel en el mismo aeropuerto."
-    ],
-    "levanteTip": "Elige la tarifa internacional (149 £ early).",
+    "levanteTip": "Comprueba los requisitos de la tarifa internacional antes de pagar.",
     "access": "A pie o en shuttle desde las terminales del aeropuerto de Manchester.",
     "sources": [
       "https://detonationdance.com/register/",
@@ -338,13 +289,10 @@
     "end": "2027-06-07",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "aeropuerto",
       "noreste de Inglaterra"
     ],
-    "beginner": 4,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Pases",
@@ -358,11 +306,6 @@
       "en": "WSDC event by WCS Edinburgh and Moonshine, next to Newcastle Airport."
     },
     "description": "Festival City Swing es un evento WSDC producido por West Coast Swing Edinburgh y Moonshine Productions. En 2027 se traslada a un hotel junto al aeropuerto de Newcastle. Las entradas y el horario aún no se han publicado.",
-    "highlights": [
-      "Organizan los mismos equipos que la escena de Edimburgo.",
-      "Hotel junto al aeropuerto."
-    ],
-    "levanteTip": "Vigila cuándo salen las entradas.",
     "access": "Junto al aeropuerto de Newcastle.",
     "sources": [
       "https://moonshinedance.com/festival-city-swing2027"
@@ -396,12 +339,12 @@
     "tags": [],
     "prices": [
       {
-        "label": "Precios",
-        "value": "Desconocido (consulta la web oficial)"
+        "label": "Pases",
+        "value": "Desconocido"
       }
     ],
     "priceYear": "2027",
-    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
     "prevEdition": "28–30 ago 2026",
     "summary": {
       "es": "Evento de West Coast Swing de finales de verano en Bristol.",
@@ -430,13 +373,10 @@
     "dateStatus": "confirmed",
     "dateNote": "Fechas publicadas en la web oficial (18.ª edición) y en la WSDC.",
     "wsdc": "registry",
-    "size": "grande",
     "tags": [
       "aeropuerto",
       "sala social"
     ],
-    "beginner": 3,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pases",
@@ -479,14 +419,11 @@
     "dateStatus": "confirmed",
     "dateNote": "Fechas de 2027 según la web oficial y la WSDC.",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "WCS + Zouk",
       "hotel",
       "aeropuerto"
     ],
-    "beginner": 4,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pases",
@@ -499,13 +436,7 @@
       "es": "Festival de West Coast Swing y Zouk junto a Heathrow, con Jack & Jill WSDC y BZDC.",
       "en": "West Coast Swing and Zouk festival by Heathrow, with WSDC and BZDC Jack & Jills."
     },
-    "description": "Flowstate une dos estilos de baile de conexión: West Coast Swing y Brazilian Zouk. Los workshops, las sociales, las competiciones y tu habitación están en el mismo hotel de Heathrow. Hay Jack & Jill oficiales de WSDC y BZDC.",
-    "highlights": [
-      "Dos estilos: perfecto si también bailas Zouk.",
-      "Todo en el mismo hotel de Heathrow.",
-      "Jack & Jill oficiales WSDC."
-    ],
-    "levanteTip": "Si te pica la curiosidad por el Zouk, es la excusa perfecta.",
+    "description": "El programa incluye talleres, baile social y competiciones de West Coast Swing y Brazilian Zouk en el mismo hotel.",
     "access": "Bus o shuttle desde Heathrow T5 (≈ 5 min).",
     "sources": [
       "https://flowstatefest.com/",

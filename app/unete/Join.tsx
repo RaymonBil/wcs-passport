@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowRight, ArrowUpRight, Gift, Mail, Plus, Stamp, Ticket, Users, CalendarDays } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
-import { activeFestivals } from "@/lib/festivals";
+import { activeFestivals, countryCount } from "@/lib/festivals";
 import { withBase } from "@/lib/base-path";
 import { ThemeToggle } from "@/components/shell/ThemeToggle";
 import { NewsletterForm } from "./NewsletterForm";
@@ -12,7 +12,7 @@ import { Gallery, Phone } from "./Gallery";
 import s from "./Join.module.css";
 
 const count = activeFestivals.length;
-const countries = new Set(activeFestivals.map(f => f.country)).size;
+const countries = countryCount(activeFestivals);
 
 function Bulletin() {
   const { L } = useLang();
@@ -41,7 +41,7 @@ function Bulletin() {
           <span><strong>{event}</strong>{city}</span>
           <ArrowUpRight size={20} aria-hidden/>
         </a>)}
-        <p className={s.tip}>{L("En Edimburgo se baila desde el jueves hasta el lunes. París concentra el festival de viernes a domingo.", "Edinburgh runs from Thursday to Monday. Paris fits into Friday through Sunday.")}</p>
+        <p className={s.tip}>{L("El festival de Edimburgo va de jueves a lunes. París concentra el festival de viernes a domingo.", "Edinburgh runs from Thursday to Monday. Paris fits into Friday through Sunday.")}</p>
       </article>
     </div>
   </section>;
@@ -53,7 +53,7 @@ function Questions() {
     [L("¿Es gratis?", "Is it free?"), L("Sí. Al suscribirte a la newsletter mensual de WCS Levante recibes el Passport gratis. Los pases de los festivales se compran aparte a cada organizador.", "Yes. Subscribe to WCS Levante’s monthly newsletter to get your free Passport. Festival passes are sold separately by each organiser.")],
     [L("¿Tengo que instalar algo?", "Do I need to install anything?"), L("Puedes usarlo en el navegador. Si quieres tenerlo a mano, abre el menú del navegador y elige «Añadir a pantalla de inicio». En Safari lo encontrarás en Compartir.", "Use it in your browser or choose “Add to Home Screen” from the browser menu. In Safari, tap Share first.")],
     [L("¿Funciona en iPhone y Android?", "Does it work on iPhone and Android?"), L("Sí, y también en el ordenador. Abre el enlace en el navegador donde quieras usarlo. Tus favoritos y presupuestos se guardan en ese navegador. Si cambias de dispositivo, pide otro enlace.", "Yes, and on desktop too. Open your link in the browser you want to use. It stores your favourites and budgets locally. Request a new link on another device.")],
-    [L("¿Cómo sé si las fechas están confirmadas?", "How do I know if dates are confirmed?"), L("Actualizamos las fichas al verificar los anuncios. Marcamos las fechas provisionales y enlazamos a la web oficial. Compruébala antes de reservar el viaje.", "We update listings as announcements are verified. We mark tentative dates and link to the official website. Check it before booking travel.")],
+    [L("¿Cómo sé si las fechas están confirmadas?", "How do I know if dates are confirmed?"), L("Actualizamos las fichas al verificar los anuncios. Marcamos las fechas provisionales y citamos las fuentes de cada ficha. Confirma los datos con la organización antes de reservar el viaje.", "We update listings as announcements are verified. We mark tentative dates and cite sources for each listing. Check with the organisers before booking travel.")],
     [L("¿Qué correos recibiré?", "What emails will I get?"), L("Primero, un enlace para confirmar tu correo y entrar. Después, un resumen mensual cuando haya novedades útiles sobre festivales. Puedes darte de baja desde el propio boletín.", "First, a link to confirm your email and open the app. Then a monthly digest when there’s useful festival news. You can unsubscribe from any issue.")],
     [L("¿Puedo proponer un festival?", "Can I suggest a festival?"), <>{L("Envíanos el nombre, la ciudad y la web oficial para que podamos comprobar las fechas. Escríbenos a ", "Send us the name, city and official website so we can verify the dates. Email ")}<a className="underline" href="mailto:info@wcslevante.es">info@wcslevante.es</a>.</>],
   ] as const;

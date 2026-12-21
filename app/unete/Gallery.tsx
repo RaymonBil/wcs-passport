@@ -23,7 +23,7 @@ export function Gallery() {
   const [last, setLast] = useState(0);
   const slides = [
     ["mapa", L("Elige destino", "Choose a destination"), L("Localiza los festivales en el mapa y descubre cuáles te quedan cerca.", "Find festivals on the map and see which ones are close to you.")],
-    ["festival", L("Consulta el cartel", "Check the line-up"), L("Mira las fechas, los profes y el enlace oficial para reservar tu pase.", "See dates, teachers and the official link to book your pass.")],
+    ["festival", L("Consulta el cartel", "Check the line-up"), L("Consulta las fechas, el profesorado anunciado y la web del festival cuando estén disponibles.", "Check dates, announced teachers and the festival website where available.")],
     ["presupuesto", L("Haz cuentas", "Work out the cost"), L("Suma el pase, el viaje, las noches de hotel y hasta las cenas.", "Add up your pass, travel, hotel nights and even your meals.")],
     ["agenda", L("Reserva el finde", "Save the weekend"), L("Añade las citas a tu calendario y distingue las fechas provisionales.", "Add events to your calendar and spot tentative dates.")],
     ["favoritos", L("Guarda tus favoritos", "Save your favourites"), L("Reúne tus planes y consulta cuánto te costaría toda la temporada.", "Keep your plans together and check your budget for the season.")],

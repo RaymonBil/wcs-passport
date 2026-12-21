@@ -126,8 +126,8 @@ function InstallSheet({ open, onClose, isIOS }: { open: boolean; onClose: () => 
             )}
             <p className="mt-5 text-xs text-slate-500">
               {L(
-                "Se abrirá a pantalla completa como una app y funcionará sin conexión.",
-                "It will open full-screen like an app and work offline."
+                "Las fichas guardadas se pueden consultar sin conexión. El mapa y los enlaces externos requieren internet.",
+                "Cached listings are available offline. The map and external links need internet."
               )}
             </p>
             <Button className="mt-5 w-full" onClick={onClose}>

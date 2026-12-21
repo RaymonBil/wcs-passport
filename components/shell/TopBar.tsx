@@ -26,7 +26,7 @@ export function TopBar() {
         <Link
           href="/comunidad/"
           className="flex h-8 w-8 items-center justify-center rounded-full text-slate-300 hover:bg-white/10 hover:text-white"
-          aria-label={L("Comunidad", "Community")}
+          aria-label={L("Manifiesto y comunidad", "Manifesto and community")}
         >
           <Users className="h-4 w-4" />
         </Link>

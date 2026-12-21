@@ -3,7 +3,7 @@ import { Agenda } from "./Agenda";
 
 export const metadata: Metadata = {
   title: "Agenda 2027",
-  description: "Todos los festivales de West Coast Swing de España y Europa, mes a mes, con suscripción al calendario.",
+  description: "Festivales de West Coast Swing de España y Europa, mes a mes, con suscripción al calendario.",
 };
 
 export default function AgendaPage() {

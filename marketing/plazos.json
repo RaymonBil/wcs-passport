@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "slug": "lisbon-westie-fest",
+    "fecha": "2027-01-14",
+    "fuente": "https://lisbonwestiefest.com/registration/",
+    "detalle": "Apertura a las 17:00 en Lisboa y Canarias, 18:00 en la España peninsular y Baleares. Revisar tarifas y disponibilidad por rol."
+  },
+  {
+    "slug": "lisbon-westie-fest",
+    "fecha": "2027-06-01",
+    "fuente": "https://lisbonwestiefest.com/",
+    "detalle": "Límite para inscribirse con código de grupo. Comprobar condiciones y disponibilidad. Descuento de 10 € en Full Pass, excluido el early bird."
+  }
+]

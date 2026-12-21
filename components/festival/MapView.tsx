@@ -19,7 +19,7 @@ export function MapView({ festivals, height }: { festivals: Festival[]; height?:
           <span className="h-3 w-3 rounded-full bg-amber-500" /> {L("España", "Spain")}
         </li>
         <li className="flex items-center gap-1.5">
-          <span className="h-3 w-3 rounded-full bg-neon-cyan" /> {L("Europa", "Europe")}
+          <span className="h-3 w-3 rounded-full bg-neon-cyan" /> {L("Resto de Europa", "Rest of Europe")}
         </li>
         <li className="flex items-center gap-1.5">
           <span className="h-3 w-3 rounded-full bg-neon-magenta" /> {L("Tus favoritos", "Your favourites")}

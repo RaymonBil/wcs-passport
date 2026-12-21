@@ -17,7 +17,6 @@ import {
   Star,
   Train,
   UserRound,
-  Users,
   UtensilsCrossed,
   Landmark,
   Navigation,
@@ -28,7 +27,7 @@ import { BudgetCalculator } from "@/components/festival/BudgetCalculator";
 import { CalendarMenu, FlightsButton, QrButton, ShareButton, WebButton } from "@/components/festival/Actions";
 import { Countdown } from "@/components/festival/Countdown";
 import { OriginSelect } from "@/components/OriginSelect";
-import { festivals, getCity, getFestival, sizeLabel } from "@/lib/festivals";
+import { festivals, getCity, getFestival } from "@/lib/festivals";
 import { formatNumber, formatRange } from "@/lib/format";
 import { distanceKm, origins } from "@/lib/geo";
 import { pick, useLang } from "@/lib/i18n";
@@ -73,7 +72,6 @@ export function FestivalDetail({ slug }: { slug: string }) {
   const idx = festivals.findIndex((x) => x.slug === slug);
   const prev = festivals[idx - 1];
   const next = festivals[idx + 1];
-  const past = f.end < today;
 
   return (
     <article className="mx-auto max-w-4xl px-4 pt-4">
@@ -124,7 +122,8 @@ export function FestivalDetail({ slug }: { slug: string }) {
                 <strong>{f.prevEdition}</strong>.{" "}
               </>
             )}
-            {f.dateNote}
+            {f.dateNote}{" "}
+            {L("La sede y el programa de ediciones anteriores sirven solo de referencia. Espera la confirmación antes de reservar.", "Past venues and programmes are for reference only. Wait for confirmation before booking.")}
           </p>
         </div>
       )}
@@ -133,17 +132,17 @@ export function FestivalDetail({ slug }: { slug: string }) {
       {/* Acciones */}
       <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
         <FavoriteButton slug={f.slug} withLabel />
-        <AttendedButton slug={f.slug} />
-        <CalendarMenu festival={f} />
-        <ShareButton title={`${f.name} ${f.edition}`} text={f.summary.es} />
-        <div className="col-span-2">
+        {!f.cancelled && <AttendedButton slug={f.slug} />}
+        {!f.cancelled && <CalendarMenu festival={f} />}
+        <ShareButton title={`${f.name} ${f.edition}`} text={pick(lang, f.summary)} />
+        {f.website && <div className="col-span-2">
           <WebButton festival={f} />
-        </div>
-        <FlightsButton festival={f} />
+        </div>}
+        {!f.cancelled && <FlightsButton festival={f} />}
         <QrButton name={f.name} />
       </div>
 
-      {!past && f.dateStatus === "confirmed" && (
+      {!f.cancelled && f.start > today && f.dateStatus === "confirmed" && (
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-white/10 bg-gradient-to-r from-neon-cyan/10 to-neon-magenta/10 p-5">
           <p className="font-display font-bold">{L("Empieza en", "Starts in")}</p>
           <Countdown start={f.start} />
@@ -153,13 +152,12 @@ export function FestivalDetail({ slug }: { slug: string }) {
       {/* Ficha técnica */}
       <dl className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3">
         <Fact icon={CalendarDays} label={L("Fechas", "Dates")} value={formatRange(f, lang)} />
-        <Fact icon={MapPin} label={L("Sede", "Venue")} value={f.venue ?? L("Por anunciar", "TBA")} />
+        <Fact icon={MapPin} label={f.dateStatus === "tentative" ? L("Sede de referencia", "Reference venue") : L("Sede", "Venue")} value={f.venue ?? L("Por anunciar", "TBA")} />
         <Fact icon={Star} label={L("Tipo", "Type")} value={<WsdcBadge festival={f} />} />
         <Fact icon={UserRound} label={L("Organiza", "Organiser")} value={f.organizer ?? L("No consta", "Not stated")} />
-        {f.size && <Fact icon={Users} label={L("Tamaño", "Size")} value={sizeLabel[f.size][lang]} />}
         <Fact
           icon={Navigation}
-          label={L("Distancia", "Distance")}
+          label={L("Distancia en línea recta", "Straight-line distance")}
           value={`≈ ${formatNumber(km, lang)} km ${L("desde", "from")} ${origins[origin].name}`}
         />
         <Fact icon={Plane} label={L("Aeropuerto", "Airport")} value={city.airports.length ? city.airports.map((a) => a.code).join(" · ") : "—"} />
@@ -167,28 +165,24 @@ export function FestivalDetail({ slug }: { slug: string }) {
       </dl>
 
       <div className="mt-6 space-y-4">
+        {!f.cancelled && <>
+        {(f.description || !!f.highlights?.length || !!f.teachers?.length) && (
         <Section icon={Star} title={L("El festival", "The festival")}>
           {f.description && <p className="leading-relaxed text-slate-300">{f.description}</p>}
-          <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {!!f.highlights?.length && <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {(f.highlights ?? []).map((h) => (
               <li key={h} className="flex gap-2 text-sm text-slate-200">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-neon-magenta" /> {h}
               </li>
             ))}
-          </ul>
-          {f.organizer && (
-            <p className="mt-4 text-sm text-slate-300">
-              <strong className="text-white">{L("Organiza: ", "Organiser: ")}</strong>
-              {f.organizer}
-            </p>
-          )}
+          </ul>}
           {f.teachers && f.teachers.length > 0 && (
             <div className="mt-4">
               <h3 className="mb-2 flex flex-wrap items-center gap-1.5 text-sm font-semibold text-slate-400">
                 <UserRound className="h-4 w-4" /> {L("Profesorado", "Teachers")}
                 {f.teachersStatus === "confirmed" ? (
                   <span className="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
-                    {L("Confirmado 2027", "Confirmed 2027")}
+                    {L(`Confirmado ${f.edition}`, `Confirmed ${f.edition}`)}
                   </span>
                 ) : (
                   <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300">
@@ -196,19 +190,23 @@ export function FestivalDetail({ slug }: { slug: string }) {
                   </span>
                 )}
               </h3>
-              <ul className="flex flex-wrap gap-2">
+              {!!f.highlights?.length && <ul className="flex flex-wrap gap-2">
                 {f.teachers.map((t) => (
                   <li key={t} className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm">
                     {t}
                   </li>
                 ))}
-              </ul>
+              </ul>}
               {f.teachersNote && <p className="mt-2 text-xs text-slate-500">{f.teachersNote}</p>}
             </div>
           )}
         </Section>
+        )}
 
-        <Section icon={Euro} title={L(`Precios (${f.priceYear})`, `Prices (${f.priceYear})`)}>
+        <Section icon={Euro} title={f.priceYear === "—" ? L("Precios", "Prices") : L(`Precios (${f.priceYear})`, `Prices (${f.priceYear})`)}>
+          {f.priceYear !== "—" && !/2027|2026–27/.test(f.priceYear) && (
+            <p className="mb-2 text-sm text-amber-300">{L("Importes de referencia. Las tarifas de 2027 están por confirmar.", "Reference prices only. Rates for 2027 are unconfirmed.")}</p>
+          )}
           <table className="w-full text-sm">
             <tbody className="divide-y divide-white/5">
               {f.prices.map((p) => (
@@ -216,7 +214,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
                   <th scope="row" className="py-2.5 pr-4 text-left align-top font-semibold text-slate-200">
                     {p.label}
                   </th>
-                  <td className="py-2.5 text-slate-300">{p.value}</td>
+                  <td className="py-2.5 text-slate-300">{p.value.startsWith("Desconocido") ? L("Precio sin confirmar", "Price unconfirmed") : p.value}</td>
                 </tr>
               ))}
             </tbody>
@@ -224,8 +222,8 @@ export function FestivalDetail({ slug }: { slug: string }) {
           {f.priceNote && <p className="mt-3 text-sm text-slate-400">💡 {f.priceNote}</p>}
           <p className="mt-3 text-xs text-slate-500">
             {L(
-              "Los precios cambian por tramos (early bird → late). Confírmalos siempre en la web oficial antes de pagar.",
-              "Prices change by tiers (early bird → late). Always confirm on the official site before paying."
+              "Comprueba el precio vigente, la disponibilidad y qué incluye el pase antes de pagar.",
+              "Check the current price, availability and what the pass includes before paying."
             )}
           </p>
         </Section>
@@ -287,8 +285,8 @@ export function FestivalDetail({ slug }: { slug: string }) {
           </dl>
           <p className="mt-3 text-xs text-slate-500">
             {L(
-              "Las rutas aéreas cambian por temporada: compruébalas en el buscador antes de reservar.",
-              "Flight routes change by season: check a flight search before booking."
+              "Las rutas y los tiempos de viaje son orientativos. Comprueba los horarios y las conexiones para tus fechas.",
+              "Routes and travel times are indicative. Check timetables and connections for your dates."
             )}
           </p>
         </Section>
@@ -319,24 +317,25 @@ export function FestivalDetail({ slug }: { slug: string }) {
             </div>
           </div>
           <p className="mt-5 flex gap-2 rounded-2xl bg-white/[0.04] p-3 text-sm text-slate-300">
-            <CloudSun className="h-5 w-5 shrink-0 text-amber-300" /> {city.climate}
+            <CloudSun className="h-5 w-5 shrink-0 text-amber-300" /> <span>{L("Clima orientativo", "Typical weather")} · {city.climate}</span>
           </p>
         </Section>
         )}
 
         <BudgetCalculator festival={f} />
+        </>}
 
         <NewsletterCta />
 
         <footer className="space-y-3 rounded-3xl border border-white/10 p-5 text-xs text-slate-500">
           <OrganizerNote />
           <p>
-            {L("Datos verificados el", "Data verified on")} {f.verified}.{" "}
+            {L("Ficha revisada el", "Entry reviewed on")} {f.verified}.{" "}
             {L("Fuentes:", "Sources:")}{" "}
             {f.sources.map((s, i) => (
               <span key={s}>
-                <a href={s} target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-300">
-                  {new URL(s).hostname}
+                <a href={s} target="_blank" rel="noopener noreferrer" className="break-all underline hover:text-slate-300">
+                  {new URL(s).hostname}{f.sources.filter(u => new URL(u).hostname === new URL(s).hostname).length > 1 ? new URL(s).pathname : ""}
                 </a>
                 {i < f.sources.length - 1 ? ", " : ""}
               </span>

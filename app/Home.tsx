@@ -4,15 +4,16 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { ArrowRight, BookOpen, CalendarDays, Compass, Globe2, Heart, Map, Search, Sparkles, Stamp } from "lucide-react";
+import { ArrowRight, BookOpen, ChevronDown, CalendarDays, Compass, Globe2, Heart, Map, Search, Sparkles, Stamp } from "lucide-react";
 import { FestivalCard } from "@/components/festival/FestivalCard";
 import { Countdown } from "@/components/festival/Countdown";
 import { Poster } from "@/components/festival/bits";
 import { useInstall } from "@/components/shell/InstallPrompt";
+import { Manifesto } from "@/components/Manifesto";
 import { NewsletterCta } from "@/components/NewsletterCta";
 import { Button } from "@/components/ui/button";
 import { withBase } from "@/lib/base-path";
-import { activeFestivals, festivals, flagEmoji, getCity, upcoming } from "@/lib/festivals";
+import { activeFestivals, countryCount, flagEmoji, getCity, upcoming } from "@/lib/festivals";
 import { formatRange } from "@/lib/format";
 import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
@@ -27,16 +28,16 @@ export function Home() {
   const { canInstall, install } = useInstall();
 
   const next = upcoming(today);
-  const nextConfirmed = next.find((f) => f.dateStatus === "confirmed" && f.start > today) ?? next[0];
-  const nextFav = next.find((f) => favorites.includes(f.slug));
+  const nextConfirmed = next.find((f) => f.dateStatus === "confirmed" && f.start > today);
+  const nextFav = next.find((f) => f.start > today && favorites.includes(f.slug));
   const soon = next.slice(0, 8);
   const spain = activeFestivals.filter((f) => f.region === "espana").length;
-  const countries = new Set(festivals.map((f) => f.country)).size;
+  const countries = countryCount(activeFestivals.filter(f => f.region === "europa"));
 
   const tiles = [
     { href: "/explorar/?filtro=espana", icon: Sparkles, es: "Nacionales", en: "Spain", d: L(`${spain} en España`, `${spain} in Spain`) },
-    { href: "/explorar/?filtro=europa", icon: Globe2, es: "Gigantes europeos", en: "European giants", d: L(`${countries} países`, `${countries} countries`) },
-    { href: "/explorar/?filtro=favorites", icon: Heart, es: "Favoritos", en: "Favourites", d: L("Los que sigues", "The ones you follow") },
+    { href: "/explorar/?filtro=europa", icon: Globe2, es: "Resto de Europa", en: "Rest of Europe", d: L(`${countries} países`, `${countries} countries`) },
+    { href: "/explorar/?filtro=favorites", icon: Heart, es: "Favoritos", en: "Favourites", d: L("Los que guardas", "Saved festivals") },
     { href: "/agenda/", icon: CalendarDays, es: "Agenda", en: "Calendar", d: L("Mes a mes", "Month by month") },
   ];
 
@@ -73,30 +74,47 @@ export function Home() {
             <span className="mt-2 block text-2xl font-extrabold tracking-[0.25em] text-white/90 sm:text-4xl">2027</span>
           </motion.h1>
           <p className="mx-auto mt-5 max-w-xl text-balance text-slate-300 sm:text-lg">
-            {L("El calendario de West Coast Swing de España y Europa, de enero a diciembre de 2027.", "The West Coast Swing calendar for Spain and Europe, January to December 2027.")}
+            {L("Festivales de West Coast Swing en España y el resto de Europa.", "West Coast Swing festivals in Spain and across Europe.")}
           </p>
           <p className="mx-auto mt-5 inline-flex flex-wrap justify-center gap-x-2 rounded-full border border-white/15 bg-white/5 px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-slate-200 backdrop-blur sm:text-xs">
-            <span>Edición Especial WCS Levante</span>
+            <span>{L("Edición de WCS Levante", "WCS Levante edition")}</span>
             <span className="text-neon-magenta">|</span>
             <span>LOBAILAO</span>
           </p>
 
+          <details className="group mx-auto mt-5 max-w-xl rounded-2xl border border-white/15 bg-card text-left">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center gap-3 px-4 py-3 text-sm font-bold text-cyan-300 [&::-webkit-details-marker]:hidden">
+              <BookOpen size={18} aria-hidden />
+              <span className="group-open:hidden">{L("Leer el manifiesto de WCS Levante", "Read the WCS Levante manifesto")}</span>
+              <span className="hidden group-open:inline">{L("Cerrar el manifiesto", "Close the manifesto")}</span>
+              <ChevronDown size={18} className="ml-auto shrink-0 group-open:rotate-180" aria-hidden />
+            </summary>
+            <div className="border-t p-5 sm:p-7">
+              <Manifesto />
+              <button type="button" className="mt-5 min-h-11 font-bold text-cyan-300 underline" onClick={e => {
+                const details = e.currentTarget.closest("details")!;
+                details.open = false;
+                details.querySelector("summary")?.focus({ preventScroll: true });
+                details.scrollIntoView({ block: "center" });
+              }}>{L("Cerrar y seguir en el Passport", "Close and continue in Passport")}</button>
+            </div>
+          </details>
           <form
             role="search"
             onSubmit={(e) => {
               e.preventDefault();
               router.push(`/explorar/${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ""}`);
             }}
-            className="mx-auto mt-8 flex max-w-lg gap-2"
+            className="mx-auto mt-4 flex max-w-xl gap-2"
           >
-            <label className="relative flex-1">
+            <label className="relative min-w-0 flex-1">
               <span className="sr-only">{L("Buscar festivales", "Search festivals")}</span>
               <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
                 type="search"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder={L(`Busca entre ${activeFestivals.length} festivales…`, `Search ${activeFestivals.length} festivals…`)}
+                placeholder={L("Festival o ciudad…", "Festival or city…")}
                 className="h-12 w-full rounded-full border border-white/15 bg-slate-950/60 pl-11 pr-4 text-base text-white placeholder:text-slate-500 backdrop-blur focus:border-neon-cyan focus:outline-none"
               />
             </label>
@@ -108,7 +126,7 @@ export function Home() {
             <Link href="/agenda/" className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-300 hover:text-white">
               <CalendarDays className="h-4 w-4 text-neon-cyan" /> {L("Agenda", "Calendar")}
             </Link>
-            <Link href="/explorar/" className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-300 hover:text-white">
+            <Link href="/explorar/?vista=map" className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-300 hover:text-white">
               <Map className="h-4 w-4 text-neon-magenta" /> {L("Mapa", "Map")}
             </Link>
             <Link href="/guia/" className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-slate-300 hover:text-white">
@@ -119,7 +137,6 @@ export function Home() {
       </section>
 
       <div className="mx-auto max-w-6xl space-y-12 px-4">
-        {/* Regalo de Navidad: captación de la newsletter */}
         <NewsletterCta />
 
         {/* Próximo festival */}
@@ -129,7 +146,7 @@ export function Home() {
               <Poster festival={nextConfirmed} size="lg" className="absolute inset-0 -z-10 h-full rounded-3xl sm:h-full" />
               <div className="flex min-h-[18rem] flex-col justify-end gap-3 p-5 pt-24 sm:p-8 sm:pt-28">
                 <p id="next-title" className="text-xs font-bold uppercase tracking-[0.25em] text-white/80">
-                  {L("Próximo festival", "Next festival")}
+                  {L("Próxima fecha confirmada", "Next confirmed date")}
                 </p>
                 <h2 className="font-display text-3xl font-black text-white drop-shadow sm:text-4xl">{nextConfirmed.name}</h2>
                 <p className="font-semibold text-white/90">
@@ -147,7 +164,7 @@ export function Home() {
             <div className="min-w-0 flex-1">
               <p className="text-xs font-bold uppercase tracking-widest text-neon-magenta">{L("Tu próximo favorito", "Your next favourite")}</p>
               <p className="truncate font-display font-bold">
-                {flagEmoji(nextFav.countryCode)} {nextFav.name} · {formatRange(nextFav, lang)}
+                {flagEmoji(nextFav.countryCode)} {nextFav.name} · {formatRange(nextFav, lang)}{nextFav.dateStatus === "tentative" && L(" · Por confirmar"," · TBC")}
               </p>
             </div>
             <ArrowRight className="h-5 w-5 text-slate-400" />
@@ -188,8 +205,8 @@ export function Home() {
         <section className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {[
             { href: "/pasaporte/", icon: Stamp, t: L("Tu pasaporte", "Your passport"), d: L("Favoritos, sellos de los festivales a los que vas y presupuesto.", "Favourites, stamps for festivals you attend and budget.") },
-            { href: "/agenda/", icon: CalendarDays, t: L("Calendario sincronizado", "Synced calendar"), d: L("Suscríbete y tendrás toda la temporada en tu móvil.", "Subscribe and get the whole season on your phone.") },
-            { href: "/explorar/", icon: Compass, t: L("Mapa de Europa", "Map of Europe"), d: L("Mira qué festivales tienes más cerca de casa.", "See which festivals are closest to home.") },
+            { href: "/agenda/", icon: CalendarDays, t: L("Calendario de festivales", "Festival calendar"), d: L("Suscríbete y tendrás toda la temporada en tu móvil.", "Subscribe and get the whole season on your phone.") },
+            { href: "/explorar/?vista=map", icon: Compass, t: L("Mapa de Europa", "Map of Europe"), d: L("Mira qué festivales tienes más cerca de casa.", "See which festivals are closest to home.") },
           ].map((x) => (
             <Link key={x.href + x.t} href={x.href} className="glass rounded-3xl p-5 hover:border-neon-cyan/40">
               <x.icon className="h-6 w-6 text-neon-magenta" />
@@ -205,7 +222,7 @@ export function Home() {
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta font-display text-sm font-black text-snow">WCS</span>
             <div className="flex-1">
               <p className="font-display text-lg font-bold">{L("Llévalo siempre contigo", "Take it everywhere")}</p>
-              <p className="text-sm text-slate-400">{L("Instala el Passport en tu móvil: se abre como una app y funciona sin conexión.", "Install the Passport on your phone: it opens like an app and works offline.")}</p>
+              <p className="text-sm text-slate-400">{L("Puedes consultar las fichas guardadas sin conexión. El mapa y los enlaces externos necesitan internet.", "Cached listings are available offline. The map and external links need internet.")}</p>
             </div>
             <Button onClick={install}>{L("Añadir a inicio", "Add to home screen")}</Button>
           </section>
@@ -224,7 +241,7 @@ export function Home() {
           <p className="mt-2">WCS Levante · Asociación Cultural LOBAILAO</p>
           <p className="mt-1">
             <Link href="/comunidad/" className="underline hover:text-slate-300">
-              {L("Comunidad y créditos", "Community & credits")}
+              {L("Manifiesto y comunidad", "Manifesto & community")}
             </Link>
           </p>
         </footer>

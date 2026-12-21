@@ -1,14 +1,9 @@
-/**
- * Configuración editable del sitio.
- * Para activar el botón de donaciones, pon aquí el enlace (Ko-fi, PayPal.me, Bizum de la asociación, etc.).
- */
 export const site = {
   name: "West Coast Swing Passport 2027",
   shortName: "WCS Passport",
   editor: "Raymon Bilbao",
   community: "WCS Levante",
   association: "Asociación Cultural LOBAILAO",
-  donationUrl: null as string | null,
   /** Email público: organizadores, correcciones y privacidad. */
   contactEmail: "info@wcslevante.es" as string | null,
   /** Responsable del tratamiento de datos (política de privacidad y formulario). */
@@ -29,6 +24,4 @@ export const site = {
     whatsapp: "https://chat.whatsapp.com/CEWS2XSNzgLJOCChcmEPNH",
     instagram: "https://www.instagram.com/levantewestcoastswing/",
   },
-  cities: ["Cartagena", "Murcia", "Alicante", "Torrevieja"],
-  dataVerified: "2026-12-01",
 };

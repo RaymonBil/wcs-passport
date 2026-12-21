@@ -24,7 +24,7 @@ if (parseErrors.length) {
   process.exit(1);
 }
 
-const unknownPrice = (f) => f.priceRefEUR === undefined && f.prices.every((p) => /desconocid|unknown/i.test(p.value));
+const unknownPrice = (f) => f.priceRefEUR === undefined && f.prices.some((p) => /desconocid|unknown|precios por anunciar/i.test(p.value));
 const active = festivals.filter((f) => !f.cancelled);
 
 const checks = [

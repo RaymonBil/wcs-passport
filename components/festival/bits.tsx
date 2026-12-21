@@ -32,7 +32,7 @@ export function Poster({ festival, size = "md", className }: { festival: Festiva
       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-transparent" />
       {size === "sm" ? (
         <div className="absolute inset-0 flex flex-col items-center justify-center text-white">
-          <span className="font-display text-2xl font-black leading-none">{s.getDate()}</span>
+          <span className="font-display text-2xl font-black leading-none">{festival.cancelled ? "×" : festival.dateStatus === "tentative" ? "≈" : s.getDate()}</span>
           <span className="text-[10px] font-bold uppercase tracking-widest">{month}</span>
         </div>
       ) : (
@@ -130,10 +130,10 @@ export function StatusBadges({ festival }: { festival: Festival }) {
       {!festival.cancelled && !past && inCalendar && (
         <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
           <CalendarCheck className="h-3 w-3" />
-          {L("Añadido a tu calendario", "Added to your calendar")}
+          {L("Exportado", "Exported")}
         </span>
       )}
-      {past && (
+      {past && !festival.cancelled && festival.dateStatus === "confirmed" && (
         <span className="rounded-full border border-white/15 bg-white/5 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">
           {L("Finalizado", "Finished")}
         </span>

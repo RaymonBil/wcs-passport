@@ -68,11 +68,13 @@ function vevent(f) {
     `URL:${url}`,
     `STATUS:${f.cancelled ? "CANCELLED" : tentative ? "TENTATIVE" : "CONFIRMED"}`,
     "TRANSP:TRANSPARENT",
-    "BEGIN:VALARM",
-    "ACTION:DISPLAY",
-    `DESCRIPTION:${escape(`¡Quedan 2 semanas para ${f.name}! Prepara la maleta 🕺💃`)}`,
-    "TRIGGER:-P14D",
-    "END:VALARM",
+    ...(tentative || f.cancelled ? [] : [
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      `DESCRIPTION:${escape(`¡Quedan 2 semanas para ${f.name}! Prepara la maleta 🕺💃`)}`,
+      "TRIGGER:-P14D",
+      "END:VALARM",
+    ]),
     "END:VEVENT",
   ];
 }
@@ -138,7 +140,7 @@ const llms = [
   "",
   ...festivals.map(
     (f) =>
-      `- [${f.name} ${f.edition}](${SITE_URL}/festival/${f.slug}/): ${f.start} a ${f.end}${f.dateStatus === "tentative" ? " (fecha estimada)" : ""}, ${f.venue ?? "sede por anunciar"}, ${f.country}. ${f.wsdc === "none" ? "Sin puntos WSDC" : f.wsdc === "listed" ? "WSDC" : `WSDC ${f.wsdc}`}. ${f.summary.es}`
+      `- [${f.name} ${f.edition}](${SITE_URL}/festival/${f.slug}/): ${f.cancelled ? "edición cancelada" : f.start + " a " + f.end + (f.dateStatus === "tentative" ? " (fecha estimada)" : "")}, ${f.venue ?? "sede por anunciar"}, ${f.country}. ${f.wsdc === "none" ? "WSDC sin verificar" : f.wsdc === "listed" ? "WSDC" : `WSDC ${f.wsdc}`}. ${f.summary.es}`
   ),
   "",
 ].join("\n");

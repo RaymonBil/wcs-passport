@@ -7,12 +7,12 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 
 ## Qué incluye
 
-- **100 festivales activos de enero a diciembre de 2027**: fechas (confirmadas o, si aún no hay, las de la edición anterior), sede, organización, profesorado (confirmado o pendiente), tipo WSDC, precios cuando constan, distancia aproximada desde Madrid o Barcelona y fuentes.
+- **100 ediciones no canceladas en 20 países para la temporada 2027**: fechas confirmadas o estimadas a partir de la edición anterior, sede, organización, profesorado (confirmado o pendiente), tipo WSDC, precios cuando constan, distancia aproximada desde Madrid o Barcelona y fuentes.
 - **Explorar:** buscador tolerante a erratas, filtros (país, mes, tipo, confirmados…), orden por fecha/distancia/precio y vista en **cuadrícula, lista o mapa**.
-- **Agenda** mes a mes y **calendario suscribible** (`calendario.ics`) que se actualiza solo; botón «Al calendario» en cada festival (Google Calendar o `.ics`).
+- **Agenda** mes a mes y **calendario suscribible** (`calendario.ics`) que se actualiza cuando la aplicación lo sincroniza. Botón «Al calendario» en las ediciones no canceladas (Google Calendar o `.ics`).
 - **Mi Pasaporte:** favoritos, sellos de festivales asistidos (con estadísticas), checklist de maleta y presupuesto de temporada. Se guarda en el dispositivo.
 - **Guía** para principiantes: WSDC, divisiones y puntos, primer Jack & Jill, ahorro, glosario.
-- **Comunidad:** manifiesto, carta del editor, QR de redes y apoyo al proyecto.
+- **Comunidad:** manifiesto y carta del editor, también disponibles en Inicio, y códigos QR de la comunidad.
 - Español / inglés, compartir, QR por festival, instalable en el móvil y **funciona sin conexión**.
 - **Datos abiertos** para otras apps e IAs: [`festivals.json`](https://raymonbil.github.io/wcs-passport/festivals.json) y [`llms.txt`](https://raymonbil.github.io/wcs-passport/llms.txt). Instrucciones para asistentes de código en [`AGENTS.md`](AGENTS.md).
 
@@ -22,7 +22,7 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 |---|---|
 | Festivales | `data/festivals/*.json` (un archivo por zona) |
 | Guías de ciudad | `data/cities.json` (`cityId` de cada festival) |
-| Enlaces, donaciones, email | `data/site.ts` (`donationUrl`, `contactEmail`) |
+| Enlaces y contacto | `data/site.ts` (`links`, `contactEmail`) |
 | Checklist de maleta | `data/checklist.ts` |
 
 Cada festival tiene `dateStatus`: `confirmed` o `tentative` (fecha estimada; se muestra «Por confirmar»).

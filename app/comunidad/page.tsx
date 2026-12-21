@@ -3,7 +3,7 @@ import { Community } from "./Community";
 
 export const metadata: Metadata = {
   title: "Comunidad",
-  description: "WCS Levante y la Asociación Cultural LOBAILAO: clases en Cartagena, Murcia, Alicante y Torrevieja.",
+  description: "Manifiesto de WCS Levante, carta del editor y enlaces de la comunidad.",
 };
 
 export default function CommunityPage() {

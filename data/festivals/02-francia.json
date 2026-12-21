@@ -16,14 +16,11 @@
     "end": "2027-01-17",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "Provenza",
       "patrimonio romano",
       "invierno"
     ],
-    "beginner": 4,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Full Pass",
@@ -44,22 +41,17 @@
       "Joshua & Maïna"
     ],
     "summary": {
-      "es": "WSDC en Nîmes, la «Roma francesa», a 3 horas en tren desde Barcelona.",
-      "en": "WSDC event in Nîmes, the 'French Rome', 3 hours by train from Barcelona."
+      "es": "Avignon City Swing se celebra en Nîmes del 15 al 17 de enero de 2027.",
+      "en": "Avignon City Swing takes place in Nîmes from 15 to 17 January 2027."
     },
-    "description": "A pesar del nombre, el Avignon City Swing se celebra en Nîmes. Es un evento WSDC de tamaño medio con profesores de primer nivel, en una ciudad llena de patrimonio romano y con la Provenza a un paso. Muy bien conectado con España por tren.",
-    "highlights": [
-      "Tren directo desde Barcelona (≈ 3 h).",
-      "Profesores: Philippe & Florencia y Joshua & Maïna.",
-      "Primer evento WSDC del año en el sur de Francia."
-    ],
-    "levanteTip": "Combina AVE a Barcelona y tren a Nîmes: sin aeropuertos y con vistas. Una buena alternativa barata a los grandes eventos de enero.",
+    "description": "La organización anuncia tres fiestas y cuatro parejas de profesores. La dirección publicada es 202 rue Nicolas Ledoux, Nîmes.",
+    "levanteTip": "Busca el alojamiento y el transporte en Nîmes, aunque el nombre del festival mencione Aviñón.",
     "access": "Desde la estación de Nîmes, taxi o bus urbano (≈ 15 min).",
     "sources": [
       "https://www.avignoncityswing.com/",
       "https://www.thibaultandnicole.com/events/avignon-city-swing/"
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-21",
     "organizer": "Rocking Club Avignonnais",
     "teachersStatus": "confirmed",
     "teachersNote": "Equipo que aparece en la web de la edición 2027. Se celebra en Nimes (202, rue Nicolas Ledoux)."
@@ -82,14 +74,11 @@
     "dateStatus": "confirmed",
     "dateNote": "La WSDC lo lista hasta el 25 de enero.",
     "wsdc": "trial",
-    "size": "mediano",
     "tags": [
       "hotel",
       "París",
       "invierno"
     ],
-    "beginner": 3,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Full Pass",
@@ -112,16 +101,10 @@
     "priceRefEUR": 160,
     "website": "https://swing-in-paris.com/en",
     "summary": {
-      "es": "Evento WSDC Trial en pleno París, en el mismo hotel que el Paris Swing Classic.",
-      "en": "WSDC Trial event in central Paris, at the same hotel as Paris Swing Classic."
+      "es": "Evento WSDC Trial en París, cerca del Arco del Triunfo.",
+      "en": "WSDC Trial event in Paris near the Arc de Triomphe."
     },
-    "description": "Swing In Paris es un evento WSDC en fase Trial (los puntos cuentan igual) que se celebra en Le Méridien, junto al Arco del Triunfo. Ofrece varios tipos de pase, incluido uno social sin competición, y habitaciones en el propio hotel.",
-    "highlights": [
-      "A pasos del Arco del Triunfo y los Campos Elíseos.",
-      "Pase Social para quien no quiere competir.",
-      "Habitaciones en el hotel sede, reservables con el pase."
-    ],
-    "levanteTip": "Si vas a París, elige entre este y el Paris Swing Classic (un mes después, mismo hotel). Swing In Paris suele ser algo más tranquilo.",
+    "description": "El festival distingue entre Social Pass y Party Pass. Si quieres asistir a clases, comprueba qué pase incluye los talleres.",
     "access": "Metro Porte Maillot (línea 1) y RER C/E. Desde CDG, RER B + metro o el autobús Roissybus.",
     "sources": [
       "https://swing-in-paris.com/en",
@@ -159,14 +142,10 @@
     "dateStatus": "confirmed",
     "dateNote": "Algunos listados lo alargan hasta el 1 de marzo.",
     "wsdc": "registry",
-    "size": "grande",
     "tags": [
       "hotel",
-      "París",
-      "nivel alto"
+      "París"
     ],
-    "beginner": 3,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Full Pass",
@@ -185,16 +164,9 @@
     "priceRefEUR": 170,
     "website": "https://parisswingclassic.com/",
     "summary": {
-      "es": "Gran WSDC parisino con unos 2.000 m² de pista en un cuatro estrellas junto a los Campos Elíseos.",
-      "en": "Major Parisian WSDC event with about 2,000 m² of dance floor in a 4-star hotel by the Champs-Élysées."
+      "es": "Festival de West Coast Swing cerca de los Campos Elíseos, en París.",
+      "en": "West Coast Swing festival near the Champs-Élysées in Paris."
     },
-    "description": "El Paris Swing Classic es uno de los grandes eventos franceses del registro WSDC: una pista enorme, nivel muy alto y habitaciones con descuento para los asistentes en el propio hotel.",
-    "highlights": [
-      "Alrededor de 2.000 m² de pista.",
-      "Habitaciones premium con descuento para asistentes.",
-      "Descuentos del 50 % para All-Stars, juniors y overseas."
-    ],
-    "levanteTip": "Reserva el super bird en cuanto abra: las tarifas suben rápido.",
     "access": "Metro Porte Maillot (línea 1) y RER C/E.",
     "sources": [
       "https://parisswingclassic.com/",
@@ -234,14 +206,11 @@
     "dateStatus": "confirmed",
     "dateNote": "La WSDC lo lista hasta el 22 de marzo.",
     "wsdc": "registry",
-    "size": "grande",
     "tags": [
       "gastronomía",
       "shows",
       "routines"
     ],
-    "beginner": 3,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Full Pass (2026)",
@@ -262,19 +231,12 @@
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 180,
-    "priceNote": "El early bird suele abrir el 1 de diciembre del año anterior.",
     "website": "https://www.west-in-lyon.fr/",
     "summary": {
-      "es": "Uno de los grandes WSDC franceses de primavera, en la capital gastronómica de Francia.",
-      "en": "One of France's big spring WSDC events, in the country's food capital."
+      "es": "Competición WSDC, Jack & Jill y Strictly en Lyon.",
+      "en": "WSDC event featuring Jack & Jill and Strictly in Lyon."
     },
-    "description": "West In Lyon reúne workshops, fiestas, competiciones (Jack & Jill, Strictly y Routines) y shows. La comunidad lionesa es muy activa, y el evento combina nivel competitivo alto con una ciudad ideal para comer bien.",
-    "highlights": [
-      "Jack & Jill, Strictly y Routines.",
-      "Shows de profesionales.",
-      "Lyon: bouchons, Vieux Lyon y TGV directo desde Barcelona."
-    ],
-    "levanteTip": "España es país fronterizo con Francia, así que no aplica el Foreign Pass. Aun así, el early bird de diciembre es buena opción. Barcelona–Lyon en TGV directo tarda unas 5 horas.",
+    "levanteTip": "Antes de elegir el Foreign Pass, consulta qué países admite la organización y qué documento solicita.",
     "access": "Lyon tiene metro y tranvía excelentes. Desde el aeropuerto, Rhônexpress hasta Part-Dieu.",
     "sources": [
       "https://www.west-in-lyon.fr/pass-1",
@@ -300,14 +262,11 @@
     "dateStatus": "confirmed",
     "dateNote": "Fechas publicadas en la web oficial (16–18 de abril de 2027).",
     "wsdc": "registry",
-    "size": "boutique",
     "tags": [
       "regional",
       "hotel",
       "Atlántico"
     ],
-    "beginner": 4,
-    "costLevel": 1,
     "prices": [
       {
         "label": "Full Pass (2025)",
@@ -319,23 +278,16 @@
     "priceNote": "La edición 2025 no tuvo competiciones WSDC (hubo Jack & Jill no oficial). Comprueba el formato de 2027.",
     "website": "https://www.westynantes.com/",
     "summary": {
-      "es": "Evento regional asequible en Nantes, con la técnica de la escuela francesa.",
-      "en": "Affordable regional event in Nantes, showcasing French technique."
+      "es": "Encuentro de West Coast Swing en Nantes del 16 al 18 de abril de 2027.",
+      "en": "West Coast Swing in Nantes from 16 to 18 April 2027."
     },
-    "description": "Westy Nantes es un evento regional sólido en un hotel de la zona de la Beaujoire. Tiene precio contenido y tamaño manejable, buenos para ganar experiencia lejos de las grandes multitudes.",
-    "highlights": [
-      "Uno de los pases más baratos del circuito francés.",
-      "Ambiente de comunidad.",
-      "Nantes: creativa, verde y muy cómoda."
-    ],
-    "levanteTip": "Confirma antes si habrá puntos WSDC en 2027. Si buscas sobre todo bailar y aprender, merece la pena igualmente.",
     "access": "Tranvía línea 1 (Beaujoire) desde el centro. Desde el aeropuerto, navette al centro y tranvía.",
     "sources": [
       "https://www.yourdancebuddy.com/events/westy-nantes-2027",
       "https://www.danceplace.com/index/no/14610/Westy+Nantes-2025-Nantes-France-West+Coast+Swing+Dance+event",
       "https://www.westynantes.com/"
     ],
-    "verified": "2026-12-01"
+    "verified": "2026-12-21"
   },
   {
     "slug": "french-open-wcs",
@@ -355,15 +307,11 @@
     "dateStatus": "confirmed",
     "dateNote": "La WSDC lo lista del 5 al 10 de mayo de 2027 (incluye días de intensivos); la web oficial aún no muestra la edición 2027.",
     "wsdc": "registry",
-    "size": "masivo",
     "tags": [
-      "nivel élite",
       "routines",
       "intensivos",
       "París"
     ],
-    "beginner": 2,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pases",
@@ -373,16 +321,10 @@
     "priceYear": "—",
     "website": "https://westiehub.dance/events/french-open-2027",
     "summary": {
-      "es": "Uno de los tres grandes de Europa: nivel élite y escaparate de routines antes de la temporada estadounidense.",
-      "en": "One of Europe's big three: elite level and a showcase of routines ahead of the US season."
+      "es": "Competición de West Coast Swing y talleres en París.",
+      "en": "West Coast Swing competitions and workshops in Paris."
     },
-    "description": "El French Open es, con BudaFest y el UK Championships, uno de los eventos de referencia en Europa. Aquí muchos competidores estrenan sus routines antes de viajar a Estados Unidos, y el nivel de las finales es altísimo. Además del pase normal, ofrece días extra de formación intensiva.",
-    "highlights": [
-      "Finales de nivel élite.",
-      "Estreno de routines de la temporada.",
-      "Días de intensivo extra antes del evento."
-    ],
-    "levanteTip": "No es el mejor sitio para tu primer Jack & Jill (preliminares masivas), pero ir a verlo y tomar los intensivos es una experiencia brutal.",
+    "levanteTip": "Si quieres asistir a un intensivo, comprueba el día, los requisitos de nivel y el precio por separado.",
     "access": "París tiene una red de transporte enorme. Consulta la sede exacta en la web oficial.",
     "sources": [
       "https://worldsdc.com/events-/?country=FRA",
@@ -408,15 +350,12 @@
     "dateStatus": "confirmed",
     "dateNote": "Fechas publicadas en la web oficial (14–17 de mayo de 2027), que coinciden con la WSDC.",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "Costa Azul",
       "vacaciones",
       "camping",
       "niveles sociales"
     ],
-    "beginner": 4,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Pases",
@@ -430,12 +369,6 @@
       "en": "International festival on the French Riviera by Bret & Joëlle Navarre, with WSDC and social levels."
     },
     "description": "Med in Swing es un festival WSDC con alma de vacaciones en la Riviera francesa. Los workshops tienen niveles WSDC y también niveles sociales para quien no compite, con profesores de primer nivel. El recinto está en un camping, así que el ambiente es muy relajado.",
-    "highlights": [
-      "Workshops con niveles WSDC y niveles sociales.",
-      "Costa Azul en mayo: primeros baños de la temporada.",
-      "Organizado por profesionales de referencia."
-    ],
-    "levanteTip": "Combínalo con unos días en las Calanques. Desde Barcelona, en tren vía Marsella.",
     "access": "Desde la estación de Toulon, taxi. Lo más cómodo es el coche.",
     "sources": [
       "https://worldsdc.com/events-/?country=FRA",
@@ -462,15 +395,12 @@
     "dateStatus": "confirmed",
     "dateNote": "Fechas según la WSDC y Oazis. Conviene confirmarlas en la web oficial.",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "lago",
       "Alpes",
       "premium",
       "experiencia"
     ],
-    "beginner": 3,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pass (2026)",
@@ -483,19 +413,11 @@
     ],
     "priceYear": "2026 (referencia)",
     "priceRefEUR": 190,
-    "priceNote": "En 2025 el Full Pass costaba 155 €: el precio sube cada año.",
     "website": "https://en.frenchconnectionwcs.com/",
     "summary": {
-      "es": "El festival más bonito del circuito: palacio de congresos a orillas del lago de Annecy, con los Alpes de fondo.",
-      "en": "The circuit's most scenic festival: a lakeside palace in Annecy with the Alps as backdrop."
+      "es": "West Coast Swing en el Impérial Palace, a orillas del lago de Annecy.",
+      "en": "West Coast Swing at the Impérial Palace on the shore of Lake Annecy."
     },
-    "description": "French Connection es un evento de experiencia: el paisaje importa tanto como el baile. Se celebra en el Impérial Palace, a orillas del lago de Annecy, la «Venecia de los Alpes». Hay competiciones con puntos WSDC, workshops y fiestas en uno de los entornos más espectaculares de Europa.",
-    "highlights": [
-      "Lago y montaña a pie de pista.",
-      "A 45 min de Ginebra, con vuelos directos desde casi toda España.",
-      "Ambiente premium."
-    ],
-    "levanteTip": "Alárgalo un día para bañarte en el lago o subir a Chamonix.",
     "access": "Shuttle o coche desde Ginebra (≈ 45 min). A 10 min de la estación de Annecy.",
     "sources": [
       "https://en.frenchconnectionwcs.com/hotel",
@@ -571,12 +493,12 @@
     "tags": [],
     "prices": [
       {
-        "label": "Precios",
-        "value": "Desconocido (consulta la web oficial)"
+        "label": "Pases",
+        "value": "Desconocido"
       }
     ],
     "priceYear": "2027",
-    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+    "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
     "prevEdition": "27–31 ago 2026",
     "summary": {
       "es": "Evento de West Coast Swing en Bron (Lyon).",
@@ -603,16 +525,13 @@
     "start": "2027-09-17",
     "end": "2027-09-19",
     "dateStatus": "tentative",
-    "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+    "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
     "wsdc": "trial",
-    "size": "mediano",
     "tags": [
       "campeonato",
       "aeropuerto",
       "hotel"
     ],
-    "beginner": 2,
-    "costLevel": 3,
     "prices": [
       {
         "label": "Pases",
@@ -622,15 +541,9 @@
     "priceYear": "—",
     "website": "https://www.globalgrandprixwcs.com/",
     "summary": {
-      "es": "Campeonato WSDC (Trial) en un hotel junto al aeropuerto de París-CDG.",
-      "en": "WSDC Trial championship at a Paris-CDG airport hotel."
+      "es": "Competición en la zona de París-Charles de Gaulle. Fechas de 2027 por confirmar.",
+      "en": "Competition near Paris Charles de Gaulle Airport. Dates for 2027 are unconfirmed."
     },
-    "description": "El Global Grand Prix es un campeonato con divisiones de competición, workshops y social en el Hilton de Charles de Gaulle, a pocos minutos a pie de la terminal 3. En 2026 celebró su quinto aniversario.",
-    "highlights": [
-      "Llegas en avión y bailas sin tocar el centro de París.",
-      "Formato campeonato con múltiples divisiones."
-    ],
-    "levanteTip": "Ideal para un fin de semana exprés: vuelo directo a CDG el viernes y vuelta el domingo.",
     "access": "Junto a la terminal 3 de CDG (a pie o en el tren CDGVAL).",
     "sources": [
       "https://www.globalgrandprixwcs.com/",
@@ -673,14 +586,11 @@
     "end": "2027-11-14",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "mediano",
     "tags": [
       "hotel",
       "aeropuerto",
       "sur de Francia"
     ],
-    "beginner": 4,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Pases",
@@ -690,17 +600,10 @@
     "priceYear": "2026",
     "website": "https://www.westiepinkcity.fr/",
     "summary": {
-      "es": "El WSDC del suroeste francés en un hotel junto al aeropuerto de Toulouse: workshops por niveles, J&J y Strictly.",
-      "en": "South-west France's WSDC event at a Toulouse airport hotel: leveled workshops, J&J and Strictly."
+      "es": "West Coast Swing en Toulouse. Las fechas proceden del calendario del WSDC.",
+      "en": "West Coast Swing in Toulouse. Dates from the WSDC calendar."
     },
-    "description": "Westie Pink City se presenta como el primer evento del suroeste francés en un hotel de cuatro estrellas. El programa incluye 5 horas de workshops por niveles, 2 tasters, competiciones Jack & Jill y Strictly con puntos WSDC, y sociales cada noche.",
-    "highlights": [
-      "5 h de workshops por niveles y 2 tasters.",
-      "Jack & Jill y Strictly oficiales.",
-      "Hotel a 5 minutos del aeropuerto.",
-      "Barcelona a menos de 4 horas en coche."
-    ],
-    "levanteTip": "Desde Barcelona merece la pena en coche compartido.",
+    "description": "En 2026 el programa incluía talleres por niveles, competiciones de Jack & Jill y Strictly y baile social. Comprueba el programa de 2027 antes de elegir el pase.",
     "access": "Shuttle o taxi desde el aeropuerto de Toulouse-Blagnac (≈ 5–10 min). Tranvía T2 al centro.",
     "sources": [
       "https://www.westiepinkcity.fr/",
@@ -727,14 +630,11 @@
     "end": "2027-11-14",
     "dateStatus": "confirmed",
     "wsdc": "registry",
-    "size": "boutique",
     "tags": [
       "solo styling",
       "técnica",
       "hotel"
     ],
-    "beginner": 3,
-    "costLevel": 2,
     "prices": [
       {
         "label": "Pases",
@@ -751,13 +651,7 @@
       "es": "Fin de semana WSDC centrado en el estilo individual (solo styling), con intensivo de musicalidad.",
       "en": "WSDC weekend focused on solo styling, with a musicality intensive."
     },
-    "description": "Westie's Angels es un evento WSDC con identidad propia: todo gira en torno al solo styling y la expresión individual. Hay competiciones para ponerte a prueba y workshops con profesores invitados, y un intensivo de musicalidad con Olivier & Virginie exclusivo para los participantes.",
-    "highlights": [
-      "Foco en solo styling y expresión personal.",
-      "Intensivo de musicalidad exclusivo.",
-      "Formato boutique, cerca de Lyon."
-    ],
-    "levanteTip": "Si ya llevas un año o más bailando y quieres pulir tu estilo, es una joya. Para un primer evento hay opciones más sencillas.",
+    "description": "El programa se centra en el estilo individual y la musicalidad.",
     "access": "A ≈ 20 min del centro de Lyon y ≈ 20 min del aeropuerto Saint-Exupéry. Lo más cómodo es el coche.",
     "sources": [
       "https://westiehub.dance/events/westies-angels-2026",

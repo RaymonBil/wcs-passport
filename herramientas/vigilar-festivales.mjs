@@ -16,8 +16,9 @@ const deadlines=JSON.parse(readFileSync(new URL("../marketing/plazos.json",impor
 for(const d of deadlines){
   if(!festivals.some(f=>f.slug===d.slug)||!isISODate(d.fecha)||!d.fuente?.startsWith("https://")) fail("Revisa marketing/plazos.json");
 }
+const upcomingDeadlines = slug => deadlines.filter(d => d.slug === slug && d.fecha >= today && d.fecha <= addDays(today, 45));
 const todo=festivals.filter(f=>!f.cancelled && f.end>=today && (months.includes(f.start.slice(0,7)) || f.start<=today ||
-  deadlines.some(d=>d.slug===f.slug && d.fecha>=today && d.fecha<=addDays(today,45)))).sort((a,b)=>a.start.localeCompare(b.start));
+  upcomingDeadlines(f.slug).length > 0)).sort((a,b)=>a.start.localeCompare(b.start));
 const root="salida", old={};
 if(existsSync(root)){
   const prior=readdirSync(root).filter(n=>n.startsWith("vigilancia-") && n.slice(11,21)<=today).sort((a,b)=>a.localeCompare(b,"es",{numeric:true}));
@@ -54,7 +55,8 @@ for(let i=0;i<todo.length;i+=4) results.push(...await Promise.all(todo.slice(i,i
 writeNew(join(dir,"senales.json"),JSON.stringify(results,null,2));
 const report=["# Vigilancia del Passport · "+today,"","Meses "+months.join(" · ")+" y plazos conocidos en los próximos 45 días.","","Documento interno. Cada señal requiere verificar la edición y la fuente oficial. Las páginas dinámicas, redes y errores exigen lectura manual. Una primera lectura nunca acredita una apertura reciente.",""];
 for(const x of results){
-  report.push("## "+x.name+" · "+x.start+(x.status==="confirmed"?"":" (estimada)"),"",x.state+(x.previous?" · referencia "+x.previous:""),x.link||"Falta fuente",...(x.added||[]).slice(0,6).map(t=>"- Visto · "+t),...(x.removed||[]).slice(0,3).map(t=>"- Ya no aparece · "+t),"");
+  const reminders = upcomingDeadlines(x.slug).map(d => `- ${d.fecha} · ${d.detalle} [Fuente](${d.fuente})`);
+  report.push("## "+x.name+" · "+x.start+(x.status==="confirmed"?"":" (estimada)"),"",x.state+(x.previous?" · referencia "+x.previous:""),x.link||"Falta fuente",...reminders,...(x.added||[]).slice(0,6).map(t=>"- Visto · "+t),...(x.removed||[]).slice(0,3).map(t=>"- Ya no aparece · "+t),"");
 }
 writeNew(join(dir,"revision.md"),report.join("\n"));
 console.log(dir,results.length,"seleccionados",results.filter(x=>x.lines.length).length,"con señales",results.filter(x=>x.state==="Cambio por verificar").length,"cambios por comprobar",results.filter(x=>!x.lines.length).length,"manuales");

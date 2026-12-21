@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { Backpack, Calculator, Globe2, Heart, PartyPopper, RotateCcw, Route, Stamp } from "lucide-react";
@@ -10,7 +10,7 @@ import { Countdown } from "@/components/festival/Countdown";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { checklist, checklistCount } from "@/data/checklist";
-import { type Festival, festivals, flagEmoji, getCity } from "@/lib/festivals";
+import { type Festival, countryCount, festivals, flagEmoji, getCity } from "@/lib/festivals";
 import { formatEUR, formatNumber, formatRange } from "@/lib/format";
 import { distanceKm, origins } from "@/lib/geo";
 import { useLang } from "@/lib/i18n";
@@ -40,7 +40,7 @@ function BudgetTotal({ list }: { list: Festival[] }) {
   const sum = list.reduce((n, f) => n + resolveBudget(f, origins[origin].coords, budgets[f.slug]).total, 0);
   return (
     <div className="mt-4 flex items-end justify-between rounded-2xl bg-gradient-to-r from-neon-cyan/15 to-neon-magenta/15 p-4">
-      <span className="text-sm text-slate-300">{L("Total de tu temporada", "Your season total")}</span>
+      <span className="text-sm text-slate-300">{L("Estimación de tus próximos favoritos", "Estimate for upcoming favourites")}</span>
       <span className="font-display text-3xl font-black tabular-nums">{formatEUR(sum, lang)}</span>
     </div>
   );
@@ -50,6 +50,9 @@ export function Passport() {
   const { lang, L } = useLang();
   const today = useToday();
   const [tab, setTab] = useState<Tab>("favs");
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get("tab") === "maleta") setTab("checklist");
+  }, []);
   const favorites = usePassport((s) => s.favorites);
   const attended = usePassport((s) => s.attended);
   const origin = usePassport((s) => s.origin);
@@ -59,9 +62,9 @@ export function Passport() {
 
   const favList = festivals.filter((f) => favorites.includes(f.slug));
   const upcomingFavs = favList.filter((f) => !f.cancelled && f.end >= today);
-  const nextFav = upcomingFavs[0];
+  const nextFav = upcomingFavs.find(f => f.start > today);
   const stamps = festivals.filter((f) => attended[f.slug]);
-  const countriesVisited = new Set(stamps.map((f) => f.country)).size;
+  const countriesVisited = countryCount(stamps);
   const kmTravelled = stamps.reduce((n, f) => n + distanceKm(origins[origin].coords, f.coords) * 2, 0);
   const doneCount = Object.values(checked).filter(Boolean).length;
   const progress = Math.round((doneCount / checklistCount) * 100);
@@ -85,7 +88,7 @@ export function Passport() {
             {[
               { icon: Stamp, v: stamps.length, l: L("festivales", "festivals") },
               { icon: Globe2, v: countriesVisited, l: L("países", "countries") },
-              { icon: Route, v: formatNumber(kmTravelled, lang), l: "km" },
+              { icon: Route, v: formatNumber(kmTravelled, lang), l: L("km aprox.", "est. km") },
             ].map((s) => (
               <div key={s.l} className="rounded-2xl bg-black/25 p-3 text-center backdrop-blur">
                 <s.icon className="mx-auto h-4 w-4 text-neon-cyan" />
@@ -99,14 +102,15 @@ export function Passport() {
 
       {nextFav && (
         <Link href={`/festival/${nextFav.slug}/`} className="glass mt-4 block rounded-3xl p-5 hover:border-neon-magenta/40">
-          <p className="text-xs font-bold uppercase tracking-widest text-neon-magenta">{L("Tu próximo festival", "Your next festival")}</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-neon-magenta">{L("Tu próximo favorito", "Your next favourite")}</p>
           <p className="mt-1 font-display text-xl font-bold">
             {flagEmoji(nextFav.countryCode)} {nextFav.name}
           </p>
           <p className="mb-3 text-sm text-slate-400">
             {formatRange(nextFav, lang)} · {getCity(nextFav).name}
           </p>
-          <Countdown start={nextFav.start} />
+          {nextFav.dateStatus === "confirmed" ? <Countdown start={nextFav.start} /> :
+            <span className="text-amber-300">{L("Fechas por confirmar", "Dates to be confirmed")}</span>}
         </Link>
       )}
 
@@ -120,12 +124,12 @@ export function Passport() {
               aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
               className={cn(
-                "relative flex flex-1 items-center justify-center gap-1.5 rounded-full py-2 text-xs font-semibold sm:text-sm",
+                "relative flex flex-auto items-center justify-center gap-1 rounded-full py-2 text-[11px] font-semibold min-[380px]:text-xs sm:gap-1.5 sm:text-sm",
                 tab === t.id ? "text-snow" : "text-slate-400"
               )}
             >
               {tab === t.id && <motion.span layoutId="pass-tab" className="absolute inset-0 -z-10 rounded-full bg-gradient-to-r from-neon-cyan/80 to-neon-magenta/80" />}
-              <t.icon className="h-4 w-4" />
+              <t.icon className="hidden h-4 w-4 min-[380px]:block" />
               <span>{t.label}</span>
               {t.count ? <span className="text-[10px] opacity-80">{t.count}</span> : null}
             </button>
@@ -230,8 +234,8 @@ export function Passport() {
             <div className="glass rounded-3xl p-5">
               <p className="text-sm text-slate-400">
                 {L(
-                  "Suma de los presupuestos de tus próximos favoritos. Ajusta cada uno en su ficha.",
-                  "Sum of your upcoming favourites' budgets. Adjust each one on its page."
+                  "Revisa cada ficha antes de sumar gastos. Los importes iniciales son ejemplos y los pases sin precio cuentan como 0 € hasta que los edites.",
+                  "Check each event before planning your budget. Initial amounts are examples. Passes with unknown prices count as €0 until you edit them."
                 )}
               </p>
               <ul className="mt-3 divide-y divide-white/5">

@@ -3,7 +3,7 @@ import { Guide } from "./Guide";
 
 export const metadata: Metadata = {
   title: "Guía del competidor principiante",
-  description: "Qué es la WSDC, cómo funcionan los puntos y las divisiones, cómo preparar tu primer Jack & Jill, glosario y consejos para viajar barato.",
+  description: "Cómo consultar las reglas del WSDC, preparar tu primer Jack & Jill y organizar el viaje. Incluye un glosario de West Coast Swing.",
 };
 
 export default function GuidePage() {

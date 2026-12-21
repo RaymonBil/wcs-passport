@@ -64,7 +64,7 @@ export function BudgetCalculator({ festival }: { festival: Festival }) {
     },
     { key: "travel", label: L(`Transporte i/v desde ${origins[origin].name}`, `Return travel from ${origins[origin].name}`), hint: L("Estimación según distancia", "Estimate by distance") },
     { key: "hotelPerNight", label: L(`Alojamiento por noche (${n} noches)`, `Accommodation per night (${n} nights)`), hint: L("Por persona, habitación compartida", "Per person, shared room") },
-    { key: "foodPerDay", label: L(`Comida por día (${n + 1} días)`, `Food per day (${n + 1} days)`), hint: L("Media orientativa", "Rough average") },
+    { key: "foodPerDay", label: L(`Comida por día (${n + 1} días)`, `Food per day (${n + 1} days)`), hint: L("Por persona", "Per person") },
   ];
 
   return (
@@ -72,6 +72,9 @@ export function BudgetCalculator({ festival }: { festival: Festival }) {
       <h2 id="budget-title" className="flex items-center gap-2 font-display text-xl font-bold">
         <Calculator className="h-5 w-5 text-neon-cyan" /> {L("Calcula tu presupuesto", "Estimate your budget")}
       </h2>
+      <p className="mt-2 text-sm text-slate-300">
+        {L("El transporte, el alojamiento y la comida parten de importes de ejemplo. Sustitúyelos por tus gastos.", "Travel, accommodation and food start with example amounts. Replace them with your own costs.")}
+      </p>
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
         {fields.map((f) => (
           <label key={f.key} className="block">
@@ -138,7 +141,7 @@ export function BudgetCalculator({ festival }: { festival: Festival }) {
         </button>
       </div>
       <div className="mt-5 flex items-end justify-between gap-4 rounded-2xl bg-gradient-to-r from-neon-cyan/15 to-neon-magenta/15 p-4">
-        <span className="text-sm text-slate-300">{L("Total estimado por persona", "Estimated total per person")}</span>
+        <span className="text-sm text-slate-300">{values.pass === 0 ? L("Total sin incluir el pase", "Total excluding the pass") : L("Total estimado por persona", "Estimated total per person")}</span>
         <span className="font-display text-3xl font-black tabular-nums">{formatEUR(total, lang)}</span>
       </div>
       <p className="mt-3 flex gap-2 text-xs text-slate-500">

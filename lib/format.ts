@@ -7,6 +7,7 @@ const parse = (iso: string) => new Date(`${iso}T12:00:00`);
 
 /** «18–21 feb 2027», «29 abr – 2 may 2027» o «≈ jul 2027» si la fecha es estimada. */
 export function formatRange(f: Festival, lang: Lang) {
+  if (f.cancelled) return lang === "es" ? "Edición cancelada" : "Edition cancelled";
   const s = parse(f.start);
   const e = parse(f.end);
   const month = (d: Date) => d.toLocaleDateString(locale(lang), { month: "short" }).replace(".", "");

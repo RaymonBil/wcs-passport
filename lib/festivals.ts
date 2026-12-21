@@ -96,7 +96,12 @@ export const activeFestivals = festivals.filter((f) => !f.cancelled);
 export const nights = (f: Festival) =>
   Math.max(1, Math.round((Date.parse(f.end) - Date.parse(f.start)) / 86_400_000));
 
-export const countries = Array.from(new Set(festivals.map((f) => f.country))).sort((a, b) => a.localeCompare(b, "es"));
+// Conservamos la bandera escocesa en las fichas. Para el recuento, GB-SCT pertenece a GB.
+export const countryCount = (items: Festival[]) =>
+  new Set(items.map(f => f.countryCode.split("-")[0])).size;
+
+export const countryName = (f: Festival) => f.countryCode === "GB-SCT" ? "Reino Unido" : f.country;
+export const countries = Array.from(new Set(festivals.map(countryName))).sort((a, b) => a.localeCompare(b, "es"));
 
 /** Emoji de bandera a partir del código ISO (con soporte para Escocia). */
 export function flagEmoji(code: string) {
@@ -111,7 +116,7 @@ export const wsdcLabel: Record<WsdcType, { es: string; en: string }> = {
   registry: { es: "WSDC Registry", en: "WSDC Registry" },
   trial: { es: "WSDC Trial", en: "WSDC Trial" },
   listed: { es: "WSDC", en: "WSDC" },
-  none: { es: "Sin puntos WSDC", en: "No WSDC points" },
+  none: { es: "WSDC sin verificar", en: "WSDC unverified" },
 };
 
 export const sizeLabel: Record<FestivalSize, { es: string; en: string }> = {

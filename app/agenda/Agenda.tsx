@@ -26,8 +26,8 @@ function SubscribeCard() {
       </h2>
       <p className="mt-2 text-sm text-slate-300">
         {L(
-          "Suscríbete una vez y verás todos los festivales en tu calendario. Si cambia una fecha, se actualiza solo.",
-          "Subscribe once and every festival shows up in your calendar. If a date changes, it updates automatically."
+          "Suscríbete al calendario del Passport. Los cambios aparecerán cuando tu aplicación lo sincronice. Las fechas provisionales pueden cambiar.",
+          "Subscribe to the Passport calendar. Changes appear when your app syncs. Tentative dates may change."
         )}
       </p>
       <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
@@ -134,6 +134,8 @@ export function Agenda() {
                       <div className="w-16 shrink-0 text-center">
                         {f.dateStatus === "tentative" ? (
                           <span className="font-display text-lg font-black text-amber-300">≈</span>
+                        ) : f.start.slice(0,7) !== f.end.slice(0,7) ? (
+                          <div className="text-sm font-bold">{s.day} {s.month} –<br/>{e.day} {e.month}</div>
                         ) : (
                           <>
                             <div className="font-display text-xl font-black leading-none">

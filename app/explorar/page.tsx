@@ -3,7 +3,7 @@ import { Explorer } from "./Explorer";
 
 export const metadata: Metadata = {
   title: "Explorar festivales",
-  description: "Busca y filtra los festivales de West Coast Swing de España y Europa por fecha, país, nivel y precio.",
+  description: "Busca y filtra los festivales de West Coast Swing de España y Europa por mes, país y categoría WSDC.",
 };
 
 export default function ExplorePage() {

@@ -19,7 +19,7 @@ const ORIGIN_AIRPORT: Record<string, string> = {
 export function flightsUrl(f: Festival, originId: string) {
   const to = getCity(f).airports[0]?.code ?? f.cityId;
   const from = ORIGIN_AIRPORT[originId] ?? "MAD";
-  return `https://www.google.com/travel/flights?q=${encodeURIComponent(`Vuelos de ${from} a ${to} el ${f.start}`)}&hl=es`;
+  return `https://www.google.com/travel/flights?q=${encodeURIComponent(`Vuelos de ${from} a ${to}${f.dateStatus === "confirmed" ? " el " + f.start : ""}`)}&hl=es`;
 }
 
 /** Menú «Añadir al calendario»: Google Calendar o archivo .ics (iPhone, Outlook, Android). */
@@ -45,7 +45,7 @@ export function CalendarMenu({ festival }: { festival: Festival }) {
   return (
     <div ref={ref} className="relative">
       <Button variant="outline" onClick={() => setOpen((o) => !o)} aria-expanded={open} className={added ? "w-full border-emerald-400/50 text-emerald-300" : "w-full"}>
-        {added ? <CalendarCheck /> : <CalendarPlus />} {added ? L("En tu calendario", "In your calendar") : L("Al calendario", "Add to calendar")}
+        {added ? <CalendarCheck /> : <CalendarPlus />} {added ? L("Exportado", "Exported") : L("Al calendario", "Add to calendar")}
       </Button>
       <AnimatePresence>
         {open && (
@@ -67,6 +67,9 @@ export function CalendarMenu({ festival }: { festival: Festival }) {
             <a href={icsPath(festival.slug)} download className="block rounded-xl px-3 py-2.5 text-sm hover:bg-white/10" onClick={choose}>
               {L("iPhone / Outlook / otro (.ics)", "iPhone / Outlook / other (.ics)")}
             </a>
+            <p className="px-3 py-2 text-xs text-slate-300">
+              {L("Guarda el evento en tu calendario para completar la exportación.", "Save the event in your calendar to finish the export.")}
+            </p>
             {festival.dateStatus === "tentative" && (
               <p className="px-3 pb-2 pt-1 text-xs text-amber-300">
                 {L("Fechas estimadas: se añadirá como «Por confirmar».", "Estimated dates: it will be added as 'TBC'.")}
@@ -81,7 +84,7 @@ export function CalendarMenu({ festival }: { festival: Festival }) {
                   setOpen(false);
                 }}
               >
-                {L("Quitar la marca «En tu calendario»", "Remove the 'In your calendar' mark")}
+                {L("Quitar la marca «Exportado»", "Remove the 'Exported' mark")}
               </button>
             )}
           </motion.div>
@@ -135,7 +138,7 @@ export function WebButton({ festival }: { festival: Festival }) {
   return (
     <Button asChild className="w-full">
       <a href={festival.website} target="_blank" rel="noopener noreferrer">
-        <ExternalLink /> {L("Web oficial / Reservar", "Official site / Book")}
+        <ExternalLink /> {L("Web del festival", "Festival website")}
       </a>
     </Button>
   );
