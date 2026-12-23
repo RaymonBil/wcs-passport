@@ -1,6 +1,6 @@
 # Operación del Passport 2027
 
-El punto de entrada es `/unete/`. Antes del despliegue no se deben difundir enlaces ni usar los archivos históricos como campaña. Las piezas vigentes se revisan fuera del repositorio público.
+El punto de entrada es `https://passport.wcslevante.es/unete/`. Antes del despliegue no se deben difundir enlaces ni usar los archivos históricos como campaña. Las piezas vigentes se revisan fuera del repositorio público.
 
 La persona pide expresamente la newsletter mensual, acepta la política y proporciona el correo y su código postal español o país. El enlace por correo dura 48 horas. Solo la confirmación da paso a la solicitud de alta en Acumbamail. No se sobrescriben contactos anteriores. El acceso básico de la PWA queda guardado en cada navegador. No protege los datos públicos del catálogo.
 

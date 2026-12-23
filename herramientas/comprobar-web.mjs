@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { args, loadData, newOutDir, printList, rel, todayISO, writeNew } from "./_comun.mjs";
 
-const PUBLISHED = "https://raymonbil.github.io/wcs-passport/festivals.json";
+const { origin } = JSON.parse(readFileSync(new URL("../data/public-site.json", import.meta.url), "utf8"));
+const PUBLISHED = new URL("/festivals.json", origin).href;
 const USAGE = `Compara tus datos locales con los publicados en la web. No publica ni modifica nada.
 
 Uso:   node herramientas/comprobar-web.mjs <carpeta-data> [--web <URL o archivo festivals.json>]

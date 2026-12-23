@@ -1,4 +1,6 @@
-# Passport · Estado y pendiente (aparcado el 20 dic 2026)
+# Passport · Nota histórica del 20 de diciembre de 2026
+
+> Esta nota documenta la versión anterior. Para el acceso por confirmación, el segmento y el boletín, consulta [la operativa vigente](embudo-passport-navidad.md). El dominio oficial es https://passport.wcslevante.es/.
 
 ## Qué está hecho y publicado
 - Landing `/unete` (app/unete/Join.tsx + NewsletterForm.tsx) con el mensaje de regalo de Navidad.

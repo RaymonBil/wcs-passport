@@ -1,14 +1,14 @@
 "use client";
 
 import { Share2, Megaphone } from "lucide-react";
-import { withBase } from "@/lib/base-path";
+import publicSite from "@/data/public-site.json";
 import { site } from "@/data/site";
 import { useLang } from "@/lib/i18n";
 
 /** Comparte siempre la página pública, nunca el enlace personal. */
 export function NewsletterCta() {
   const { L } = useLang();
-  const url = "https://raymonbil.github.io" + withBase("/unete/?origen=amigos");
+  const url = new URL("/unete/?origen=amigos", publicSite.origin).href;
   return (
     <a className="glass flex items-center justify-center gap-3 rounded-2xl p-4 font-bold" target="_blank" rel="noopener noreferrer"
       href={"https://wa.me/?text="+encodeURIComponent(L("¿Qué festival hacemos juntos? Este es el Passport 2027 de WCS Levante. ", "Which festival should we go to together? Here's WCS Levante’s Passport 2027. ")+url)}>

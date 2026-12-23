@@ -15,7 +15,8 @@ const festivals = readdirSync(dataDir)
   .flatMap((f) => JSON.parse(readFileSync(join(dataDir, f), "utf8")))
   .sort((a, b) => a.start.localeCompare(b.start));
 
-const SITE_URL = process.env.SITE_URL || "https://raymonbil.github.io/wcs-passport";
+// Los enlaces compartidos apuntan a producción, también en las vistas previas.
+const { origin: SITE_URL } = JSON.parse(readFileSync(join(root, "data", "public-site.json"), "utf8"));
 
 const escape = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 

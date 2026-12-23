@@ -3,7 +3,7 @@
 Revista digital interactiva y app web instalable (PWA) con los festivales de West Coast Swing de España y Europa.
 Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 
-**Web publicada:** https://raymonbil.github.io/wcs-passport/
+**Web publicada:** https://passport.wcslevante.es/
 
 ## Qué incluye
 
@@ -14,7 +14,7 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 - **Guía** para principiantes: WSDC, divisiones y puntos, primer Jack & Jill, ahorro, glosario.
 - **Comunidad:** manifiesto y carta del editor, también disponibles en Inicio, y códigos QR de la comunidad.
 - Español / inglés, compartir, QR por festival, instalable en el móvil y **funciona sin conexión**.
-- **Datos abiertos** para otras apps e IAs: [`festivals.json`](https://raymonbil.github.io/wcs-passport/festivals.json) y [`llms.txt`](https://raymonbil.github.io/wcs-passport/llms.txt). Instrucciones para asistentes de código en [`AGENTS.md`](AGENTS.md).
+- **Datos abiertos** para otras apps e IAs: [`festivals.json`](https://passport.wcslevante.es/festivals.json) y [`llms.txt`](https://passport.wcslevante.es/llms.txt). Instrucciones para asistentes de código en [`AGENTS.md`](AGENTS.md).
 
 ## Editar los datos (sin tocar el diseño)
 
@@ -26,7 +26,7 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 | Checklist de maleta | `data/checklist.ts` |
 
 Cada festival tiene `dateStatus`: `confirmed` o `tentative` (fecha estimada; se muestra «Por confirmar»).
-Al hacer push a `main`, la web se reconstruye y publica sola.
+Cloudflare Pages publica desde `main` en la raíz del dominio, con `npm run build` y la carpeta `out/`. Deja `NEXT_PUBLIC_BASE_PATH` vacío en producción. La URL pública para compartir, calendarios y catálogo se define en `data/public-site.json`.
 
 ## Herramientas
 
@@ -36,6 +36,7 @@ Al hacer push a `main`, la web se reconstruye y publica sola.
 | `node herramientas/lista-revision.mjs data` | Lista de fichas que conviene actualizar |
 | `node herramientas/pasar-ediciones.mjs data` | Propone la edición siguiente de los festivales ya celebrados |
 | `node herramientas/comprobar-web.mjs data` | Comprueba que la web publicada tiene tus datos |
+| `node herramientas/validar-enlaces-passport.mjs` | Tras compilar en la raíz, verifica los enlaces de WhatsApp, las fichas y los calendarios |
 
 Ninguna modifica los datos originales: los resultados van a `salida/`. Detalles en `CLAUDE.md`.
 
@@ -70,7 +71,7 @@ public/sw.js                 Service worker (modo offline)
 
 ## Captación y acceso
 
-`/unete/` recibe solicitudes y enlaces personales y `/privacidad/` es pública. Make valida el enlace durante 48 horas. La guía vuelve a abrirse en el navegador activado mediante el estado local de Zustand. El acceso es una medida de captación. El repositorio, el catálogo público y los archivos estáticos de GitHub Pages son abiertos. Para confidencialidad o revocación por usuario haría falta servir el contenido desde un origen autenticado.
+`/unete/` recibe solicitudes y enlaces personales y `/privacidad/` es pública. Make valida el enlace durante 48 horas. La guía vuelve a abrirse en el navegador activado mediante el estado local de Zustand. El acceso es una medida de captación. El repositorio, el catálogo público y los archivos estáticos de Cloudflare Pages son abiertos. Para confidencialidad o revocación por usuario haría falta servir el contenido desde un origen autenticado.
 
 El funcionamiento y el criterio de revisión están en [marketing](marketing/embudo-passport-navidad.md). El contenido de `marketing/historico` se conserva solo como referencia.
 

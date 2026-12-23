@@ -1,4 +1,4 @@
-/** Prefijo de la URL cuando la web no vive en la raíz del dominio (p. ej. GitHub Pages: /wcs-passport). */
+/** Prefijo de la URL para vistas previas en una subruta. Producción usa la raíz del dominio. */
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export const withBase = (path: string) => `${basePath}${path}`;
