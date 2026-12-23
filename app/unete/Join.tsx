@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowDown, ArrowRight, ArrowUpRight, Gift, Mail, Plus, Stamp, Ticket, Users, CalendarDays } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Gift, Mail, Plus, Stamp, Ticket, Users, Music } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
 import { activeFestivals, countryCount } from "@/lib/festivals";
@@ -17,22 +17,23 @@ const countries = countryCount(activeFestivals);
 function Bulletin() {
   const { L } = useLang();
   const topics = [
-    [Ticket, L("Aperturas de inscripción, precios y fin de la tarifa anticipada.", "Registration dates, pass prices and early bird deadlines.")],
-    [Users, L("Profes confirmados, nuevos talleres y descuentos de grupo cuando los haya.", "Confirmed teachers, new workshops and group discounts when available.")],
-    [CalendarDays, L("Próximos festivales y cambios de fecha o de sede.", "Upcoming festivals and changes to dates or venues.")],
+    [Music, L("Ejercicios de musicalidad para probar con tus canciones favoritas.", "Musicality exercises to try with your favourite songs.")],
+    [Users, L("Ideas para practicar en pareja y disfrutar más del baile social.", "Ideas for practising with a partner and enjoying social dancing.")],
+    [Ticket, L("Festivales, aperturas de inscripción y tarifas early bird con enlaces oficiales.", "Festivals, registration dates and early bird offers with official links.")],
   ] as const;
   return <section className={s.news} id="boletin">
     <div className={s.split}>
       <div>
-        <p className={s.label}><Mail size={18}/>{L("Newsletter mensual","Monthly newsletter")}</p>
-        <h2>{L("¿Otra vez te has quedado sin el early bird?", "Missed the early bird again?")}</h2>
-        <p className={s.body}>{L("En WCS Levante revisamos las webs oficiales y te resumimos lo que cambia para que puedas decidir a tiempo.", "At WCS Levante we check official festival websites and summarise what’s changed to help you plan ahead.")}</p>
+        <p className={s.label}><Mail size={18}/>{L("Newsletter mensual de WCS Levante","WCS Levante’s monthly newsletter")}</p>
+        <h2>{L("¿Qué vas a probar en tu próximo baile?", "What will you try in your next dance?")}</h2>
+        <p className={s.body}>{L("Cada mes te damos ideas para disfrutar del West Coast Swing, tanto si viajas a un festival como si bailas en el social de tu ciudad.", "Each month we share practical West Coast Swing ideas, whether you’re heading to a festival or dancing at your local social.")}</p>
         <ul>{topics.map(([Icon, body]) => <li key={body}><Icon size={21}/>{body}</li>)}</ul>
       </div>
       <article className={s.letter}>
         <div className={s.edition}>{L("Ejemplo de boletín", "Sample newsletter")} <span>{L("Enero", "January")} 2027</span></div>
-        <h3>{L("¿París o Edimburgo?", "Paris or Edinburgh?")}</h3>
-        <p>{L("Coinciden del 22 al 24 de enero. Si solo puedes pedir un día libre, fíjate en cuándo empieza cada festival.", "They overlap from 22 to 24 January. If you can only take one day off, check when each festival starts.")}</p>
+        <h3>{L("Una canción, dos escuchas", "One song, two listens")}</h3>
+        <p>{L("Elige una canción que conozcas. Primero escucha dónde se corta la música. Vuelve a ponerla y prueba a marcar esa pausa con un gesto pequeño, sin perder el pulso.", "Choose a song you know. Listen for a break in the music. Play it again and try marking the break with a small gesture while keeping the beat.")}</p>
+        <p><strong>{L("¿París o Edimburgo?", "Paris or Edinburgh?")}</strong> {L("Coinciden del 22 al 24 de enero.", "They overlap from 22 to 24 January.")}</p>
         {[
           ["Swing Resolution", L("Edimburgo · Reino Unido", "Edinburgh · UK"), "21–25", "https://swingresolution.com/"],
           ["Swing In Paris", L("París · Francia","Paris · France"), "22–24", "https://swing-in-paris.com/en"],
@@ -54,7 +55,7 @@ function Questions() {
     [L("¿Tengo que instalar algo?", "Do I need to install anything?"), L("Puedes usarlo en el navegador. Si quieres tenerlo a mano, abre el menú del navegador y elige «Añadir a pantalla de inicio». En Safari lo encontrarás en Compartir.", "Use it in your browser or choose “Add to Home Screen” from the browser menu. In Safari, tap Share first.")],
     [L("¿Funciona en iPhone y Android?", "Does it work on iPhone and Android?"), L("Sí, y también en el ordenador. Abre el enlace en el navegador donde quieras usarlo. Tus favoritos y presupuestos se guardan en ese navegador. Si cambias de dispositivo, pide otro enlace.", "Yes, and on desktop too. Open your link in the browser you want to use. It stores your favourites and budgets locally. Request a new link on another device.")],
     [L("¿Cómo sé si las fechas están confirmadas?", "How do I know if dates are confirmed?"), L("Actualizamos las fichas al verificar los anuncios. Marcamos las fechas provisionales y citamos las fuentes de cada ficha. Confirma los datos con la organización antes de reservar el viaje.", "We update listings as announcements are verified. We mark tentative dates and cite sources for each listing. Check with the organisers before booking travel.")],
-    [L("¿Qué correos recibiré?", "What emails will I get?"), L("Primero, un enlace para confirmar tu correo y entrar. Después, un resumen mensual cuando haya novedades útiles sobre festivales. Puedes darte de baja desde el propio boletín.", "First, a link to confirm your email and open the app. Then a monthly digest when there’s useful festival news. You can unsubscribe from any issue.")],
+    [L("¿Qué correos recibiré?", "What emails will I get?"), L("Primero, un enlace para confirmar tu correo y entrar. Después, nuestra newsletter mensual de WCS Levante con ideas para practicar, consejos para el baile social y novedades de festivales. Puedes darte de baja desde el propio boletín.", "First, a link to confirm your email and open the app. Then WCS Levante’s monthly newsletter with practice ideas, social dancing tips and festival news. You can unsubscribe from any issue.")],
     [L("¿Puedo proponer un festival?", "Can I suggest a festival?"), <>{L("Envíanos el nombre, la ciudad y la web oficial para que podamos comprobar las fechas. Escríbenos a ", "Send us the name, city and official website so we can verify the dates. Email ")}<a className="underline" href="mailto:info@wcslevante.es">info@wcslevante.es</a>.</>],
   ] as const;
   return <section className={s.faq} id="preguntas">
@@ -134,7 +135,7 @@ export function Join() {
         <div className={s.pitch}>
           <p className={s.label}><Gift size={18}/>Passport 2027</p>
           <h2>{active ? cta : L("Tu próxima aventura empieza aquí", "Your next adventure starts here")}</h2>
-          {!active && <p>{L("Suscríbete gratis al boletín mensual de WCS Levante. Te enviamos un enlace para confirmar tu correo y abrir la app.", "Subscribe to WCS Levante’s free monthly newsletter. We’ll send you a link to confirm your email and open the app.")}</p>}
+          {!active && <p>{L("Suscríbete gratis a nuestra newsletter mensual de WCS Levante. Te enviamos un enlace para confirmar tu correo y abrir la app.", "Subscribe to WCS Levante’s free monthly newsletter. We’ll send you a link to confirm your email and open the app.")}</p>}
         </div>
         <div className={s.form}><NewsletterForm/></div>
       </div>

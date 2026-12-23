@@ -35,7 +35,7 @@ export default function PrivacyPage() {
 
       <h2 className={h2}>Para qué los usamos</h2>
       <p className="mt-2">
-        Te enviamos un enlace personal de 48 horas. Al abrirlo confirmas la suscripción mensual a WCS Levante y recibes acceso a la guía. Te escribiremos sobre festivales, viajes, novedades del Passport y actividades de la asociación en tu zona. No cedemos tu dirección a anunciantes.
+        Te enviamos un enlace personal de 48 horas. Al abrirlo confirmas la suscripción mensual a WCS Levante y recibes acceso a la guía. Te enviaremos nuestra newsletter con consejos para practicar West Coast Swing y disfrutar del baile social, información de festivales y viajes, novedades del Passport y actividades de la asociación en tu zona. No cedemos tu dirección a anunciantes.
       </p>
 
       <h2 className={h2}>Base legal</h2>

@@ -3,7 +3,7 @@ import { Join } from "./Join";
 
 export const metadata: Metadata = {
   title: "Recibe tu Passport 2027 gratis",
-  description: "Inscripciones, pases early bird, profes y fechas de festivales europeos. Suscríbete a la newsletter mensual de WCS Levante y recibe tu Passport por correo.",
+  description: "Recibe gratis el Passport 2027 al suscribirte a nuestra newsletter mensual de WCS Levante. Ideas para practicar West Coast Swing, baile social y festivales.",
   referrer: "no-referrer",
 };
 
