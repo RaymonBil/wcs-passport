@@ -18,7 +18,8 @@ for(const row of current){
 for(const row of rows){
   const r=row.data??row;
   const email=key(r.email);
-  if(r.version!=="passport-2026-12" || r.origen==="ensayo" || !/^\d{10}$/.test(String(r.confirmacion)) ||
+  if(r.version!=="passport-2026-12" || ["ensayo","prueba"].includes(key(r.origen)) ||
+     email==="info@wcslevante.es" || !/^\d{10}$/.test(String(r.confirmacion)) ||
      !valid.has(email) || excluded.has(email) || email.endsWith(".invalid") || !["es","en"].includes(r.idioma))continue;
   if((confirmed.get(email)?.time??0)>=Number(r.confirmacion))continue;
   const zona=r.pais!=="España"?"internacional":/^(03|30|46)\d{3}$/.test(r.cp)?"levante":"resto-es";

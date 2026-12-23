@@ -79,7 +79,7 @@ export function NewsletterForm() {
       pais:foreign ? country : "España", cp:foreign ? "" : cp,
       provincia:foreign ? "" : place!.province, comunidad:foreign ? "Fuera de España" : place!.region,
       privacidad:"si", newsletter:"si", version:site.newsletter.version,
-      origen:/^(levante|whatsapp|instagram|facebook|profes|escuelas|email|amigos|festival|directo|qr)$/.test(via) ? via : "directo",
+      origen:/^(levante|whatsapp|instagram|manychat|web|facebook|profes|escuelas|email|amigos|festival|directo|qr)$/.test(via) ? via : "directo",
     }, "solicitado");
     busy.current = false;
     if (ok) setLastEmail(String(form.get("email")).trim().toLowerCase());

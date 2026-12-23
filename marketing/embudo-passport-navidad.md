@@ -10,3 +10,9 @@ Para cada boletín:
 2. Confirma la edición, condiciones y fecha de cada novedad en fuentes oficiales. Un registro abierto no implica plazas disponibles ni apertura reciente. Incluye solo contenido que ayude a elegir, ahorrar, organizar un viaje o evitar un error.
 3. Cruza por email las confirmaciones de Make con los activos en Acumbamail. Excluye pruebas, bajas y duplicados. Comprueba el idioma, las bajas manuales y el enlace de baja. No dependas solo de la etiqueta de origen porque no se cambia a los contactos anteriores.
 4. Presenta el asunto, preencabezado, cuerpo ES y EN, destinatarios agregados y fuentes a Ray. Espera su aprobación de esa edición. Si no hay suficiente valor, plantea omitirla.
+
+## Lanzamiento nacional orgánico
+
+Una sola salida en toda España, sin primicia territorial, pago ni anuncios. Mantener el acceso y las actualizaciones gratuitos. La web y las historias enlazan directamente con la entrada. En Instagram, usar el enlace de la bio como alternativa permanente al mensaje privado. En WhatsApp, enviar la entrada pública con permiso del grupo, sin reenviar enlaces personales. Distinguir canales mediante `?origen=instagram`, `?origen=manychat`, `?origen=web` y `?origen=whatsapp`. Un comentario de Instagram no es un alta.
+
+La confirmación de acceso la envía Make. El webhook de Acumbamail registra el contacto después del clic con la bienvenida desactivada. No acredita la entrega de una newsletter ni el estado de un contacto existente. El segmento descarta tanto el origen de control `prueba` como los ensayos y el buzón de control de la asociación. En Acumbamail, excluir también las pruebas, comprobar el enlace de baja con una previsualización y no enviar a la lista completa. No programar ni enviar campañas sin aprobación de Ray para esa edición concreta.
