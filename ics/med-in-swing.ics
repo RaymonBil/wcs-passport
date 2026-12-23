@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:med-in-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
 SUMMARY:Med in Swing 2027 · WCS
@@ -17,9 +17,9 @@ LOCATION:The Mediterranean Hall\, Toulon (recinto en un camping)
 GEO:43.1242;5.928
 DESCRIPTION:Festival internacional en la Costa Azul\, organizado por Bret &
   Joëlle Navarre\, con niveles WSDC y niveles sociales.\n\nWeb oficial: ht
- tps://www.medinswing.rocks/\n\nFicha completa: https://raymonbil.github.io
- /wcs-passport/festival/med-in-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/med-in-swing/
+ tps://www.medinswing.rocks/\n\nFicha completa: https://passport.wcslevante
+ .es/festival/med-in-swing/
+URL:https://passport.wcslevante.es/festival/med-in-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

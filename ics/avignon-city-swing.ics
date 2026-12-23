@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:avignon-city-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:Avignon City Swing 2027 · WCS
 LOCATION:202 rue Nicolas Ledoux\, Nîmes
 GEO:43.8113;4.3656
-DESCRIPTION:WSDC en Nîmes\, la «Roma francesa»\, a 3 horas en tren desde
-  Barcelona.\n\nWeb oficial: https://www.avignoncityswing.com/\n\nFicha com
- pleta: https://raymonbil.github.io/wcs-passport/festival/avignon-city-swin
- g/
-URL:https://raymonbil.github.io/wcs-passport/festival/avignon-city-swing/
+DESCRIPTION:Avignon City Swing se celebra en Nîmes del 15 al 17 de enero d
+ e 2027.\n\nWeb oficial: https://www.avignoncityswing.com/\n\nFicha complet
+ a: https://passport.wcslevante.es/festival/avignon-city-swing/
+URL:https://passport.wcslevante.es/festival/avignon-city-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

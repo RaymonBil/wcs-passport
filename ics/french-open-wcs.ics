@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:french-open-wcs-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270511
 SUMMARY:French Open WCS 2027 · WCS
 LOCATION:París (sede en la web oficial)
 GEO:48.8566;2.3522
-DESCRIPTION:Uno de los tres grandes de Europa: nivel élite y escaparate de
-  routines antes de la temporada estadounidense.\n\nWeb oficial: https://we
- stiehub.dance/events/french-open-2027\n\nFicha completa: https://raymonbil
- .github.io/wcs-passport/festival/french-open-wcs/
-URL:https://raymonbil.github.io/wcs-passport/festival/french-open-wcs/
+DESCRIPTION:Competición de West Coast Swing y talleres en París.\n\nWeb o
+ ficial: https://westiehub.dance/events/french-open-2027\n\nFicha completa:
+  https://passport.wcslevante.es/festival/french-open-wcs/
+URL:https://passport.wcslevante.es/festival/french-open-wcs/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

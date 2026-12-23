@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:slovenian-open-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270420
 SUMMARY:Slovenian Open 2027 · WCS
 LOCATION:Eslovenia
 GEO:46.0569;14.5058
 DESCRIPTION:Primer evento WSDC de Eslovenia\, en Liubliana.\n\nWeb oficial:
-  https://slovenianopen.dance/\n\nFicha completa: https://raymonbil.github.
- io/wcs-passport/festival/slovenian-open/
-URL:https://raymonbil.github.io/wcs-passport/festival/slovenian-open/
+  https://slovenianopen.dance/\n\nFicha completa: https://passport.wcslevan
+ te.es/festival/slovenian-open/
+URL:https://passport.wcslevante.es/festival/slovenian-open/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

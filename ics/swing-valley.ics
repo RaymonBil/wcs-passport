@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-valley-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:Swing Valley 2027 · WCS
 LOCATION:Austria
 GEO:47.1714;13.1003
 DESCRIPTION:WSDC Trial en el valle de Gastein (Alpes de Salzburgo).\n\nWeb 
- oficial: http://swing-valley.com\n\nFicha completa: https://raymonbil.gith
- ub.io/wcs-passport/festival/swing-valley/
-URL:https://raymonbil.github.io/wcs-passport/festival/swing-valley/
+ oficial: http://swing-valley.com\n\nFicha completa: https://passport.wcsle
+ vante.es/festival/swing-valley/
+URL:https://passport.wcslevante.es/festival/swing-valley/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

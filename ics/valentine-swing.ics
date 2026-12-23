@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:valentine-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270223
 SUMMARY:Valentine Swing 2027 · WCS
 LOCATION:Suecia
 GEO:59.3293;18.0686
 DESCRIPTION:Evento WSDC de San Valentín en Suecia.\n\nWeb oficial: http://
- www.valentineswing.dance\n\nFicha completa: https://raymonbil.github.io/wc
- s-passport/festival/valentine-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/valentine-swing/
+ www.valentineswing.dance\n\nFicha completa: https://passport.wcslevante.es
+ /festival/valentine-swing/
+URL:https://passport.wcslevante.es/festival/valentine-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

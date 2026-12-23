@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wcs-nights-spb-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:St. Petersburg WCS Nights 2027 · WCS
 LOCATION:AZIMUT City Hotel\, Lermontovsky Prospekt 43/1
 GEO:59.9311;30.3609
 DESCRIPTION:Evento de verano en San Petersburgo.\n\nWeb oficial: http://wcs
- nights.ru\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
- ival/wcs-nights-spb/
-URL:https://raymonbil.github.io/wcs-passport/festival/wcs-nights-spb/
+ nights.ru\n\nFicha completa: https://passport.wcslevante.es/festival/wcs-n
+ ights-spb/
+URL:https://passport.wcslevante.es/festival/wcs-nights-spb/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

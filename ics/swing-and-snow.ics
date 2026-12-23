@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-and-snow-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270208
 SUMMARY:Swing & Snow 2027 · WCS
@@ -17,8 +17,8 @@ LOCATION:Rusia
 GEO:59.9311;30.3609
 DESCRIPTION:Weekend de invierno de San Petersburgo (15.ª edición)\, WSDC 
  Registry.\n\nWeb oficial: http://swingandsnow.ru\n\nFicha completa: https:
- //raymonbil.github.io/wcs-passport/festival/swing-and-snow/
-URL:https://raymonbil.github.io/wcs-passport/festival/swing-and-snow/
+ //passport.wcslevante.es/festival/swing-and-snow/
+URL:https://passport.wcslevante.es/festival/swing-and-snow/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

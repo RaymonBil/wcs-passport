@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:trinity-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:Trinity Swing 2027 · WCS
 LOCATION:Carrickdale Hotel & Spa\, Dundalk
 GEO:54.0544;-6.3333
-DESCRIPTION:El primer evento WSDC de Irlanda\, en un hotel-spa: 4 niveles d
- e workshops\, 3 noches y 2 salones.\n\nWeb oficial: https://www.trinityswi
- ng.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiv
- al/trinity-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/trinity-swing/
+DESCRIPTION:Clases y tres noches de baile en un hotel con spa en Dundalk\, 
+ Irlanda.\n\nWeb oficial: https://www.trinityswing.com/\n\nFicha completa: 
+ https://passport.wcslevante.es/festival/trinity-swing/
+URL:https://passport.wcslevante.es/festival/trinity-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

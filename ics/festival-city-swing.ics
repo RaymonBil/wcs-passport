@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:festival-city-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270608
 SUMMARY:Festival City Swing 2027 · WCS
@@ -17,9 +17,9 @@ LOCATION:Britannia Hotel Newcastle Airport
 GEO:55.0375;-1.6918
 DESCRIPTION:Evento WSDC organizado por WCS Edinburgh y Moonshine\, junto al
   aeropuerto de Newcastle.\n\nWeb oficial: https://moonshinedance.com/festi
- val-city-swing2027\n\nFicha completa: https://raymonbil.github.io/wcs-pass
- port/festival/festival-city-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/festival-city-swing/
+ val-city-swing2027\n\nFicha completa: https://passport.wcslevante.es/festi
+ val/festival-city-swing/
+URL:https://passport.wcslevante.es/festival/festival-city-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:milan-swing-vibes-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270621
 SUMMARY:Milan Swing Vibes 2027 · WCS
 LOCATION:Grand Hotel Barone di Sassj\, Sesto San Giovanni (Milán)
 GEO:45.5376;9.2397
 DESCRIPTION:Evento WSDC de verano en Milán.\n\nWeb oficial: https://www.ms
- v.westcoastswingmilan.com/\n\nFicha completa: https://raymonbil.github.io/
- wcs-passport/festival/milan-swing-vibes/
-URL:https://raymonbil.github.io/wcs-passport/festival/milan-swing-vibes/
+ v.westcoastswingmilan.com/\n\nFicha completa: https://passport.wcslevante.
+ es/festival/milan-swing-vibes/
+URL:https://passport.wcslevante.es/festival/milan-swing-vibes/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

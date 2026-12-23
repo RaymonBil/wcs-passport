@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:carnival-swing-koln-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Carnival Swing 2027 · WCS
@@ -17,9 +17,9 @@ LOCATION:Tanzschule tanzraum Köln Zentrum\, Salierring 33
 GEO:50.9375;6.9603
 DESCRIPTION:Festival social de West Coast Swing en Colonia\, en pleno carna
  val.\n\nWeb oficial: https://www.tickettailor.com/events/tanzschuletanzrau
- m/2060010\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fest
- ival/carnival-swing-koln/
-URL:https://raymonbil.github.io/wcs-passport/festival/carnival-swing-koln/
+ m/2060010\n\nFicha completa: https://passport.wcslevante.es/festival/carni
+ val-swing-koln/
+URL:https://passport.wcslevante.es/festival/carnival-swing-koln/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

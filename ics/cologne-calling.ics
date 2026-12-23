@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cologne-calling-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270118
 SUMMARY:Cologne Calling WCS 2027 · WCS
 LOCATION:Hotel Leonardo Royal Köln\, Dürener Straße 287
 GEO:50.9375;6.9603
 DESCRIPTION:Evento WSDC Trial en Colonia\, en el Hotel Leonardo Royal.\n\nW
- eb oficial: https://colognecallingwcs.com\n\nFicha completa: https://raymo
- nbil.github.io/wcs-passport/festival/cologne-calling/
-URL:https://raymonbil.github.io/wcs-passport/festival/cologne-calling/
+ eb oficial: https://colognecallingwcs.com\n\nFicha completa: https://passp
+ ort.wcslevante.es/festival/cologne-calling/
+URL:https://passport.wcslevante.es/festival/cologne-calling/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

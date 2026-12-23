@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westie-pink-city-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271115
 SUMMARY:Westie Pink City 2027 · WCS
 LOCATION:NH Toulouse Airport ****\, Blagnac
 GEO:43.6455;1.3745
-DESCRIPTION:El WSDC del suroeste francés en un hotel junto al aeropuerto d
- e Toulouse: workshops por niveles\, J&J y Strictly.\n\nWeb oficial: https:
- //www.westiepinkcity.fr/\n\nFicha completa: https://raymonbil.github.io/wc
- s-passport/festival/westie-pink-city/
-URL:https://raymonbil.github.io/wcs-passport/festival/westie-pink-city/
+DESCRIPTION:West Coast Swing en Toulouse. Las fechas proceden del calendari
+ o del WSDC.\n\nWeb oficial: https://www.westiepinkcity.fr/\n\nFicha comple
+ ta: https://passport.wcslevante.es/festival/westie-pink-city/
+URL:https://passport.wcslevante.es/festival/westie-pink-city/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

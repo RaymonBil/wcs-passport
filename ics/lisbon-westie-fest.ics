@@ -9,18 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:lisbon-westie-fest-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270802
 SUMMARY:Lisbon Westie Fest 2027 · WCS
-LOCATION:VIP Executive Santa Iria Hotel **** (cerca del aeropuerto de Lisbo
- a)
+LOCATION:VIP Executive Santa Iria Hotel\, Santa Iria de Azoia
 GEO:38.8463;-9.0898
-DESCRIPTION:WSDC de verano en Lisboa: hotel junto al aeropuerto\, comunidad
-  portuguesa creciente y una ciudad preciosa para alargar el viaje.\n\nWeb 
- oficial: https://lisbonwestiefest.com/\n\nFicha completa: https://raymonbi
- l.github.io/wcs-passport/festival/lisbon-westie-fest/
-URL:https://raymonbil.github.io/wcs-passport/festival/lisbon-westie-fest/
+DESCRIPTION:Lisboa abre inscripciones el 14 de enero de 2027 a las 17:00 en
+  Lisboa\, las 18:00 en la España peninsular.\n\nWeb oficial: https://lisb
+ onwestiefest.com/\n\nFicha completa: https://passport.wcslevante.es/festiv
+ al/lisbon-westie-fest/
+URL:https://passport.wcslevante.es/festival/lisbon-westie-fest/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

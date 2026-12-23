@@ -9,26 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:scandinavian-open-snow-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271101
 SUMMARY:(Por confirmar) Scandinavian Open WCS «SNOW» 2027 · WCS
 LOCATION:Quality Hotel Strawberry Arena\, Solna (Estocolmo)
 GEO:59.3727;18.0005
-DESCRIPTION:El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdi
- co altísimo.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; m
- ostramos el mismo fin de semana que en 2026.\n\nWeb oficial: https://snowc
- s.se/\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival
- /scandinavian-open-snow/
-URL:https://raymonbil.github.io/wcs-passport/festival/scandinavian-open-sno
- w/
+DESCRIPTION:Festival de West Coast Swing en Estocolmo. Fechas de 2027 por c
+ onfirmar.\n\n⚠ Fechas por confirmar. La fecha del calendario es una esti
+ mación basada en la edición anterior.\n\nWeb oficial: https://snowcs.se/
+ \n\nFicha completa: https://passport.wcslevante.es/festival/scandinavian-o
+ pen-snow/
+URL:https://passport.wcslevante.es/festival/scandinavian-open-snow/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Scandinavian Open WCS «SNOW»! Prepara
-  la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:gran-canaria-wcs-weekend-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271102
 SUMMARY:(Por confirmar) West Coast Swing Weekend Gran Canaria 2027 · WCS
@@ -17,19 +17,12 @@ LOCATION:Academia de Baile y Teatro Syparyo (clases) y varios locales para
  los sociales
 GEO:28.1235;-15.4363
 DESCRIPTION:Fin de semana de clases y sociales en Las Palmas de Gran Canari
- a.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos el
-  mismo fin de semana que en la edición anterior.\n\nWeb oficial: https://
- www.tickettailor.com/events/mojoswingcanarias/2290779\n\nFicha completa: h
- ttps://raymonbil.github.io/wcs-passport/festival/gran-canaria-wcs-weekend/
-URL:https://raymonbil.github.io/wcs-passport/festival/gran-canaria-wcs-week
- end/
+ a.\n\n⚠ Fechas por confirmar. La fecha del calendario es una estimación
+  basada en la edición anterior.\n\nWeb oficial: https://www.tickettailor.
+ com/events/mojoswingcanarias/2290779\n\nFicha completa: https://passport.w
+ cslevante.es/festival/gran-canaria-wcs-weekend/
+URL:https://passport.wcslevante.es/festival/gran-canaria-wcs-weekend/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para West Coast Swing Weekend Gran Canaria! 
- Prepara la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

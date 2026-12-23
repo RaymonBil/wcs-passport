@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:king-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270323
 SUMMARY:King Swing 2027 · WCS
 LOCATION:Qubus Hotel Kraków
 GEO:50.0469;19.9479
-DESCRIPTION:La opción europea más económica: WSDC de calidad en Cracovia
-  a precios polacos.\n\nWeb oficial: https://kingswing.pl/\n\nFicha complet
- a: https://raymonbil.github.io/wcs-passport/festival/king-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/king-swing/
+DESCRIPTION:Festival WSDC en Cracovia\, Polonia.\n\nWeb oficial: https://ki
+ ngswing.pl/\n\nFicha completa: https://passport.wcslevante.es/festival/kin
+ g-swing/
+URL:https://passport.wcslevante.es/festival/king-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -9,18 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:french-connection-wcs-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270629
 SUMMARY:French Connection WCS 2027 · WCS
 LOCATION:L'Impérial Palace\, Annecy
 GEO:45.9031;6.1449
-DESCRIPTION:El festival más bonito del circuito: palacio de congresos a or
- illas del lago de Annecy\, con los Alpes de fondo.\n\nWeb oficial: https:/
- /en.frenchconnectionwcs.com/\n\nFicha completa: https://raymonbil.github.i
- o/wcs-passport/festival/french-connection-wcs/
-URL:https://raymonbil.github.io/wcs-passport/festival/french-connection-wcs
- /
+DESCRIPTION:West Coast Swing en el Impérial Palace\, a orillas del lago de
+  Annecy.\n\nWeb oficial: https://en.frenchconnectionwcs.com/\n\nFicha comp
+ leta: https://passport.wcslevante.es/festival/french-connection-wcs/
+URL:https://passport.wcslevante.es/festival/french-connection-wcs/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -9,26 +9,20 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:madrid-westie-fest-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271004
 SUMMARY:(Por confirmar) Madrid Westie Fest 2027 · WCS
 LOCATION:Círculo de Baile\, Plaza del Conde del Valle de Súchil 3\, Madri
  d
 GEO:40.4324;-3.7091
-DESCRIPTION:Fin de semana formativo en una escuela de Madrid: clases de alt
- o nivel y tres sociales\, sin presión de puntos.\n\n⚠ Fechas por confir
- mar. Fechas de 2027 sin publicar\; mostramos el mismo fin de semana que en
-  2026.\n\nWeb oficial: https://wcswingmadrid.com/\n\nFicha completa: https
- ://raymonbil.github.io/wcs-passport/festival/madrid-westie-fest/
-URL:https://raymonbil.github.io/wcs-passport/festival/madrid-westie-fest/
+DESCRIPTION:Encuentro de clases y baile social en Madrid. Fechas de 2027 po
+ r confirmar.\n\n⚠ Fechas por confirmar. La fecha del calendario es una e
+ stimación basada en la edición anterior.\n\nWeb oficial: https://wcswing
+ madrid.com/\n\nFicha completa: https://passport.wcslevante.es/festival/mad
+ rid-westie-fest/
+URL:https://passport.wcslevante.es/festival/madrid-westie-fest/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Madrid Westie Fest! Prepara la maleta 
- 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

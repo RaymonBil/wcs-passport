@@ -9,25 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:global-grand-prix-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:(Por confirmar) Global Grand Prix WCS Championships 2027 · WCS
 LOCATION:Hilton Paris Charles de Gaulle Airport
 GEO:49.0003;2.5708
-DESCRIPTION:Campeonato WSDC (Trial) en un hotel junto al aeropuerto de Par
- ís-CDG.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostra
- mos el mismo fin de semana que en 2026.\n\nWeb oficial: https://www.global
- grandprixwcs.com/\n\nFicha completa: https://raymonbil.github.io/wcs-passp
- ort/festival/global-grand-prix/
-URL:https://raymonbil.github.io/wcs-passport/festival/global-grand-prix/
+DESCRIPTION:Competición en la zona de París-Charles de Gaulle. Fechas de 
+ 2027 por confirmar.\n\n⚠ Fechas por confirmar. La fecha del calendario e
+ s una estimación basada en la edición anterior.\n\nWeb oficial: https://
+ www.globalgrandprixwcs.com/\n\nFicha completa: https://passport.wcslevante
+ .es/festival/global-grand-prix/
+URL:https://passport.wcslevante.es/festival/global-grand-prix/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Global Grand Prix WCS Championships! Pr
- epara la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

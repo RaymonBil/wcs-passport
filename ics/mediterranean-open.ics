@@ -9,27 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:mediterranean-open-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270712
 SUMMARY:(Cancelado) Mediterranean Open WCS 2027 · WCS
 LOCATION:Hotel Don Ángel\, Santa Susanna (Barcelona)
 GEO:41.6345;2.7108
-DESCRIPTION:Sun\, sea & swing: WSDC en un resort de playa del Maresme\, con
-  fiestas en la piscina y pistas enormes.\n\n✖ Cancelado en 2027. La orga
- nización lo comunicó el 2 de diciembre de 2026 en los grupos oficiales d
- e WhatsApp de WCS Spain. La fecha que ves es la de la edición 2026 (9–1
- 2 jul)\, solo como referencia.\n\nWeb oficial: https://mediterraneanopenwc
- s.com/en/home/\n\nFicha completa: https://raymonbil.github.io/wcs-passport
- /festival/mediterranean-open/
-URL:https://raymonbil.github.io/wcs-passport/festival/mediterranean-open/
+DESCRIPTION:La organización ha comunicado la cancelación de la edición d
+ e 2027.\n\n✖ Cancelado en 2027. La organización lo anunció el 2 de dic
+ iembre de 2026 en los grupos de WhatsApp de WCS Spain.\n\nWeb oficial: htt
+ ps://mediterraneanopenwcs.com/en/home/\n\nFicha completa: https://passport
+ .wcslevante.es/festival/mediterranean-open/
+URL:https://passport.wcslevante.es/festival/mediterranean-open/
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Mediterranean Open WCS! Prepara la male
- ta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

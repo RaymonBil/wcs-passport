@@ -9,17 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:euro-dance-festival-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270215
 SUMMARY:Euro Dance Festival (WSDC) 2027 · WCS
 LOCATION:Europa-Park\, Rust
 GEO:48.266;7.7221
-DESCRIPTION:Megafestival multiestilo dentro de Europa-Park\, con sala de WC
- S hasta las 3:00 y competición WSDC el sábado.\n\nWeb oficial: https://w
- ww.euro-dance-festival.com/en/rust/wsdc/\n\nFicha completa: https://raymon
- bil.github.io/wcs-passport/festival/euro-dance-festival/
-URL:https://raymonbil.github.io/wcs-passport/festival/euro-dance-festival/
+DESCRIPTION:Festival de varios estilos de baile en Europa-Park\, con un pro
+ grama de West Coast Swing.\n\nWeb oficial: https://www.euro-dance-festival
+ .com/en/rust/wsdc/\n\nFicha completa: https://passport.wcslevante.es/festi
+ val/euro-dance-festival/
+URL:https://passport.wcslevante.es/festival/euro-dance-festival/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

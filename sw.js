@@ -1,6 +1,6 @@
 // Service worker: guarda todas las páginas de la guía para usarla sin conexión.
 // HTML: red primero y caché como respaldo. Recursos estáticos (_next, iconos, mapas): caché primero.
-const VERSION = "wcs-passport-v4";
+const VERSION = "wcs-passport-v6";
 const BASE = new URL(self.registration.scope).pathname;
 
 self.addEventListener("install", (e) => {
@@ -22,7 +22,7 @@ self.addEventListener("activate", (e) => {
   e.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k)));
+      await Promise.all(keys.filter((k) => k.startsWith("wcs-passport-v") && k !== VERSION).map((k) => caches.delete(k)));
       await self.clients.claim();
     })()
   );
@@ -38,6 +38,7 @@ self.addEventListener("fetch", (e) => {
   const sameOrigin = url.origin === self.location.origin;
   if (!sameOrigin && !url.hostname.endsWith("tile.openstreetmap.org")) return;
 
+  if (sameOrigin && !url.pathname.startsWith(BASE)) return;
   if (isStatic(url)) {
     e.respondWith(
       caches.match(request).then(
@@ -58,12 +59,12 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(
     fetch(request)
       .then((res) => {
-        if (res.ok) {
+        if (res.ok && !url.search) {
           const copy = res.clone();
           caches.open(VERSION).then((c) => c.put(request, copy));
         }
         return res;
       })
-      .catch(async () => (await caches.match(request)) || (await caches.match(`${BASE}`)) || Response.error())
+      .catch(async () => (await caches.match(request, { ignoreSearch: request.mode === "navigate" })) || (await caches.match(`${BASE}`)) || Response.error())
   );
 });

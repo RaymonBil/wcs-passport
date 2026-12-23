@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swingin-festival-bonn-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:SwingIn Festival 2027 · WCS
 LOCATION:Alemania
 GEO:50.7374;7.0982
 DESCRIPTION:Evento WSDC en Bonn.\n\nWeb oficial: http://www.swinginfestival
- .de\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/s
- wingin-festival-bonn/
-URL:https://raymonbil.github.io/wcs-passport/festival/swingin-festival-bonn
- /
+ .de\n\nFicha completa: https://passport.wcslevante.es/festival/swingin-fes
+ tival-bonn/
+URL:https://passport.wcslevante.es/festival/swingin-festival-bonn/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

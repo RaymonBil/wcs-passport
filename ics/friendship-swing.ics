@@ -9,16 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:friendship-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:Friendship Swing 2027 · WCS
 LOCATION:Alemania
 GEO:49.3167;7.1333
 DESCRIPTION:Fin de semana de West Coast Swing en el Sarre (Alemania).\n\nFi
- cha completa: https://raymonbil.github.io/wcs-passport/festival/friendship
- -swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/friendship-swing/
+ cha completa: https://passport.wcslevante.es/festival/friendship-swing/
+URL:https://passport.wcslevante.es/festival/friendship-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

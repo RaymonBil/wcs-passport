@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westie-gala-2026–27@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270104
 SUMMARY:Westie Gala 2026–27 · WCS
@@ -17,8 +17,8 @@ LOCATION:Suecia
 GEO:59.3293;18.0686
 DESCRIPTION:Edición de Nochevieja en Estocolmo con competiciones oficiales
   WSDC.\n\nWeb oficial: http://www.westiegala.com\n\nFicha completa: https:
- //raymonbil.github.io/wcs-passport/festival/westie-gala/
-URL:https://raymonbil.github.io/wcs-passport/festival/westie-gala/
+ //passport.wcslevante.es/festival/westie-gala/
+URL:https://passport.wcslevante.es/festival/westie-gala/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

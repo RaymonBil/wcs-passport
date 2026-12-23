@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-resolution-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270126
 SUMMARY:Swing Resolution 2027 · WCS
 LOCATION:Edimburgo (sede en la web oficial)
 GEO:55.9533;-3.1883
-DESCRIPTION:Cuatro noches de WCS en Edimburgo: el evento más amigable del 
- circuito\, con temática\, tartas y tres salones.\n\nWeb oficial: https://
- swingresolution.com/\n\nFicha completa: https://raymonbil.github.io/wcs-pa
- ssport/festival/swing-resolution/
-URL:https://raymonbil.github.io/wcs-passport/festival/swing-resolution/
+DESCRIPTION:Cuatro noches de West Coast Swing en Edimburgo\, con fiestas te
+ máticas.\n\nWeb oficial: https://swingresolution.com/\n\nFicha completa: 
+ https://passport.wcslevante.es/festival/swing-resolution/
+URL:https://passport.wcslevante.es/festival/swing-resolution/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

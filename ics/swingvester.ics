@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swingvester-2026–27@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270105
 SUMMARY:SwingVester 2026–27 · WCS
 LOCATION:Wels (Austria)
 GEO:48.1597;14.0283
-DESCRIPTION:Cinco días de baile para despedir el año en Austria: 2.000 m
- ² de pista en siete salas y competición WSDC.\n\nWeb oficial: https://ww
- w.swingvester.com/\n\nFicha completa: https://raymonbil.github.io/wcs-pass
- port/festival/swingvester/
-URL:https://raymonbil.github.io/wcs-passport/festival/swingvester/
+DESCRIPTION:West Coast Swing en Wels\, Austria\, durante el cambio de año.
+ \n\nWeb oficial: https://www.swingvester.com/\n\nFicha completa: https://p
+ assport.wcslevante.es/festival/swingvester/
+URL:https://passport.wcslevante.es/festival/swingvester/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

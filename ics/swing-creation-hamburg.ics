@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swing-creation-hamburg-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270830
 SUMMARY:Swing Creation Hamburg 2027 · WCS
 LOCATION:Warehouse Studios\, Kehrwieder 5\, Hamburgo
 GEO:53.5511;9.9937
 DESCRIPTION:WSDC Registry en Hamburgo.\n\nWeb oficial: https://www.hamburgs
- wing.dance\n\nFicha completa: https://raymonbil.github.io/wcs-passport/fes
- tival/swing-creation-hamburg/
-URL:https://raymonbil.github.io/wcs-passport/festival/swing-creation-hambur
- g/
+ wing.dance\n\nFicha completa: https://passport.wcslevante.es/festival/swin
+ g-creation-hamburg/
+URL:https://passport.wcslevante.es/festival/swing-creation-hamburg/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

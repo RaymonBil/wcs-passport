@@ -9,18 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-years-swing-fling-2026–27@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270104
 SUMMARY:New Year's Swing Fling 2026–27 · WCS
 LOCATION:Radisson RED Hotel London Heathrow
 GEO:51.4803;-0.4434
-DESCRIPTION:Despide el año bailando en Londres: Nochevieja\, workshops con
-  profesores top y Jack & Jill de Newcomer a Masters.\n\nWeb oficial: https
- ://www.nysf.uk/\n\nFicha completa: https://raymonbil.github.io/wcs-passpor
- t/festival/new-years-swing-fling/
-URL:https://raymonbil.github.io/wcs-passport/festival/new-years-swing-fling
- /
+DESCRIPTION:Fiesta de Nochevieja\, talleres y Jack & Jill en Londres.\n\nWe
+ b oficial: https://www.nysf.uk/\n\nFicha completa: https://passport.wcslev
+ ante.es/festival/new-years-swing-fling/
+URL:https://passport.wcslevante.es/festival/new-years-swing-fling/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

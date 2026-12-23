@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ole-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270615
 SUMMARY:OLE Swing 2027 · WCS
 LOCATION:Diamante Beach Hotel ****\, Av. Juan Carlos I 48\, Calpe
 GEO:38.6476;0.0566
-DESCRIPTION:Fin de semana social de West Coast Swing en un hotel de playa d
- e Calpe\, con 7 h de clases por nivel\, talleres de line dance y fiestas.\
- n\nWeb oficial: https://www.oleswing.com/es\n\nFicha completa: https://ray
- monbil.github.io/wcs-passport/festival/ole-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/ole-swing/
+DESCRIPTION:West Coast Swing en Calpe del 10 al 14 de junio de 2027.\n\nWeb
+  oficial: https://www.oleswing.com/es\n\nFicha completa: https://passport.
+ wcslevante.es/festival/ole-swing/
+URL:https://passport.wcslevante.es/festival/ole-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

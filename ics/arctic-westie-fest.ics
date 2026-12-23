@@ -9,17 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:arctic-westie-fest-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270406
 SUMMARY:Arctic Westie Fest 2027 · WCS
 LOCATION:Scandic Ishavshotel\, Tromsø
 GEO:69.6492;18.9553
-DESCRIPTION:El evento de West Coast Swing más al norte: Tromsø\, bajo la 
- aurora boreal.\n\nWeb oficial: https://www.arcticwestiefest.no\n\nFicha co
- mpleta: https://raymonbil.github.io/wcs-passport/festival/arctic-westie-fe
- st/
-URL:https://raymonbil.github.io/wcs-passport/festival/arctic-westie-fest/
+DESCRIPTION:West Coast Swing en Tromsø\, al norte de Noruega.\n\nWeb ofici
+ al: https://www.arcticwestiefest.no\n\nFicha completa: https://passport.wc
+ slevante.es/festival/arctic-westie-fest/
+URL:https://passport.wcslevante.es/festival/arctic-westie-fest/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

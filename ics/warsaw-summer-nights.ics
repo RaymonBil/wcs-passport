@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:warsaw-summer-nights-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270803
 SUMMARY:Warsaw Summer Nights Westival 2027 · WCS
 LOCATION:Polonia
 GEO:52.2297;21.0122
 DESCRIPTION:Evento WSDC de verano en Varsovia.\n\nWeb oficial: https://www.
- summernightswestival.com\n\nFicha completa: https://raymonbil.github.io/wc
- s-passport/festival/warsaw-summer-nights/
-URL:https://raymonbil.github.io/wcs-passport/festival/warsaw-summer-nights/
+ summernightswestival.com\n\nFicha completa: https://passport.wcslevante.es
+ /festival/warsaw-summer-nights/
+URL:https://passport.wcslevante.es/festival/warsaw-summer-nights/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

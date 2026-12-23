@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:neverland-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270629
 SUMMARY:NeverlandSwing (Dutch Swing Championships) 2027 · WCS
 LOCATION:CanDance Studios\, Isolatorweg 28\, Ámsterdam
 GEO:52.3676;4.9041
 DESCRIPTION:Campeonato neerlandés\, WSDC Registry\, en Ámsterdam.\n\nWeb 
- oficial: http://www.neverlandswing.com\n\nFicha completa: https://raymonbi
- l.github.io/wcs-passport/festival/neverland-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/neverland-swing/
+ oficial: http://www.neverlandswing.com\n\nFicha completa: https://passport
+ .wcslevante.es/festival/neverland-swing/
+URL:https://passport.wcslevante.es/festival/neverland-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

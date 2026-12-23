@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westie-spring-thing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
 SUMMARY:Westie Spring Thing 2027 · WCS
 LOCATION:Hungría
 GEO:47.4979;19.0402
 DESCRIPTION:WSDC Registry de primavera en Budapest.\n\nWeb oficial: https:/
- /westiespringthing.com\n\nFicha completa: https://raymonbil.github.io/wcs-
- passport/festival/westie-spring-thing/
-URL:https://raymonbil.github.io/wcs-passport/festival/westie-spring-thing/
+ /westiespringthing.com\n\nFicha completa: https://passport.wcslevante.es/f
+ estival/westie-spring-thing/
+URL:https://passport.wcslevante.es/festival/westie-spring-thing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

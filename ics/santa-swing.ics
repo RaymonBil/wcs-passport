@@ -9,24 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:santa-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271214
 SUMMARY:(Por confirmar) Santa Swing 2027 · WCS
 LOCATION:Galaxy Hotel ****\, junto al Vístula\, Cracovia
 GEO:50.0477;19.9371
-DESCRIPTION:WSDC navideño en Cracovia\, organizado por Skalski Dance en un
-  hotel junto al Vístula.\n\n⚠ Fechas por confirmar. Fechas de 2027 sin 
- publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb oficial: h
- ttps://www.santaswing.pl/\n\nFicha completa: https://raymonbil.github.io/w
- cs-passport/festival/santa-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/santa-swing/
+DESCRIPTION:Encuentro navideño de West Coast Swing en Cracovia. Fechas de 
+ 2027 por confirmar.\n\n⚠ Fechas por confirmar. La fecha del calendario e
+ s una estimación basada en la edición anterior.\n\nWeb oficial: https://
+ www.santaswing.pl/\n\nFicha completa: https://passport.wcslevante.es/festi
+ val/santa-swing/
+URL:https://passport.wcslevante.es/festival/santa-swing/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Santa Swing! Prepara la maleta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

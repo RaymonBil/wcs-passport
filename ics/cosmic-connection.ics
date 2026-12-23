@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cosmic-connection-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270126
 SUMMARY:The Cosmic Connection 2027 · WCS
@@ -17,9 +17,8 @@ LOCATION:Noruega
 GEO:59.9139;10.7522
 DESCRIPTION:Fin de semana de West Coast Swing en Oslo\, incluido en el cale
  ndario de la WSDC.\n\nWeb oficial: http://www.thecosmic.dance\n\nFicha com
- pleta: https://raymonbil.github.io/wcs-passport/festival/cosmic-connection
- /
-URL:https://raymonbil.github.io/wcs-passport/festival/cosmic-connection/
+ pleta: https://passport.wcslevante.es/festival/cosmic-connection/
+URL:https://passport.wcslevante.es/festival/cosmic-connection/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

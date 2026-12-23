@@ -1,7 +1,7 @@
 {
   "name": "West Coast Swing Passport 2027",
-  "source": "https://raymonbil.github.io/wcs-passport",
-  "generated": "2026-12-20T14:08:03.094Z",
+  "source": "https://passport.wcslevante.es",
+  "generated": "2026-12-23T18:16:38.585Z",
   "festivals": [
     {
       "slug": "new-years-swing-fling",
@@ -21,14 +21,11 @@
       "dateStatus": "confirmed",
       "dateNote": "10.ª edición. Un listado indica del 31 de diciembre al 4 de enero.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Nochevieja",
         "hotel",
         "aeropuerto"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -41,16 +38,9 @@
         "J'Em (intensivo del 30 de diciembre)"
       ],
       "summary": {
-        "es": "Despide el año bailando en Londres: Nochevieja, workshops con profesores top y Jack & Jill de Newcomer a Masters.",
-        "en": "Ring in the New Year dancing in London: NYE party, top pros and Jack & Jills from Newcomer to Masters."
+        "es": "Fiesta de Nochevieja, talleres y Jack & Jill en Londres.",
+        "en": "New Year’s Eve party, workshops and Jack & Jill in London."
       },
-      "description": "El New Year's Swing Fling celebra en 2026 su décima edición con fiesta de Nochevieja, workshops de alto nivel, competiciones WSDC (de Newcomer a Masters, más Hi-Lo Strictly) y sociales hasta tarde. El 30 de diciembre hay un intensivo con J'Em.",
-      "highlights": [
-        "Fiesta de Nochevieja bailando.",
-        "Jack & Jill WSDC de Newcomer a Masters.",
-        "Hi-Lo Strictly Swing."
-      ],
-      "levanteTip": "Compite con SwingVester (Austria) por el fin de año.",
       "access": "Shuttle o bus local desde las terminales de Heathrow.",
       "sources": [
         "https://www.nysf.uk/"
@@ -58,12 +48,12 @@
       "verified": "2026-12-01",
       "organizer": "Steve Hunt y Kate",
       "teachersStatus": "confirmed",
-      "teachersNote": "Es el único nombre publicado por ahora para la edición 2026–27.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/new-years-swing-fling/",
+      "teachersNote": "Profesorado publicado para la edición 2026–27.",
+      "url": "https://passport.wcslevante.es/festival/new-years-swing-fling/",
       "city": {
         "name": "Londres (Heathrow)",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Varios de los grandes eventos británicos se celebran en hoteles pegados a Heathrow: llegas del avión a la pista sin pasar por el centro. Si te sobra un día, Londres está a 15 minutos en el Elizabeth Line o el Heathrow Express.",
+        "intro": "Varios festivales se celebran en hoteles de la zona de Heathrow. Si llegas a otro aeropuerto de Londres, calcula el tiempo de traslado hasta la sede.",
         "culture": [
           "Westminster, el Big Ben y el London Eye.",
           "Museos gratuitos: British Museum, National Gallery y Tate Modern.",
@@ -95,8 +85,8 @@
         ],
         "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
+          "madrid": "Vuelo directo según temporada a Heathrow (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada a Heathrow o Gatwick (≈ 2 h 10 min)."
         }
       }
     },
@@ -117,15 +107,12 @@
       "end": "2027-01-04",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "Nochevieja",
         "7 salas",
         "Rising Star Tour",
         "intensivos"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Workshop Pass",
@@ -153,17 +140,10 @@
       "priceNote": "La tienda swingticket.dance muestra un Workshop Ticket de 195 €: comprueba la tarifa vigente.",
       "website": "https://www.swingvester.com/",
       "summary": {
-        "es": "Cinco días de baile para despedir el año en Austria: 2.000 m² de pista en siete salas y competición WSDC.",
-        "en": "Five days of dancing to ring in the New Year in Austria: 2,000 m² of floors across seven rooms and WSDC competition."
+        "es": "West Coast Swing en Wels, Austria, durante el cambio de año.",
+        "en": "West Coast Swing in Wels, Austria, over New Year."
       },
-      "description": "SwingVester es la gran tradición de fin de año del WCS europeo. Se celebra en una escuela de baile enorme (≈ 2.000 m² repartidos en 7 salas) con workshops, intensivos, cinco fiestas incluida la de Nochevieja y competiciones WSDC del Rising Star Tour. Hay hoteles asociados a 2, 5 y 10 minutos a pie.",
-      "highlights": [
-        "Nochevieja bailando con cientos de westies.",
-        "7 salas: siempre hay sitio para bailar.",
-        "Hoteles asociados a pocos minutos a pie.",
-        "Salzburgo y Linz muy cerca."
-      ],
-      "levanteTip": "Plan de fin de año perfecto: vuelo a Múnich o Viena y tren a Wels. Si viajas antes del 30, Salzburgo nevado merece una parada.",
+      "levanteTip": "Consulta los días que cubre tu entrada, especialmente si vas a la fiesta de Nochevieja.",
       "access": "Desde Wels Hbf, ≈ 10–15 min a pie o en taxi. Hotel Kremsmünster a 2 min, Plaza Inn a 5 min, Ibis a 10 min.",
       "sources": [
         "https://www.swingvester.com/event-info/",
@@ -173,15 +153,15 @@
       ],
       "verified": "2026-12-01",
       "organizer": "West Coast Swing Austria (contacto: Roland Hamm)",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swingvester/",
+      "url": "https://passport.wcslevante.es/festival/swingvester/",
       "city": {
         "name": "Wels",
         "region": "Alta Austria",
-        "intro": "Pequeña ciudad austriaca entre Linz y Salzburgo. Despedir el año bailando aquí es toda una tradición del circuito.",
+        "intro": "Wels está entre Linz y Salzburgo. Si viajas en Nochevieja, comprueba los horarios de los festivos.",
         "culture": [
           "Stadtplatz, el casco histórico de Wels.",
           "Linz (≈ 25 min): el Danubio y el Ars Electronica Center.",
-          "Salzburgo (≈ 1 h): la ciudad de Mozart, y aún más bonita nevada."
+          "Salzburgo (≈ 1 h), ciudad natal de Mozart."
         ],
         "food": [
           "Wiener Schnitzel.",
@@ -214,8 +194,8 @@
         ],
         "train": "Wels Hbf: está en la línea principal Viena–Salzburgo.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Viena o Múnich y tren.",
-          "barcelona": "Vuelo directo a Viena, Múnich o Salzburgo y tren."
+          "madrid": "Vuelo directo según temporada a Viena o Múnich y tren.",
+          "barcelona": "Vuelo directo según temporada a Viena, Múnich o Salzburgo y tren."
         }
       }
     },
@@ -254,11 +234,11 @@
         "http://www.westiegala.com"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westie-gala/",
+      "url": "https://passport.wcslevante.es/festival/westie-gala/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -280,8 +260,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     },
@@ -302,15 +282,11 @@
       "end": "2027-01-10",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "masivo",
       "tags": [
-        "el más grande de Europa",
         "nivel All-Star",
         "maratón social",
         "Danubio"
       ],
-      "beginner": 2,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Party Pass (late)",
@@ -338,17 +314,10 @@
       "priceNote": "Inscripciones abiertas desde el 16/08/2026. Las tarifas super early y early ya han pasado.",
       "website": "https://wcs-budafest.com/",
       "summary": {
-        "es": "El «Super Bowl» del WCS europeo: el evento más grande del continente, a orillas del Danubio.",
-        "en": "The 'Super Bowl' of European WCS: the continent's biggest event, on the banks of the Danube."
+        "es": "Talleres intensivos, competición WSDC y baile social en Budapest.",
+        "en": "Intensives, WSDC competition and social dancing in Budapest."
       },
-      "description": "BudaFest es el evento más grande de Europa, con más de mil asistentes, nivel All-Star y Champion en las finales, maratón social y días de intensivos antes del fin de semana principal. Se celebra en el InterContinental, frente al Danubio y el Puente de las Cadenas. Las entradas se agotan muy rápido.",
-      "highlights": [
-        "El evento más grande de Europa.",
-        "Finales con las estrellas mundiales del WCS.",
-        "Maratón social y días de Focus Workshops.",
-        "Balnearios termales para recuperar las piernas."
-      ],
-      "levanteTip": "Para tu primera vez, mejor como espectador y bailarín social: las preliminares de Newcomer y Novice son masivas.",
+      "levanteTip": "Comprueba los días de los Focus Workshops y si se reservan por separado antes de elegir vuelos.",
       "access": "Desde el aeropuerto, bus 100E al centro (≈ 35 min) o taxi. El hotel está junto al Puente de las Cadenas.",
       "sources": [
         "https://wcs-budafest.com/",
@@ -367,14 +336,14 @@
       ],
       "teachersStatus": "confirmed",
       "teachersNote": "«Featured Instructors» de la web de la edición XVI (2027).",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/budafest/",
+      "url": "https://passport.wcslevante.es/festival/budafest/",
       "city": {
         "name": "Budapest",
         "region": "Hungría",
-        "intro": "Buda y Pest a ambos lados del Danubio: balnearios termales, arquitectura imperial y ruin bars. Es una ciudad muy asequible y el escenario del evento más grande de Europa.",
+        "intro": "El Danubio separa Buda y Pest. La ciudad es conocida por sus baños termales.",
         "culture": [
           "Parlamento, Bastión de los Pescadores y el Castillo de Buda.",
-          "Balnearios Széchenyi y Gellért, perfectos para recuperar las piernas.",
+          "Baños Széchenyi. Comprueba los horarios y si hace falta reserva.",
           "Ruin bars del barrio judío (Szimpla Kert).",
           "Paseo nocturno junto al Danubio y el Puente de las Cadenas."
         ],
@@ -394,8 +363,8 @@
         ],
         "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -444,7 +413,7 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/cologne-calling/",
+      "url": "https://passport.wcslevante.es/festival/cologne-calling/",
       "city": {
         "name": "Colonia",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -473,14 +442,11 @@
       "end": "2027-01-17",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Provenza",
         "patrimonio romano",
         "invierno"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass",
@@ -501,30 +467,25 @@
         "Joshua & Maïna"
       ],
       "summary": {
-        "es": "WSDC en Nîmes, la «Roma francesa», a 3 horas en tren desde Barcelona.",
-        "en": "WSDC event in Nîmes, the 'French Rome', 3 hours by train from Barcelona."
+        "es": "Avignon City Swing se celebra en Nîmes del 15 al 17 de enero de 2027.",
+        "en": "Avignon City Swing takes place in Nîmes from 15 to 17 January 2027."
       },
-      "description": "A pesar del nombre, el Avignon City Swing se celebra en Nîmes. Es un evento WSDC de tamaño medio con profesores de primer nivel, en una ciudad llena de patrimonio romano y con la Provenza a un paso. Muy bien conectado con España por tren.",
-      "highlights": [
-        "Tren directo desde Barcelona (≈ 3 h).",
-        "Profesores: Philippe & Florencia y Joshua & Maïna.",
-        "Primer evento WSDC del año en el sur de Francia."
-      ],
-      "levanteTip": "Combina AVE a Barcelona y tren a Nîmes: sin aeropuertos y con vistas. Una buena alternativa barata a los grandes eventos de enero.",
+      "description": "La organización anuncia tres fiestas y cuatro parejas de profesores. La dirección publicada es 202 rue Nicolas Ledoux, Nîmes.",
+      "levanteTip": "Busca el alojamiento y el transporte en Nîmes, aunque el nombre del festival mencione Aviñón.",
       "access": "Desde la estación de Nîmes, taxi o bus urbano (≈ 15 min).",
       "sources": [
         "https://www.avignoncityswing.com/",
         "https://www.thibaultandnicole.com/events/avignon-city-swing/"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-21",
       "organizer": "Rocking Club Avignonnais",
       "teachersStatus": "confirmed",
       "teachersNote": "Equipo que aparece en la web de la edición 2027. Se celebra en Nimes (202, rue Nicolas Ledoux).",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/avignon-city-swing/",
+      "url": "https://passport.wcslevante.es/festival/avignon-city-swing/",
       "city": {
         "name": "Nîmes",
         "region": "Occitania, Francia",
-        "intro": "La «Roma francesa»: tiene uno de los anfiteatros romanos mejor conservados del mundo y una Provenza a la vuelta de la esquina.",
+        "intro": "Nîmes conserva un anfiteatro romano en el centro histórico.",
         "culture": [
           "Arènes de Nîmes y la Maison Carrée.",
           "Pont du Gard (≈ 25 min), el acueducto romano.",
@@ -578,15 +539,12 @@
       "end": "2027-01-25",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "amigable",
         "temático",
         "3 salones",
         "invierno"
       ],
-      "beginner": 5,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass",
@@ -606,17 +564,10 @@
       "priceNote": "El pase no incluye hotel. En 2026 hubo paquete pase + A&O Hotel, justo detrás de la sede.",
       "website": "https://swingresolution.com/",
       "summary": {
-        "es": "Cuatro noches de WCS en Edimburgo: el evento más amigable del circuito, con temática, tartas y tres salones.",
-        "en": "Four nights of WCS in Edinburgh: the friendliest event on the circuit, themed nights, cakes and three ballrooms."
+        "es": "Cuatro noches de West Coast Swing en Edimburgo, con fiestas temáticas.",
+        "en": "Four nights of West Coast Swing in Edinburgh, including themed parties."
       },
-      "description": "Swing Resolution tiene fama de ser uno de los eventos más acogedores de Europa: noches temáticas, detalles caseros (las tartas son ya una leyenda) y tres salones de baile para que siempre haya hueco en la pista. Son cuatro noches de social, workshops inspiradores y competiciones WSDC en el corazón de Escocia.",
-      "highlights": [
-        "Ambiente súper acogedor, ideal si viajas por primera vez.",
-        "Noches temáticas y de disfraces.",
-        "Pase de estudiante a 50 £.",
-        "Edimburgo, una de las ciudades más bonitas de Europa."
-      ],
-      "levanteTip": "Muy recomendable como primer evento internacional. Saca la ETA británica con tiempo y lleva pasaporte.",
+      "levanteTip": "Consulta los requisitos de entrada en el Reino Unido para tu nacionalidad y las fechas del viaje.",
       "access": "Tranvía o Airlink desde el aeropuerto de Edimburgo hasta el centro (≈ 30 min).",
       "sources": [
         "https://swingresolution.com/",
@@ -624,11 +575,11 @@
       ],
       "verified": "2026-12-01",
       "organizer": "Swing Resolution",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-resolution/",
+      "url": "https://passport.wcslevante.es/festival/swing-resolution/",
       "city": {
         "name": "Edimburgo",
         "region": "Escocia, Reino Unido",
-        "intro": "Castillo sobre un volcán, callejones medievales y pubs con música en directo. En enero es fría pero mágica, y la comunidad escocesa es famosa por lo acogedora que es.",
+        "intro": "El castillo de Edimburgo domina el casco antiguo, con calles medievales y pubs con música en directo.",
         "culture": [
           "Castillo de Edimburgo y la Royal Mile.",
           "Subida a Arthur's Seat al amanecer.",
@@ -650,8 +601,8 @@
         ],
         "train": "Waverley: trenes a Londres en ≈ 4 h 30 min.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 40 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 40 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 30 min)."
         }
       }
     },
@@ -673,14 +624,11 @@
       "dateStatus": "confirmed",
       "dateNote": "La WSDC lo lista hasta el 25 de enero.",
       "wsdc": "trial",
-      "size": "mediano",
       "tags": [
         "hotel",
         "París",
         "invierno"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass",
@@ -703,16 +651,10 @@
       "priceRefEUR": 160,
       "website": "https://swing-in-paris.com/en",
       "summary": {
-        "es": "Evento WSDC Trial en pleno París, en el mismo hotel que el Paris Swing Classic.",
-        "en": "WSDC Trial event in central Paris, at the same hotel as Paris Swing Classic."
+        "es": "Evento WSDC Trial en París, cerca del Arco del Triunfo.",
+        "en": "WSDC Trial event in Paris near the Arc de Triomphe."
       },
-      "description": "Swing In Paris es un evento WSDC en fase Trial (los puntos cuentan igual) que se celebra en Le Méridien, junto al Arco del Triunfo. Ofrece varios tipos de pase, incluido uno social sin competición, y habitaciones en el propio hotel.",
-      "highlights": [
-        "A pasos del Arco del Triunfo y los Campos Elíseos.",
-        "Pase Social para quien no quiere competir.",
-        "Habitaciones en el hotel sede, reservables con el pase."
-      ],
-      "levanteTip": "Si vas a París, elige entre este y el Paris Swing Classic (un mes después, mismo hotel). Swing In Paris suele ser algo más tranquilo.",
+      "description": "El festival distingue entre Social Pass y Party Pass. Si quieres asistir a clases, comprueba qué pase incluye los talleres.",
       "access": "Metro Porte Maillot (línea 1) y RER C/E. Desde CDG, RER B + metro o el autobús Roissybus.",
       "sources": [
         "https://swing-in-paris.com/en",
@@ -731,11 +673,11 @@
       ],
       "teachersStatus": "confirmed",
       "teachersNote": "«Ocho coaches confirmados por ahora», según la web oficial.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-in-paris/",
+      "url": "https://passport.wcslevante.es/festival/swing-in-paris/",
       "city": {
         "name": "París",
         "region": "Île-de-France, Francia",
-        "intro": "París es uno de los grandes polos del WCS europeo: acoge varios eventos al año y tiene un nivel técnico altísimo. Ideal para ver de cerca a profesionales de primera.",
+        "intro": "París acoge varios festivales de West Coast Swing. Comprueba la dirección de cada sede antes de elegir aeropuerto y alojamiento.",
         "culture": [
           "Torre Eiffel, Arco del Triunfo y los Campos Elíseos (junto a Le Méridien).",
           "Louvre, Orsay y el Centro Pompidou.",
@@ -768,8 +710,8 @@
         ],
         "train": "Gare de Lyon: TGV directo a Barcelona (≈ 6 h 30 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h). Muchas frecuencias diarias.",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
         }
       }
     },
@@ -807,11 +749,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/cosmic-connection/",
+      "url": "https://passport.wcslevante.es/festival/cosmic-connection/",
       "city": {
         "name": "Oslo (Gardermoen)",
         "region": "Noruega",
-        "intro": "El evento se celebra junto al aeropuerto de Oslo-Gardermoen, ideal para llegar sin complicaciones. Diciembre en Noruega es nieve, velas y hygge.",
+        "intro": "El aeropuerto de Oslo-Gardermoen está fuera del centro. Comprueba dónde se celebra el evento antes de elegir alojamiento.",
         "culture": [
           "Ópera de Oslo, cuya cubierta se puede recorrer a pie.",
           "Museo Munch y el Parque Vigeland.",
@@ -833,8 +775,8 @@
         ],
         "train": "Flytoget: tren del aeropuerto a Oslo centro (≈ 20 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 30 min)."
         }
       }
     },
@@ -881,7 +823,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-and-snow/",
+      "url": "https://passport.wcslevante.es/festival/swing-and-snow/",
       "city": {
         "name": "San Petersburgo",
         "region": "Rusia",
@@ -910,14 +852,9 @@
       "end": "2027-02-07",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
-        "alta gama",
-        "nivel alto",
         "invierno alpino"
       ],
-      "beginner": 2,
-      "costLevel": 3,
       "soldOut": true,
       "prices": [
         {
@@ -933,29 +870,23 @@
       "priceRefEUR": 225,
       "website": "https://swingtzerland.com/",
       "summary": {
-        "es": "El clásico suizo de alta gama en Zúrich: nivel altísimo, organización impecable y precios a juego.",
-        "en": "The upscale Swiss classic in Zurich: very high level, flawless organisation and prices to match."
+        "es": "Los pases de Zúrich para 2027 están agotados. La organización ofrece lista de espera.",
+        "en": "Event passes for Zurich 2027 are sold out. The organisers offer a waiting list."
       },
-      "description": "Swingtzerland es uno de los históricos del circuito europeo, conocido por su organización suiza y su nivel competitivo alto. Es también uno de los más caros: el pase y, sobre todo, el alojamiento en Zúrich. Los pases de 2027 ya están agotados.",
-      "highlights": [
-        "Organización impecable.",
-        "Nivel competitivo alto.",
-        "Zúrich, el lago y los Alpes."
-      ],
-      "levanteTip": "Agotado en 2027. Si quieres ir en 2028, presupuesta alto y compra el primer día de inscripción.",
+      "levanteTip": "Comprueba si tienes plaza antes de hacer reservas sin opción de cancelación.",
       "access": "Tren desde el aeropuerto de Zúrich al centro (≈ 12 min).",
       "sources": [
         "http://www.swingtzerland.ch/index_ger.php",
         "https://www.yourdancebuddy.com/events/swingtzerland-2027",
         "https://swingtzerland.com/"
       ],
-      "verified": "2026-12-01",
-      "dateNote": "Los pases de 2027 están agotados; hay lista de espera.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swingtzerland/",
+      "verified": "2026-12-21",
+      "dateNote": "La lista de espera está en la web del festival.",
+      "url": "https://passport.wcslevante.es/festival/swingtzerland/",
       "city": {
         "name": "Zúrich",
         "region": "Suiza",
-        "intro": "La ciudad más grande de Suiza: lago, Alpes en el horizonte y una calidad de vida altísima. También es la más cara del circuito, así que planifica el presupuesto.",
+        "intro": "Zúrich se encuentra a orillas del lago del mismo nombre. Incluye el cambio de euros a francos suizos en tu presupuesto.",
         "culture": [
           "Altstadt, el Grossmünster y la Bahnhofstrasse.",
           "Paseo por el lago de Zúrich.",
@@ -982,8 +913,8 @@
         ],
         "train": "Zürich HB: red ferroviaria suiza, puntual y cara.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min)."
         }
       }
     },
@@ -1004,15 +935,11 @@
       "end": "2027-02-07",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "spa",
         "hotel",
-        "primer WSDC de Irlanda",
         "aforo limitado"
       ],
-      "beginner": 5,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -1022,16 +949,10 @@
       "priceYear": "2027",
       "website": "https://www.trinityswing.com/",
       "summary": {
-        "es": "El primer evento WSDC de Irlanda, en un hotel-spa: 4 niveles de workshops, 3 noches y 2 salones.",
-        "en": "Ireland's first WSDC event, at a spa hotel: 4 workshop levels, 3 party nights and 2 ballrooms."
+        "es": "Clases y tres noches de baile en un hotel con spa en Dundalk, Irlanda.",
+        "en": "Workshops and three nights of dancing at a spa hotel in Dundalk, Ireland."
       },
-      "description": "Tras su edición Trial, Trinity Swing se convirtió en el primer evento registrado WSDC de Irlanda. La tercera edición vuelve al Carrickdale Hotel & Spa, con 4 niveles de workshops, 3 noches de fiesta y 2 salones. Tras llenarse el año pasado, este año limitan las entradas.",
-      "highlights": [
-        "Spa en el hotel para recuperar después de bailar.",
-        "Formato boutique y aforo limitado.",
-        "4 niveles de workshops."
-      ],
-      "levanteTip": "Compra pronto: el aforo es limitado. Irlanda está en la UE: basta el DNI.",
+      "levanteTip": "Si viajas a través de Belfast, revisa también los requisitos de entrada en el Reino Unido.",
       "access": "Bus o coche desde el aeropuerto de Dublín (≈ 1 h).",
       "sources": [
         "https://www.trinityswing.com/",
@@ -1048,11 +969,11 @@
         "Bruno Lineker & Alyson Candido"
       ],
       "teachersStatus": "confirmed",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/trinity-swing/",
+      "url": "https://passport.wcslevante.es/festival/trinity-swing/",
       "city": {
         "name": "Dundalk",
         "region": "Condado de Louth, Irlanda",
-        "intro": "Ciudad irlandesa a medio camino entre Dublín y Belfast. El festival se celebra en un hotel-spa rodeado de colinas: ambiente íntimo, chimeneas y pintas.",
+        "intro": "Dundalk está entre Dublín y Belfast. Comprueba las conexiones con la sede desde cada aeropuerto.",
         "culture": [
           "Península de Cooley y los paisajes de la leyenda de Cú Chulainn.",
           "Monasterboice y Mellifont, joyas monásticas medievales.",
@@ -1079,8 +1000,8 @@
         ],
         "train": "Estación de Dundalk: línea Enterprise Dublín–Belfast.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Dublín (≈ 2 h 30 min).",
-          "barcelona": "Vuelo directo a Dublín (≈ 2 h 30 min)."
+          "madrid": "Vuelo directo según temporada a Dublín (≈ 2 h 30 min).",
+          "barcelona": "Vuelo directo según temporada a Dublín (≈ 2 h 30 min)."
         }
       }
     },
@@ -1102,14 +1023,11 @@
       "dateStatus": "confirmed",
       "dateNote": "Festival del 9 al 14 de febrero. La competición WSDC es el sábado 13 de febrero de 2027.",
       "wsdc": "registry",
-      "size": "masivo",
       "tags": [
         "multiestilo",
         "parque temático",
         "hoteles temáticos"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "WCS Eventpass (11–13 feb.)",
@@ -1137,16 +1055,10 @@
       "priceNote": "El hotel Colosseo estará cerrado por reformas a principios de 2027.",
       "website": "https://www.euro-dance-festival.com/en/rust/wsdc/",
       "summary": {
-        "es": "Megafestival multiestilo dentro de Europa-Park, con sala de WCS hasta las 3:00 y competición WSDC el sábado.",
-        "en": "A huge multi-style festival inside Europa-Park, with a WCS area until 3 am and WSDC competition on Saturday."
+        "es": "Festival de varios estilos de baile en Europa-Park, con un programa de West Coast Swing.",
+        "en": "Multi-style dance festival at Europa-Park with a West Coast Swing programme."
       },
-      "description": "El Euro Dance Festival es un festival enorme de muchos estilos (salsa, bachata, kizomba, WCS...) en los hoteles temáticos de Europa-Park. El área de West Coast Swing abre hasta las 3:00 el viernes y el sábado, y el sábado 13 se celebra la competición WSDC. Existe un pase específico de WCS mucho más barato que el pase general.",
-      "highlights": [
-        "Pase WCS específico por 99 €.",
-        "Hoteles temáticos dentro del parque.",
-        "Puedes probar otros estilos en las salas vecinas."
-      ],
-      "levanteTip": "Compra solo el WCS Eventpass (99 €) si vas a por el West: el pase general es para quien también baila otros estilos.",
+      "levanteTip": "Compara las actividades del WCS Eventpass con las del pase general antes de elegir.",
       "access": "Shuttle o coche desde Basilea o Estrasburgo. Estación Ringsheim/Europa-Park.",
       "sources": [
         "https://www.euro-dance-festival.com/en/rust/wsdc/",
@@ -1155,11 +1067,11 @@
       ],
       "verified": "2026-12-01",
       "organizer": "Gutmann Events GmbH & Co. KG",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/euro-dance-festival/",
+      "url": "https://passport.wcslevante.es/festival/euro-dance-festival/",
       "city": {
         "name": "Rust (Europa-Park)",
         "region": "Baden-Wurtemberg, Alemania",
-        "intro": "El festival se celebra dentro de Europa-Park, el mayor parque temático de Alemania: hoteles temáticos, varias salas y miles de bailarines de muchos estilos.",
+        "intro": "En Rust se encuentra Europa-Park. Comprueba en qué hotel se imparte cada taller antes de reservar.",
         "culture": [
           "Europa-Park y Rulantica (parque acuático cubierto).",
           "Estrasburgo (≈ 45 min): catedral y la Petite France.",
@@ -1191,8 +1103,8 @@
         ],
         "train": "Estación Ringsheim/Europa-Park, con shuttle al parque.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Basilea (easyJet) y coche o shuttle.",
-          "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min)."
+          "madrid": "Vuelo directo según temporada a Basilea (easyJet) y coche o shuttle.",
+          "barcelona": "Vuelo directo según temporada a Basilea (≈ 1 h 40 min)."
         }
       }
     },
@@ -1213,15 +1125,11 @@
       "end": "2027-02-21",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "hotel",
         "gastronomía",
-        "mar",
-        "puntos al inicio de año"
+        "mar"
       ],
-      "beginner": 5,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass",
@@ -1245,17 +1153,11 @@
       "priceNote": "El alojamiento y las comidas se reservan directamente con el hotel, escribiendo a reservas@hotelcarlos.es con el asunto «WESTIE FEST 2027».",
       "website": "https://www.arousawestiefest.com/",
       "summary": {
-        "es": "El evento boutique de Galicia: competición WSDC sin preliminares masivas, marisco, albariño y hospitalidad atlántica.",
-        "en": "Galicia's boutique WSDC event: competitions without huge prelims, seafood, Albariño wine and Atlantic hospitality."
+        "es": "Clases, competición WSDC y baile social en Sanxenxo, junto a la playa de Silgar.",
+        "en": "Workshops, WSDC competition and social dancing in Sanxenxo, near Silgar beach."
       },
-      "description": "El Arousa Westie Fest abre la temporada española de puntos. Como es un evento boutique, el aforo es más reducido que en las grandes convenciones europeas: las rondas preliminares son más cortas y los jueces te ven más veces, algo clave si buscas tus primeros puntos. Todo ocurre en un único hotel frente a la playa de Silgar (clases, competiciones y sociales), y la parte gastronómica es tan protagonista como la pista.",
-      "highlights": [
-        "Ideal para debutar en Newcomer o Novice: preliminares menos multitudinarias.",
-        "Formato hotel: duermes, comes y bailas en el mismo edificio.",
-        "Gastronomía gallega de primer nivel y albariño de la D.O. Rías Baixas.",
-        "Primera cita WSDC del año en España."
-      ],
-      "levanteTip": "Es nuestra recomendación n.º 1 para tu primer Jack & Jill. Reserva el early bird en pareja (leader + follower del mismo nivel) en cuanto abran: solo hay 20 plazas.",
+      "description": "El Hotel Carlos I Silgar acoge las actividades del festival. El pase y el alojamiento se reservan por separado.",
+      "levanteTip": "Antes de elegir la tarifa anticipada, comprueba los requisitos de inscripción en pareja y la disponibilidad para tu rol.",
       "access": "El hotel está en el paseo de Silgar, en el centro de Sanxenxo. Desde Vigo o Santiago no hay transporte público directo cómodo: coche de alquiler o taxi compartido.",
       "sources": [
         "https://www.arousawestiefest.com/",
@@ -1274,14 +1176,14 @@
       ],
       "teachersStatus": "confirmed",
       "teachersNote": "Equipo publicado en la web de la edición 2027. MC: Manuel Ibirocay, Sara Mouchon y Cris Sinn. Head DJ: Kevin Town.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/arousa-westie-fest/",
+      "url": "https://passport.wcslevante.es/festival/arousa-westie-fest/",
       "city": {
         "name": "Sanxenxo",
         "region": "Pontevedra, Galicia",
-        "intro": "Capital turística de las Rías Baixas, a orillas de la ría de Pontevedra. En febrero es un pueblo tranquilo, sin aglomeraciones, con paseos frente al Atlántico y luz de invierno preciosa.",
+        "intro": "Sanxenxo está en las Rías Baixas, a orillas de la ría de Pontevedra. El paseo de Silgar recorre la playa junto al centro.",
         "culture": [
           "Paseo marítimo de Silgar y su playa urbana, a pie del hotel del evento.",
-          "Excursión a Pontevedra (25 min): casco histórico peatonal, uno de los mejor conservados de Galicia.",
+          "Excursión a Pontevedra (25 min): paseo por el casco histórico peatonal.",
           "Mirador de A Lanzada y la ermita románica junto al mar."
         ],
         "food": [
@@ -1306,7 +1208,7 @@
         "train": "Estación de Pontevedra (≈ 25 min en taxi o bus a Sanxenxo).",
         "fromSpain": {
           "madrid": "AVE/Alvia Madrid–Pontevedra (≈ 4 h) o vuelo a Vigo/Santiago (≈ 1 h 10 min).",
-          "barcelona": "Vuelo directo a Santiago o Vigo (≈ 1 h 40 min)."
+          "barcelona": "Vuelo directo según temporada a Santiago o Vigo (≈ 1 h 40 min)."
         }
       }
     },
@@ -1346,7 +1248,7 @@
         "https://www.tickettailor.com/events/tanzschuletanzraum/2060010"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/carnival-swing-koln/",
+      "url": "https://passport.wcslevante.es/festival/carnival-swing-koln/",
       "city": {
         "name": "Colonia",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -1375,14 +1277,11 @@
       "end": "2027-02-21",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Praga",
         "invierno",
         "intensivo"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass (2026)",
@@ -1409,27 +1308,21 @@
       "priceRefEUR": 205,
       "website": "https://praguealchemyswing.cz/",
       "summary": {
-        "es": "WSDC en la ciudad de las cien torres, a mediados de febrero.",
-        "en": "WSDC event in the city of a hundred spires, in mid-February."
+        "es": "Talleres y competición WSDC en Praga.",
+        "en": "Workshops and WSDC competition in Prague."
       },
-      "description": "Prague Alchemy Swing es el evento WSDC de la capital checa: workshops, intensivo, pre-party el jueves y competiciones oficiales. Praga en invierno, con niebla sobre el Moldava, es preciosa.",
-      "highlights": [
-        "Praga invernal.",
-        "Intensivo previo.",
-        "Cerveza checa a precio checo."
-      ],
-      "levanteTip": "Las tarifas suben mucho con el tiempo (de 165 a 205 €): compra en verano.",
+      "levanteTip": "Si vas al intensivo o a la fiesta previa, comprueba cuándo necesitas llegar y qué incluye tu pase.",
       "access": "Desde el aeropuerto, bus + metro (≈ 40 min) o taxi (≈ 30 min).",
       "sources": [
         "https://praguealchemyswing.cz/",
         "https://praguealchemyswing.cz/passes"
       ],
       "verified": "2026-10-18",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/prague-alchemy-swing/",
+      "url": "https://passport.wcslevante.es/festival/prague-alchemy-swing/",
       "city": {
         "name": "Praga",
         "region": "República Checa",
-        "intro": "La ciudad de las cien torres: puentes góticos, cerveza legendaria y un invierno de postal.",
+        "intro": "El puente de Carlos conecta el casco antiguo de Praga con Malá Strana.",
         "culture": [
           "Puente de Carlos y el Castillo de Praga.",
           "Plaza de la Ciudad Vieja y su reloj astronómico.",
@@ -1439,7 +1332,7 @@
           "Svíčková (solomillo en salsa de nata con knedlíky).",
           "Goulash checo con cerveza.",
           "Trdelník (aunque es más turístico que tradicional).",
-          "Pilsner Urquell de barril, la mejor del mundo según los checos."
+          "Pilsner Urquell de barril."
         ],
         "climate": "Febrero: −3 a 4 °C.",
         "airports": [
@@ -1451,8 +1344,8 @@
         ],
         "train": "Praha hlavní nádraží.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h).",
-          "barcelona": "Vuelo directo (≈ 2 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 30 min)."
         }
       }
     },
@@ -1491,11 +1384,11 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/valentine-swing/",
+      "url": "https://passport.wcslevante.es/festival/valentine-swing/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -1517,8 +1410,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     },
@@ -1540,14 +1433,10 @@
       "dateStatus": "confirmed",
       "dateNote": "Algunos listados lo alargan hasta el 1 de marzo.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "hotel",
-        "París",
-        "nivel alto"
+        "París"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass",
@@ -1566,16 +1455,9 @@
       "priceRefEUR": 170,
       "website": "https://parisswingclassic.com/",
       "summary": {
-        "es": "Gran WSDC parisino con unos 2.000 m² de pista en un cuatro estrellas junto a los Campos Elíseos.",
-        "en": "Major Parisian WSDC event with about 2,000 m² of dance floor in a 4-star hotel by the Champs-Élysées."
+        "es": "Festival de West Coast Swing cerca de los Campos Elíseos, en París.",
+        "en": "West Coast Swing festival near the Champs-Élysées in Paris."
       },
-      "description": "El Paris Swing Classic es uno de los grandes eventos franceses del registro WSDC: una pista enorme, nivel muy alto y habitaciones con descuento para los asistentes en el propio hotel.",
-      "highlights": [
-        "Alrededor de 2.000 m² de pista.",
-        "Habitaciones premium con descuento para asistentes.",
-        "Descuentos del 50 % para All-Stars, juniors y overseas."
-      ],
-      "levanteTip": "Reserva el super bird en cuanto abra: las tarifas suben rápido.",
       "access": "Metro Porte Maillot (línea 1) y RER C/E.",
       "sources": [
         "https://parisswingclassic.com/",
@@ -1596,11 +1478,11 @@
       ],
       "teachersStatus": "confirmed",
       "teachersNote": "Nueve parejas anunciadas en la ficha oficial de la edición 2027 en DanceApp.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/paris-swing-classic/",
+      "url": "https://passport.wcslevante.es/festival/paris-swing-classic/",
       "city": {
         "name": "París",
         "region": "Île-de-France, Francia",
-        "intro": "París es uno de los grandes polos del WCS europeo: acoge varios eventos al año y tiene un nivel técnico altísimo. Ideal para ver de cerca a profesionales de primera.",
+        "intro": "París acoge varios festivales de West Coast Swing. Comprueba la dirección de cada sede antes de elegir aeropuerto y alojamiento.",
         "culture": [
           "Torre Eiffel, Arco del Triunfo y los Campos Elíseos (junto a Le Méridien).",
           "Louvre, Orsay y el Centro Pompidou.",
@@ -1633,8 +1515,8 @@
         ],
         "train": "Gare de Lyon: TGV directo a Barcelona (≈ 6 h 30 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h). Muchas frecuencias diarias.",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
         }
       }
     },
@@ -1655,15 +1537,11 @@
       "end": "2027-02-28",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "spa",
         "nieve",
-        "todo en un edificio",
-        "experiencia única"
+        "todo en un edificio"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -1673,27 +1551,21 @@
       "priceYear": "2027",
       "website": "https://www.wintercoastswing.com/",
       "summary": {
-        "es": "WSDC en un hotel-spa de la región de los lagos de Finlandia: pista, habitación, sauna y túnel de esquí bajo el mismo techo.",
-        "en": "WSDC event at a spa hotel in Finnish Lakeland: dance floor, room, sauna and ski tunnel under one roof."
+        "es": "West Coast Swing en el hotel Vesileppis de Leppävirta, Finlandia.",
+        "en": "West Coast Swing at Hotel Vesileppis in Leppävirta, Finland."
       },
-      "description": "Winter Coast Swing es uno de los dos eventos WSDC de Finlandia (el otro es Finnfest). El hotel Vesileppis lo tiene todo en un edificio: pista principal de 450 m², habitaciones, desayuno, spa, túnel de esquí indoor y pista de hielo. El hotel se llena: reserva habitación pronto.",
-      "highlights": [
-        "Todo en el mismo edificio: no hace falta salir al frío.",
-        "Spa y sauna finlandesa.",
-        "Posibilidad de ver auroras boreales."
-      ],
-      "levanteTip": "El viaje es largo (Helsinki + conexión a Kuopio), así que combínalo con Helsinki. Es una experiencia que no se olvida.",
+      "levanteTip": "Comprueba la conexión entre el aeropuerto y Leppävirta antes de comprar el vuelo.",
       "access": "Desde el aeropuerto de Kuopio, ≈ 45 min en coche o traslado.",
       "sources": [
         "https://www.wintercoastswing.com/",
         "https://www.vesileppis.fi/en/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/winter-coast-swing/",
+      "url": "https://passport.wcslevante.es/festival/winter-coast-swing/",
       "city": {
         "name": "Leppävirta",
         "region": "Savonia del Norte, Finlandia",
-        "intro": "Un hotel-spa en plena región de los lagos de Finlandia: lagos helados, sauna y una pista de 450 m² con todo bajo el mismo techo. Es un festival invernal único.",
+        "intro": "Leppävirta está en la región de los lagos de Finlandia. Si combinas el viaje con una visita a la sauna, consulta los horarios del hotel.",
         "culture": [
           "Sauna finlandesa y baño en hielo (avanto), si te atreves.",
           "Kuopio (≈ 45 min) y la colina de Puijo.",
@@ -1705,7 +1577,7 @@
           "Karjalanpiirakka (empanadillas de Carelia).",
           "Café, mucho café: los finlandeses son los mayores consumidores del mundo."
         ],
-        "climate": "Febrero: −15 a −3 °C. Ropa térmica obligatoria.",
+        "climate": "Febrero: −15 a −3 °C. Valora llevar ropa térmica.",
         "airports": [
           {
             "code": "KUO",
@@ -1762,7 +1634,7 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/norway-westie-fest/",
+      "url": "https://passport.wcslevante.es/festival/norway-westie-fest/",
       "city": {
         "name": "Trondheim",
         "region": "Trøndelag, Noruega",
@@ -1792,13 +1664,10 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas publicadas en la web oficial (9.ª edición).",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "hotel",
         "premium"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -1808,14 +1677,9 @@
       "priceYear": "—",
       "website": "http://www.dutchopenwcs.com",
       "summary": {
-        "es": "El evento WSDC histórico de los Países Bajos, en formato hotel.",
-        "en": "The Netherlands' long-running WSDC event, in hotel format."
+        "es": "Festival WSDC en un hotel en Venray, Países Bajos.",
+        "en": "WSDC event at a hotel in Venray, the Netherlands."
       },
-      "description": "El Dutch Open es desde hace años el evento WSDC de referencia en los Países Bajos. Se celebra en formato hotel en Venray, cerca de Eindhoven y de la frontera alemana.",
-      "highlights": [
-        "Formato hotel: todo bajo el mismo techo.",
-        "Cerca del aeropuerto de Eindhoven."
-      ],
       "access": "Tren desde Eindhoven o taxi desde el aeropuerto de Weeze.",
       "sources": [
         "https://www.yourdancebuddy.com/events/dutch-open-west-coast-swing-2026",
@@ -1831,14 +1695,14 @@
         "Alexandre & Christelle"
       ],
       "teachersStatus": "confirmed",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/dutch-open-wcs/",
+      "url": "https://passport.wcslevante.es/festival/dutch-open-wcs/",
       "city": {
         "name": "Venray",
         "region": "Limburgo, Países Bajos",
-        "intro": "Localidad holandesa cerca de la frontera alemana. El evento es de formato hotel cerrado: todo pasa en el mismo edificio.",
+        "intro": "Venray está en el sureste de los Países Bajos, cerca de la frontera alemana.",
         "culture": [
           "Parque Nacional De Maasduinen.",
-          "Maastricht (≈ 1 h): una de las ciudades más bonitas de Holanda.",
+          "Maastricht (≈ 1 h), en los Países Bajos.",
           "Eindhoven (≈ 40 min): diseño y el museo Van Abbe."
         ],
         "food": [
@@ -1867,8 +1731,8 @@
         ],
         "train": "Estación de Venray, con conexión a Eindhoven y Nimega.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Eindhoven o Ámsterdam.",
-          "barcelona": "Vuelo directo a Eindhoven o Ámsterdam."
+          "madrid": "Vuelo directo según temporada a Eindhoven o Ámsterdam.",
+          "barcelona": "Vuelo directo según temporada a Eindhoven o Ámsterdam."
         }
       }
     },
@@ -1908,14 +1772,14 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westie-spring-thing/",
+      "url": "https://passport.wcslevante.es/festival/westie-spring-thing/",
       "city": {
         "name": "Budapest",
         "region": "Hungría",
-        "intro": "Buda y Pest a ambos lados del Danubio: balnearios termales, arquitectura imperial y ruin bars. Es una ciudad muy asequible y el escenario del evento más grande de Europa.",
+        "intro": "El Danubio separa Buda y Pest. La ciudad es conocida por sus baños termales.",
         "culture": [
           "Parlamento, Bastión de los Pescadores y el Castillo de Buda.",
-          "Balnearios Széchenyi y Gellért, perfectos para recuperar las piernas.",
+          "Baños Széchenyi. Comprueba los horarios y si hace falta reserva.",
           "Ruin bars del barrio judío (Szimpla Kert).",
           "Paseo nocturno junto al Danubio y el Puente de las Cadenas."
         ],
@@ -1935,8 +1799,8 @@
         ],
         "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -1958,14 +1822,11 @@
       "dateStatus": "confirmed",
       "dateNote": "La WSDC lo lista hasta el 22 de marzo.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "gastronomía",
         "shows",
         "routines"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass (2026)",
@@ -1986,30 +1847,23 @@
       ],
       "priceYear": "2026 (referencia)",
       "priceRefEUR": 180,
-      "priceNote": "El early bird suele abrir el 1 de diciembre del año anterior.",
       "website": "https://www.west-in-lyon.fr/",
       "summary": {
-        "es": "Uno de los grandes WSDC franceses de primavera, en la capital gastronómica de Francia.",
-        "en": "One of France's big spring WSDC events, in the country's food capital."
+        "es": "Competición WSDC, Jack & Jill y Strictly en Lyon.",
+        "en": "WSDC event featuring Jack & Jill and Strictly in Lyon."
       },
-      "description": "West In Lyon reúne workshops, fiestas, competiciones (Jack & Jill, Strictly y Routines) y shows. La comunidad lionesa es muy activa, y el evento combina nivel competitivo alto con una ciudad ideal para comer bien.",
-      "highlights": [
-        "Jack & Jill, Strictly y Routines.",
-        "Shows de profesionales.",
-        "Lyon: bouchons, Vieux Lyon y TGV directo desde Barcelona."
-      ],
-      "levanteTip": "España es país fronterizo con Francia, así que no aplica el Foreign Pass. Aun así, el early bird de diciembre es buena opción. Barcelona–Lyon en TGV directo tarda unas 5 horas.",
+      "levanteTip": "Antes de elegir el Foreign Pass, consulta qué países admite la organización y qué documento solicita.",
       "access": "Lyon tiene metro y tranvía excelentes. Desde el aeropuerto, Rhônexpress hasta Part-Dieu.",
       "sources": [
         "https://www.west-in-lyon.fr/pass-1",
         "https://www.facebook.com/westinlyonwcs/"
       ],
       "verified": "2026-10-18",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/west-in-lyon/",
+      "url": "https://passport.wcslevante.es/festival/west-in-lyon/",
       "city": {
         "name": "Lyon",
         "region": "Auvernia-Ródano-Alpes, Francia",
-        "intro": "La capital gastronómica de Francia, en la confluencia del Ródano y el Saona. Tiene una comunidad westie muy activa que organiza varios eventos al año.",
+        "intro": "Lyon se encuentra en la confluencia del Ródano y el Saona. Puedes recorrer el casco antiguo y conocer los bouchons, sus restaurantes tradicionales.",
         "culture": [
           "Vieux Lyon (Patrimonio de la Humanidad) y sus traboules, los pasajes secretos.",
           "Basílica de Fourvière y vistas de toda la ciudad.",
@@ -2029,10 +1883,10 @@
             "distance": "≈ 30 min del centro (Rhônexpress)"
           }
         ],
-        "train": "Part-Dieu: TGV directo a Barcelona (≈ 5 h) y París (≈ 2 h).",
+        "train": "Part-Dieu: tren a Barcelona (≈ 5 h) y París (≈ 2 h).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 1 h 50 min).",
-          "barcelona": "TGV directo (≈ 5 h) o vuelo directo (≈ 1 h 15 min)."
+          "madrid": "Vuelo directo según temporada (≈ 1 h 50 min).",
+          "barcelona": "Tren a Lyon (≈ 5 h) o vuelo directo según temporada (≈ 1 h 15 min)."
         }
       }
     },
@@ -2053,14 +1907,9 @@
       "end": "2027-03-22",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
-        "asequible",
-        "energía joven",
         "hotel"
       ],
-      "beginner": 4,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass (2025)",
@@ -2075,16 +1924,10 @@
       "priceRefEUR": 125,
       "website": "https://kingswing.pl/",
       "summary": {
-        "es": "La opción europea más económica: WSDC de calidad en Cracovia a precios polacos.",
-        "en": "Europe's best-value option: quality WSDC event in Kraków at Polish prices."
+        "es": "Festival WSDC en Cracovia, Polonia.",
+        "en": "WSDC festival in Kraków, Poland."
       },
-      "description": "King Swing es uno de los mejores ejemplos de por qué Polonia es una potencia del WCS: eventos de alta calidad a precios muy competitivos. Tiene ambiente joven y entusiasta, menos rígido que los históricos de Europa occidental, y se celebra en un hotel junto al casco histórico.",
-      "highlights": [
-        "Uno de los Full Pass más baratos del circuito WSDC.",
-        "Alojamiento y comida muy asequibles.",
-        "Cracovia, joya medieval."
-      ],
-      "levanteTip": "Nuestra opción internacional recomendada para empezar a competir con poco presupuesto.",
+      "levanteTip": "Compara el importe en eslotis con el cargo en euros, incluidas las comisiones de cambio de tu tarjeta.",
       "access": "Desde el aeropuerto, tren al centro (≈ 20 min) y unos minutos a pie o en taxi.",
       "sources": [
         "https://www.yourdancebuddy.com/events/king-swing-2027",
@@ -2093,13 +1936,13 @@
       "verified": "2026-12-01",
       "organizer": "Skalski Dance School",
       "dateNote": "Fechas de la web oficial y la WSDC. scoring.dance lo lista del 19 al 23 de marzo.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/king-swing/",
+      "url": "https://passport.wcslevante.es/festival/king-swing/",
       "city": {
         "name": "Cracovia",
         "region": "Polonia",
-        "intro": "Joya medieval intacta, antigua capital real y una de las ciudades más bonitas (y baratas) de Europa. Tiene dos eventos WSDC al año: King Swing en primavera y Santa Swing en Navidad.",
+        "intro": "Cracovia fue capital real de Polonia. La plaza del Mercado y el castillo de Wawel forman parte de su centro histórico.",
         "culture": [
-          "Rynek Główny, la plaza medieval más grande de Europa.",
+          "Rynek Główny, la plaza medieval del Mercado.",
           "Castillo de Wawel y el barrio judío de Kazimierz.",
           "Minas de sal de Wieliczka (≈ 30 min).",
           "Visita a Auschwitz-Birkenau (≈ 1 h 30 min), dura pero necesaria."
@@ -2125,8 +1968,8 @@
         ],
         "train": "Kraków Główny.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 50 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 50 min)."
         }
       }
     },
@@ -2147,14 +1990,10 @@
       "end": "2027-03-29",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "masivo",
       "tags": [
         "campeonato nacional",
-        "nivel élite",
         "aeropuerto"
       ],
-      "beginner": 2,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass (edición anterior)",
@@ -2169,15 +2008,9 @@
       "priceRefEUR": 210,
       "website": "https://www.ukwcschamps.com/",
       "summary": {
-        "es": "El campeonato británico: un gigante con muchísimos competidores, incluidos muchos de Estados Unidos.",
-        "en": "The British championship: a giant event drawing many competitors, including many from the US."
+        "es": "Campeonato británico de West Coast Swing junto al aeropuerto de Heathrow.",
+        "en": "UK West Coast Swing championships near Heathrow Airport."
       },
-      "description": "El UK Championships es uno de los eventos de referencia de Europa y atrae a muchos competidores estadounidenses. Se celebra en un hotel pegado a Heathrow. Para 2027 el registro ya figura como completo, así que solo queda vigilar la lista de espera o las reventas oficiales.",
-      "highlights": [
-        "Nivel élite europeo y estadounidense.",
-        "Logística facilísima junto a Heathrow.",
-        "Uno de los «tres grandes» de Europa."
-      ],
       "access": "Shuttle o bus local desde Heathrow (≈ 5–10 min).",
       "sources": [
         "https://www.ukwcschamps.com/registration",
@@ -2200,11 +2033,11 @@
       "teachersStatus": "unconfirmed",
       "teachersNote": "Lista de la web oficial sin año indicado. La web aún mezcla datos de 2025 y 2027.",
       "dateNote": "Fechas según la WSDC y DanceApp. La web oficial anuncia la edición del 20.º aniversario en 2027.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/uk-wcs-championships/",
+      "url": "https://passport.wcslevante.es/festival/uk-wcs-championships/",
       "city": {
         "name": "Londres (Heathrow)",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Varios de los grandes eventos británicos se celebran en hoteles pegados a Heathrow: llegas del avión a la pista sin pasar por el centro. Si te sobra un día, Londres está a 15 minutos en el Elizabeth Line o el Heathrow Express.",
+        "intro": "Varios festivales se celebran en hoteles de la zona de Heathrow. Si llegas a otro aeropuerto de Londres, calcula el tiempo de traslado hasta la sede.",
         "culture": [
           "Westminster, el Big Ben y el London Eye.",
           "Museos gratuitos: British Museum, National Gallery y Tate Modern.",
@@ -2236,8 +2069,8 @@
         ],
         "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
+          "madrid": "Vuelo directo según temporada a Heathrow (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada a Heathrow o Gatwick (≈ 2 h 10 min)."
         }
       }
     },
@@ -2269,14 +2102,14 @@
       "dateNote": "Fechas de la ficha oficial en DanceApp. No aparece en el calendario de la WSDC: confirma en la web si habrá puntos.",
       "website": "https://www.arcticwestiefest.no",
       "summary": {
-        "es": "El evento de West Coast Swing más al norte: Tromsø, bajo la aurora boreal.",
-        "en": "The northernmost West Coast Swing event: Tromsø, under the northern lights."
+        "es": "West Coast Swing en Tromsø, al norte de Noruega.",
+        "en": "West Coast Swing in Tromsø, northern Norway."
       },
       "sources": [
         "https://danceapp.net/events/196/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/arctic-westie-fest/",
+      "url": "https://passport.wcslevante.es/festival/arctic-westie-fest/",
       "city": {
         "name": "Tromsø",
         "region": "Troms, Noruega",
@@ -2305,14 +2138,11 @@
       "end": "2027-04-04",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "primavera",
         "Roma",
         "niveles por audición"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass",
@@ -2331,22 +2161,16 @@
         "en": "Spring WSDC event in Rome at a hotel by the Appian Way, with Roman-themed levels."
       },
       "description": "Swing in Capital es el evento WSDC de West Coast Swing Roma. Tiene Jack & Jill y Strictly oficiales, y los workshops se ordenan por niveles con nombres romanos (de Legionary a Colosseum) según tus puntos WSDC o una audición. La sede está en un entorno verde junto a la Vía Apia.",
-      "highlights": [
-        "Precio muy competitivo (149 €).",
-        "Justo después de Semana Santa (Pascua es el 28 de marzo de 2027): Roma en primavera.",
-        "Ciampino a 15 minutos."
-      ],
-      "levanteTip": "La inscripción abrió el 1 de octubre de 2026.",
       "access": "Desde Ciampino, taxi (≈ 15 min). Desde Fiumicino, ≈ 45 min.",
       "sources": [
         "https://swingincapital.com/?locale=en"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-in-capital/",
+      "url": "https://passport.wcslevante.es/festival/swing-in-capital/",
       "city": {
         "name": "Roma",
         "region": "Lacio, Italia",
-        "intro": "La Ciudad Eterna en primavera. El hotel del festival está junto al Parque de la Vía Apia Antigua, en un entorno verde lejos del caos del centro.",
+        "intro": "La Vía Apia Antigua se encuentra al sur del centro de Roma.",
         "culture": [
           "Coliseo, Foro Romano y el Palatino.",
           "Vaticano: Basílica de San Pedro y la Capilla Sixtina.",
@@ -2374,8 +2198,8 @@
         ],
         "train": "Roma Termini.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min)."
         }
       }
     },
@@ -2416,7 +2240,7 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/franconian-swing-project/",
+      "url": "https://passport.wcslevante.es/festival/franconian-swing-project/",
       "city": {
         "name": "Núremberg",
         "region": "Baviera, Alemania",
@@ -2463,7 +2287,7 @@
         "https://slovenianopen.dance/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/slovenian-open/",
+      "url": "https://passport.wcslevante.es/festival/slovenian-open/",
       "city": {
         "name": "Liubliana",
         "region": "Eslovenia",
@@ -2493,14 +2317,11 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas publicadas en la web oficial (16–18 de abril de 2027).",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "regional",
         "hotel",
         "Atlántico"
       ],
-      "beginner": 4,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass (2025)",
@@ -2512,28 +2333,21 @@
       "priceNote": "La edición 2025 no tuvo competiciones WSDC (hubo Jack & Jill no oficial). Comprueba el formato de 2027.",
       "website": "https://www.westynantes.com/",
       "summary": {
-        "es": "Evento regional asequible en Nantes, con la técnica de la escuela francesa.",
-        "en": "Affordable regional event in Nantes, showcasing French technique."
+        "es": "Encuentro de West Coast Swing en Nantes del 16 al 18 de abril de 2027.",
+        "en": "West Coast Swing in Nantes from 16 to 18 April 2027."
       },
-      "description": "Westy Nantes es un evento regional sólido en un hotel de la zona de la Beaujoire. Tiene precio contenido y tamaño manejable, buenos para ganar experiencia lejos de las grandes multitudes.",
-      "highlights": [
-        "Uno de los pases más baratos del circuito francés.",
-        "Ambiente de comunidad.",
-        "Nantes: creativa, verde y muy cómoda."
-      ],
-      "levanteTip": "Confirma antes si habrá puntos WSDC en 2027. Si buscas sobre todo bailar y aprender, merece la pena igualmente.",
       "access": "Tranvía línea 1 (Beaujoire) desde el centro. Desde el aeropuerto, navette al centro y tranvía.",
       "sources": [
         "https://www.yourdancebuddy.com/events/westy-nantes-2027",
         "https://www.danceplace.com/index/no/14610/Westy+Nantes-2025-Nantes-France-West+Coast+Swing+Dance+event",
         "https://www.westynantes.com/"
       ],
-      "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westy-nantes/",
+      "verified": "2026-12-21",
+      "url": "https://passport.wcslevante.es/festival/westy-nantes/",
       "city": {
         "name": "Nantes",
         "region": "Países del Loira, Francia",
-        "intro": "Ciudad creativa y verde a orillas del Loira, cuna de Julio Verne. Es muy cómoda para un fin de semana.",
+        "intro": "Nantes está a orillas del Loira y es la ciudad natal de Julio Verne.",
         "culture": [
           "Les Machines de l'Île y su elefante mecánico gigante.",
           "Castillo de los Duques de Bretaña.",
@@ -2556,7 +2370,7 @@
         "train": "Gare de Nantes: TGV a París en ≈ 2 h.",
         "fromSpain": {
           "madrid": "Vuelo directo según temporada (≈ 1 h 40 min) o vía París.",
-          "barcelona": "Vuelo directo (≈ 1 h 40 min)."
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 40 min)."
         }
       }
     },
@@ -2577,14 +2391,11 @@
       "end": "2027-04-26",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "aeropuerto",
         "Zero to Hero",
         "Strictly"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass internacional",
@@ -2603,16 +2414,10 @@
       "priceRefEUR": 175,
       "website": "https://detonationdance.com/",
       "summary": {
-        "es": "Weekender de primavera junto al aeropuerto de Manchester, con Jack & Jill WSDC, Strictly y programa «Zero to Hero».",
-        "en": "Spring weekender by Manchester Airport with WSDC Jack & Jills, Strictly and a 'Zero to Hero' track."
+        "es": "Jack & Jill y Strictly Swing cerca del aeropuerto de Manchester.",
+        "en": "Jack & Jill and Strictly Swing near Manchester Airport."
       },
-      "description": "Detonation Dance, organizado por Easton Swing, es uno de los grandes eventos británicos de primavera. Hay Jack & Jill WSDC, Strictly Swing y un programa específico para principiantes (Zero to Hero). Los internacionales tienen precio propio, más bajo.",
-      "highlights": [
-        "Tarifa especial para internacionales.",
-        "Programa Zero to Hero para quien empieza.",
-        "Hotel en el mismo aeropuerto."
-      ],
-      "levanteTip": "Elige la tarifa internacional (149 £ early).",
+      "levanteTip": "Comprueba los requisitos de la tarifa internacional antes de pagar.",
       "access": "A pie o en shuttle desde las terminales del aeropuerto de Manchester.",
       "sources": [
         "https://detonationdance.com/register/",
@@ -2627,11 +2432,11 @@
       ],
       "teachersStatus": "confirmed",
       "teachersNote": "Anunciados en la web para la edición 2027 (14.ª); quedan plazas «por anunciar».",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/detonation-dance/",
+      "url": "https://passport.wcslevante.es/festival/detonation-dance/",
       "city": {
         "name": "Manchester",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Ciudad industrial reconvertida en capital musical y futbolera. El evento se celebra junto al aeropuerto: logística facilísima.",
+        "intro": "Manchester es conocida por su historia industrial, la música y el fútbol. Comprueba si te conviene alojarte junto al aeropuerto o en el centro.",
         "culture": [
           "Northern Quarter: arte urbano, vinilos y cafés.",
           "Museo de Ciencia e Industria.",
@@ -2653,8 +2458,8 @@
         ],
         "train": "Manchester Piccadilly: trenes a Londres en ≈ 2 h 10 min.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 20 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 20 min)."
         }
       }
     },
@@ -2692,7 +2497,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swingin-festival-bonn/",
+      "url": "https://passport.wcslevante.es/festival/swingin-festival-bonn/",
       "city": {
         "name": "Bonn",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -2738,7 +2543,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/honey-fest/",
+      "url": "https://passport.wcslevante.es/festival/honey-fest/",
       "city": {
         "name": "Ufá",
         "region": "Baskortostán, Rusia",
@@ -2766,17 +2571,13 @@
       "start": "2027-04-29",
       "end": "2027-05-02",
       "dateStatus": "confirmed",
-      "dateNote": "Fechas según el calendario oficial de la WSDC y DanceApp. Coincide con el puente del 1 de mayo.",
+      "dateNote": "La organización anuncia el festival del 29 de abril al 2 de mayo de 2027. El horario es provisional.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "hotel",
         "puente de mayo",
-        "tracks pedagógicos",
-        "social hasta el amanecer"
+        "tracks pedagógicos"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass (2026)",
@@ -2793,20 +2594,14 @@
       ],
       "priceYear": "2026 (referencia)",
       "priceRefEUR": 180,
-      "priceNote": "En otra página oficial aparecen 165/185/198 €. Confirma las tarifas de 2027 cuando abran las inscripciones.",
+      "priceNote": "Los importes de la tabla son de 2026. La web de 2027 muestra tarifas provisionales junto a «More info soon». Comprueba las condiciones antes de pagar.",
       "website": "https://beemadwcs.com/",
       "summary": {
-        "es": "La gran cita nacional en Madrid: WSDC, tracks pedagógicos por nivel, shows y sociales hasta el amanecer en formato hotel.",
-        "en": "Spain's big national WSDC event in Madrid: leveled tracks, shows and dawn-to-dusk socials in a convention hotel."
+        "es": "Talleres por niveles, baile social y Jack & Jill en el Hotel Eurostars Puerta Madrid.",
+        "en": "Level-based workshops, social dancing and Jack & Jill at Hotel Eurostars Puerta Madrid."
       },
-      "description": "BeeMAD es el buque insignia del West Coast Swing en el centro de España, organizado por la comunidad de West Coast Swing Madrid. Combina rigor competitivo WSDC con un ambiente muy festivo: el Full Pass incluye 6 horas de clases por niveles, las fiestas de viernes, sábado y domingo, los shows y el acceso a competir. Al celebrarse en un hotel de convenciones, la burbuja social es total.",
-      "highlights": [
-        "El evento WSDC más grande de España.",
-        "Clases por tracks (niveles) para que aproveches cada hora.",
-        "Pre-party en Círculo de Baile la semana del evento.",
-        "Ambiente internacional, con mucho público de toda Europa."
-      ],
-      "levanteTip": "Es el mejor sitio para tu segundo o tercer Jack & Jill, cuando ya sabes cómo funciona un evento.",
+      "description": "El programa provisional sitúa las clases de viernes a domingo y el Jack & Jill el sábado. Hay grupos de técnica y grupos orientados a competición.",
+      "levanteTip": "Las fiestas previas del miércoles y el jueves se pagan aparte. Comprueba el programa definitivo antes de reservar el viaje.",
       "access": "El hotel está en la zona de Barajas/Avenida de América. Metro línea 5 o 2 + bus, o taxi desde el aeropuerto (≈ 10 min) o desde Atocha (≈ 20 min).",
       "sources": [
         "https://beemadwcs.com/",
@@ -2815,9 +2610,9 @@
         "https://www.worldsdc.com/events/",
         "https://danceapp.net/en-us/events/"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-21",
       "organizer": "West Coast Swing Madrid",
-      "teachersStatus": "unconfirmed",
+      "teachersStatus": "confirmed",
       "teachers": [
         "Hugo Miguez & Stacy Kay",
         "Maxime Zzaoui & Torri Smith-Zzaoui",
@@ -2826,12 +2621,12 @@
         "Sara Mouchon",
         "Fran Vidal"
       ],
-      "teachersNote": "Equipo que figura en la web oficial, que aún corresponde a la edición 2026. El de 2027 no se ha anunciado.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/beemad/",
+      "teachersNote": "Nombres publicados en la página de BeeMAD 2027. Consulta el programa definitivo para ver qué talleres imparte cada docente.",
+      "url": "https://passport.wcslevante.es/festival/beemad/",
       "city": {
         "name": "Madrid",
         "region": "Comunidad de Madrid",
-        "intro": "La capital tiene la comunidad westie más grande de España, con sociales casi a diario. Ir a un festival aquí es también la excusa perfecta para conocer la escena local.",
+        "intro": "En Madrid hay encuentros de West Coast Swing además de los festivales. Consulta la agenda de la ciudad si quieres bailar antes o después del evento.",
         "culture": [
           "Triángulo del Arte: Prado, Reina Sofía y Thyssen.",
           "Retiro y Madrid Río para descansar las piernas entre sociales.",
@@ -2885,19 +2680,19 @@
       "dateNote": "Fechas según la WSDC.",
       "website": "http://www.nordicwcschamps.com",
       "summary": {
-        "es": "El primer evento WSDC de Escandinavia, en Estocolmo.",
-        "en": "Scandinavia’s first WSDC event, in Stockholm."
+        "es": "Competición de West Coast Swing en Estocolmo.",
+        "en": "West Coast Swing competition in Stockholm."
       },
       "sources": [
         "https://www.worldsdc.com/events/",
         "http://www.nordicwcschamps.com"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/nordic-wcs-championships/",
+      "url": "https://passport.wcslevante.es/festival/nordic-wcs-championships/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -2919,8 +2714,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     },
@@ -2942,15 +2737,11 @@
       "dateStatus": "confirmed",
       "dateNote": "La WSDC lo lista del 5 al 10 de mayo de 2027 (incluye días de intensivos); la web oficial aún no muestra la edición 2027.",
       "wsdc": "registry",
-      "size": "masivo",
       "tags": [
-        "nivel élite",
         "routines",
         "intensivos",
         "París"
       ],
-      "beginner": 2,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -2960,27 +2751,21 @@
       "priceYear": "—",
       "website": "https://westiehub.dance/events/french-open-2027",
       "summary": {
-        "es": "Uno de los tres grandes de Europa: nivel élite y escaparate de routines antes de la temporada estadounidense.",
-        "en": "One of Europe's big three: elite level and a showcase of routines ahead of the US season."
+        "es": "Competición de West Coast Swing y talleres en París.",
+        "en": "West Coast Swing competitions and workshops in Paris."
       },
-      "description": "El French Open es, con BudaFest y el UK Championships, uno de los eventos de referencia en Europa. Aquí muchos competidores estrenan sus routines antes de viajar a Estados Unidos, y el nivel de las finales es altísimo. Además del pase normal, ofrece días extra de formación intensiva.",
-      "highlights": [
-        "Finales de nivel élite.",
-        "Estreno de routines de la temporada.",
-        "Días de intensivo extra antes del evento."
-      ],
-      "levanteTip": "No es el mejor sitio para tu primer Jack & Jill (preliminares masivas), pero ir a verlo y tomar los intensivos es una experiencia brutal.",
+      "levanteTip": "Si quieres asistir a un intensivo, comprueba el día, los requisitos de nivel y el precio por separado.",
       "access": "París tiene una red de transporte enorme. Consulta la sede exacta en la web oficial.",
       "sources": [
         "https://worldsdc.com/events-/?country=FRA",
         "https://westiehub.dance/events/french-open-2027"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/french-open-wcs/",
+      "url": "https://passport.wcslevante.es/festival/french-open-wcs/",
       "city": {
         "name": "París",
         "region": "Île-de-France, Francia",
-        "intro": "París es uno de los grandes polos del WCS europeo: acoge varios eventos al año y tiene un nivel técnico altísimo. Ideal para ver de cerca a profesionales de primera.",
+        "intro": "París acoge varios festivales de West Coast Swing. Comprueba la dirección de cada sede antes de elegir aeropuerto y alojamiento.",
         "culture": [
           "Torre Eiffel, Arco del Triunfo y los Campos Elíseos (junto a Le Méridien).",
           "Louvre, Orsay y el Centro Pompidou.",
@@ -3013,8 +2798,8 @@
         ],
         "train": "Gare de Lyon: TGV directo a Barcelona (≈ 6 h 30 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h). Muchas frecuencias diarias.",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
         }
       }
     },
@@ -3036,15 +2821,12 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas publicadas en la web oficial (14–17 de mayo de 2027), que coinciden con la WSDC.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Costa Azul",
         "vacaciones",
         "camping",
         "niveles sociales"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -3058,12 +2840,6 @@
         "en": "International festival on the French Riviera by Bret & Joëlle Navarre, with WSDC and social levels."
       },
       "description": "Med in Swing es un festival WSDC con alma de vacaciones en la Riviera francesa. Los workshops tienen niveles WSDC y también niveles sociales para quien no compite, con profesores de primer nivel. El recinto está en un camping, así que el ambiente es muy relajado.",
-      "highlights": [
-        "Workshops con niveles WSDC y niveles sociales.",
-        "Costa Azul en mayo: primeros baños de la temporada.",
-        "Organizado por profesionales de referencia."
-      ],
-      "levanteTip": "Combínalo con unos días en las Calanques. Desde Barcelona, en tren vía Marsella.",
       "access": "Desde la estación de Toulon, taxi. Lo más cómodo es el coche.",
       "sources": [
         "https://worldsdc.com/events-/?country=FRA",
@@ -3071,11 +2847,11 @@
         "https://www.medinswing.rocks/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/med-in-swing/",
+      "url": "https://passport.wcslevante.es/festival/med-in-swing/",
       "city": {
         "name": "Toulon",
         "region": "Provenza-Alpes-Costa Azul, Francia",
-        "intro": "Puerto militar de la Costa Azul, con calas, mercado provenzal y una rada espectacular. Es un festival con ambiente de vacaciones a la francesa.",
+        "intro": "Toulon es una ciudad portuaria de la Costa Azul, con calas y un mercado provenzal.",
         "culture": [
           "Teleférico del Mont Faron y vistas a la rada.",
           "Mercado provenzal del Cours Lafayette.",
@@ -3149,15 +2925,15 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-of-music/",
+      "url": "https://passport.wcslevante.es/festival/swing-of-music/",
       "city": {
         "name": "Wels",
         "region": "Alta Austria",
-        "intro": "Pequeña ciudad austriaca entre Linz y Salzburgo. Despedir el año bailando aquí es toda una tradición del circuito.",
+        "intro": "Wels está entre Linz y Salzburgo. Si viajas en Nochevieja, comprueba los horarios de los festivos.",
         "culture": [
           "Stadtplatz, el casco histórico de Wels.",
           "Linz (≈ 25 min): el Danubio y el Ars Electronica Center.",
-          "Salzburgo (≈ 1 h): la ciudad de Mozart, y aún más bonita nevada."
+          "Salzburgo (≈ 1 h), ciudad natal de Mozart."
         ],
         "food": [
           "Wiener Schnitzel.",
@@ -3190,8 +2966,8 @@
         ],
         "train": "Wels Hbf: está en la línea principal Viena–Salzburgo.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Viena o Múnich y tren.",
-          "barcelona": "Vuelo directo a Viena, Múnich o Salzburgo y tren."
+          "madrid": "Vuelo directo según temporada a Viena o Múnich y tren.",
+          "barcelona": "Vuelo directo según temporada a Viena, Múnich o Salzburgo y tren."
         }
       }
     },
@@ -3231,11 +3007,11 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/spring-time-swing/",
+      "url": "https://passport.wcslevante.es/festival/spring-time-swing/",
       "city": {
         "name": "Friburgo de Brisgovia",
         "region": "Baden-Wurtemberg, Alemania",
-        "intro": "Ciudad universitaria y soleada a las puertas de la Selva Negra, con canalillos de agua (Bächle) recorriendo el casco antiguo. En agosto se vive en terrazas.",
+        "intro": "Friburgo está a las puertas de la Selva Negra. Por su casco antiguo discurren los canales conocidos como Bächle.",
         "culture": [
           "Catedral (Münster) y su mercado diario.",
           "Teleférico al Schauinsland.",
@@ -3247,7 +3023,7 @@
           "Jamón de la Selva Negra.",
           "Vinos de la región de Kaiserstuhl."
         ],
-        "climate": "Agosto: 15–28 °C, la ciudad más soleada de Alemania.",
+        "climate": "Agosto: 15–28 °C.",
         "airports": [
           {
             "code": "BSL",
@@ -3257,8 +3033,8 @@
         ],
         "train": "Freiburg Hbf, en la línea Basilea–Frankfurt.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Basilea (easyJet) y bus.",
-          "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min)."
+          "madrid": "Vuelo directo según temporada a Basilea (easyJet) y bus.",
+          "barcelona": "Vuelo directo según temporada a Basilea (≈ 1 h 40 min)."
         }
       }
     },
@@ -3305,14 +3081,14 @@
         "https://wcs-ho.com/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/hungarian-open/",
+      "url": "https://passport.wcslevante.es/festival/hungarian-open/",
       "city": {
         "name": "Budapest",
         "region": "Hungría",
-        "intro": "Buda y Pest a ambos lados del Danubio: balnearios termales, arquitectura imperial y ruin bars. Es una ciudad muy asequible y el escenario del evento más grande de Europa.",
+        "intro": "El Danubio separa Buda y Pest. La ciudad es conocida por sus baños termales.",
         "culture": [
           "Parlamento, Bastión de los Pescadores y el Castillo de Buda.",
-          "Balnearios Széchenyi y Gellért, perfectos para recuperar las piernas.",
+          "Baños Széchenyi. Comprueba los horarios y si hace falta reserva.",
           "Ruin bars del barrio judío (Szimpla Kert).",
           "Paseo nocturno junto al Danubio y el Puente de las Cadenas."
         ],
@@ -3332,8 +3108,8 @@
         ],
         "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -3354,13 +3130,10 @@
       "end": "2027-06-07",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "aeropuerto",
         "noreste de Inglaterra"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -3374,11 +3147,6 @@
         "en": "WSDC event by WCS Edinburgh and Moonshine, next to Newcastle Airport."
       },
       "description": "Festival City Swing es un evento WSDC producido por West Coast Swing Edinburgh y Moonshine Productions. En 2027 se traslada a un hotel junto al aeropuerto de Newcastle. Las entradas y el horario aún no se han publicado.",
-      "highlights": [
-        "Organizan los mismos equipos que la escena de Edimburgo.",
-        "Hotel junto al aeropuerto."
-      ],
-      "levanteTip": "Vigila cuándo salen las entradas.",
       "access": "Junto al aeropuerto de Newcastle.",
       "sources": [
         "https://moonshinedance.com/festival-city-swing2027"
@@ -3392,11 +3160,11 @@
         "Stefanie Tschom"
       ],
       "teachersStatus": "confirmed",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/festival-city-swing/",
+      "url": "https://passport.wcslevante.es/festival/festival-city-swing/",
       "city": {
         "name": "Newcastle",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Capital del noreste inglés, famosa por sus puentes sobre el Tyne y por el carácter abierto de los geordies. El festival se celebra junto al aeropuerto.",
+        "intro": "Los puentes sobre el Tyne unen Newcastle con Gateshead.",
         "culture": [
           "Quayside y el Millennium Bridge.",
           "Muralla de Adriano (≈ 45 min), Patrimonio de la Humanidad.",
@@ -3461,9 +3229,9 @@
           "value": "Desde 370 € (Full) y desde 320 € (Party) por persona en habitación doble; noche extra 95 € por persona"
         }
       ],
-      "priceYear": "2026 (referencia; la web no indica el año)",
+      "priceYear": "Referencia sin año publicado",
       "priceRefEUR": 140,
-      "priceNote": "Los paquetes Platinum, Gold, Silver y Bronze varían según los días (jueves a lunes, jueves a domingo, viernes a lunes o viernes a domingo). El early bird termina el 1 de marzo.",
+      "priceNote": "La portada anuncia las fechas de 2027, pero el enlace de inscripciones todavía hace referencia a 2026. Comprueba el año del formulario y del paquete de hotel antes de pagar.",
       "website": "https://www.oleswing.com/es",
       "organizer": "Daniel Trepat y Chloé Ourties",
       "teachers": [
@@ -3477,8 +3245,8 @@
       "teachersStatus": "unconfirmed",
       "teachersNote": "Profesorado publicado como «Meet your instructors 2026»; el de 2027 aún no se ha anunciado.",
       "summary": {
-        "es": "Fin de semana social de West Coast Swing en un hotel de playa de Calpe, con 7 h de clases por nivel, talleres de line dance y fiestas.",
-        "en": "A social West Coast Swing weekend at a beach hotel in Calpe, with 7 h of levelled workshops, line dance workshops and parties."
+        "es": "West Coast Swing en Calpe del 10 al 14 de junio de 2027.",
+        "en": "West Coast Swing in Calpe from 10 to 14 June 2027."
       },
       "access": "Hotel en primera línea, a menos de una hora del aeropuerto de Alicante; aparcamiento en el hotel con precio especial para el evento.",
       "sources": [
@@ -3488,12 +3256,12 @@
         "https://www.oleswing.com/hotel",
         "https://www.yourdancebuddy.com/events/ole-swing-2027"
       ],
-      "verified": "2026-12-18",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/ole-swing/",
+      "verified": "2026-12-21",
+      "url": "https://passport.wcslevante.es/festival/ole-swing/",
       "city": {
         "name": "Calpe",
         "region": "Alicante, Comunidad Valenciana",
-        "intro": "Pueblo costero de la Marina Alta, presidido por el Peñón de Ifach. En junio ya es plena temporada de playa.",
+        "intro": "Calpe está en la Marina Alta, junto al Peñón de Ifach.",
         "culture": [
           "Parque Natural del Peñón de Ifach.",
           "Salinas de Calpe, con flamencos a menudo.",
@@ -3520,7 +3288,7 @@
         "train": "TRAM de Alicante (línea 9) hasta Calp, o estación de Alicante y luego coche.",
         "fromSpain": {
           "madrid": "Alta velocidad a Alicante (≈ 2 h 15 min) y coche o TRAM hasta Calpe.",
-          "barcelona": "Vuelo directo a Alicante (≈ 1 h 10 min) o tren a Alicante, y coche hasta Calpe."
+          "barcelona": "Vuelo directo según temporada a Alicante (≈ 1 h 10 min) o tren a Alicante, y coche hasta Calpe."
         }
       }
     },
@@ -3571,7 +3339,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/d-town-swing/",
+      "url": "https://passport.wcslevante.es/festival/d-town-swing/",
       "city": {
         "name": "Düsseldorf",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -3601,15 +3369,12 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas según la WSDC. La web oficial aún muestra la edición 2026 (11–15 de junio).",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "verano",
         "Báltico",
         "vacaciones",
         "inscripción en pareja"
       ],
-      "beginner": 4,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass (2026)",
@@ -3627,13 +3392,6 @@
         "es": "WSDC con ambiente de vacaciones de verano junto al mar Báltico.",
         "en": "WSDC event with a summer-holiday vibe on the Baltic Sea."
       },
-      "description": "Baltic Swing, que en 2027 cumple 14 ediciones, mezcla competición WSDC con ambiente de vacaciones de verano en la costa báltica. Junio en Gdańsk son casi 17 horas de luz, precios polacos y playas a un paso.",
-      "highlights": [
-        "Ambiente de vacaciones.",
-        "Noches muy cortas: el sol casi no se pone.",
-        "Playas de Sopot muy cerca."
-      ],
-      "levanteTip": "Busca pareja de inscripción con tiempo.",
       "access": "Desde el aeropuerto de Gdańsk, tren SKM o taxi al centro (≈ 25 min).",
       "sources": [
         "https://www.balticswing.com/",
@@ -3649,11 +3407,11 @@
       ],
       "teachersStatus": "unconfirmed",
       "teachersNote": "Pro Team de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/baltic-swing/",
+      "url": "https://passport.wcslevante.es/festival/baltic-swing/",
       "city": {
         "name": "Gdańsk",
         "region": "Pomerania, Polonia",
-        "intro": "Ciudad hanseática junto al Báltico, con fachadas de colores y el puerto donde nació Solidaridad. En junio el norte de Europa no duerme, y tú tampoco.",
+        "intro": "Gdańsk es una ciudad portuaria del Báltico. En sus astilleros nació el movimiento Solidaridad.",
         "culture": [
           "Calle Larga (Długa) y la Fuente de Neptuno.",
           "Museo de la Segunda Guerra Mundial y el Centro Europeo de Solidaridad.",
@@ -3715,7 +3473,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/baroque-swing/",
+      "url": "https://passport.wcslevante.es/festival/baroque-swing/",
       "city": {
         "name": "Ludwigsburg",
         "region": "Baden-Wurtemberg, Alemania",
@@ -3771,11 +3529,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/milan-swing-vibes/",
+      "url": "https://passport.wcslevante.es/festival/milan-swing-vibes/",
       "city": {
         "name": "Milán",
         "region": "Lombardía, Italia",
-        "intro": "Capital italiana de la moda y el diseño, con una de las comunidades de WCS más grandes de Italia.",
+        "intro": "Milán es conocida por la moda y el diseño. Sesto San Giovanni está en su área metropolitana.",
         "culture": [
           "Duomo y su terraza, y la Galería Vittorio Emanuele II.",
           "La Última Cena de Leonardo (reserva con mucha antelación).",
@@ -3807,8 +3565,8 @@
         ],
         "train": "Milano Centrale.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 1 h 35 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 35 min)."
         }
       }
     },
@@ -3849,7 +3607,7 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/neverland-swing/",
+      "url": "https://passport.wcslevante.es/festival/neverland-swing/",
       "city": {
         "name": "Ámsterdam",
         "region": "Países Bajos",
@@ -3879,15 +3637,12 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas según la WSDC y Oazis. Conviene confirmarlas en la web oficial.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "lago",
         "Alpes",
         "premium",
         "experiencia"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pass (2026)",
@@ -3900,19 +3655,11 @@
       ],
       "priceYear": "2026 (referencia)",
       "priceRefEUR": 190,
-      "priceNote": "En 2025 el Full Pass costaba 155 €: el precio sube cada año.",
       "website": "https://en.frenchconnectionwcs.com/",
       "summary": {
-        "es": "El festival más bonito del circuito: palacio de congresos a orillas del lago de Annecy, con los Alpes de fondo.",
-        "en": "The circuit's most scenic festival: a lakeside palace in Annecy with the Alps as backdrop."
+        "es": "West Coast Swing en el Impérial Palace, a orillas del lago de Annecy.",
+        "en": "West Coast Swing at the Impérial Palace on the shore of Lake Annecy."
       },
-      "description": "French Connection es un evento de experiencia: el paisaje importa tanto como el baile. Se celebra en el Impérial Palace, a orillas del lago de Annecy, la «Venecia de los Alpes». Hay competiciones con puntos WSDC, workshops y fiestas en uno de los entornos más espectaculares de Europa.",
-      "highlights": [
-        "Lago y montaña a pie de pista.",
-        "A 45 min de Ginebra, con vuelos directos desde casi toda España.",
-        "Ambiente premium."
-      ],
-      "levanteTip": "Alárgalo un día para bañarte en el lago o subir a Chamonix.",
       "access": "Shuttle o coche desde Ginebra (≈ 45 min). A 10 min de la estación de Annecy.",
       "sources": [
         "https://en.frenchconnectionwcs.com/hotel",
@@ -3921,11 +3668,11 @@
       ],
       "verified": "2026-12-01",
       "organizer": "French Connection WCS",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/french-connection-wcs/",
+      "url": "https://passport.wcslevante.es/festival/french-connection-wcs/",
       "city": {
         "name": "Annecy",
         "region": "Alta Saboya, Francia",
-        "intro": "La «Venecia de los Alpes»: canales, casas de colores y un lago turquesa rodeado de montañas. Es probablemente el escenario más bonito del circuito.",
+        "intro": "El casco antiguo de Annecy se recorre entre canales, junto al lago y los Alpes.",
         "culture": [
           "Vieille Ville y el Palais de l'Isle.",
           "Baño o paseo en barco por el lago de Annecy (el hotel está en la orilla).",
@@ -3952,8 +3699,8 @@
         ],
         "train": "Gare d'Annecy, a ≈ 10 min de la sede.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Ginebra (≈ 2 h).",
-          "barcelona": "Vuelo directo a Ginebra (≈ 1 h 30 min)."
+          "madrid": "Vuelo directo según temporada a Ginebra (≈ 2 h).",
+          "barcelona": "Vuelo directo según temporada a Ginebra (≈ 1 h 30 min)."
         }
       }
     },
@@ -3992,7 +3739,7 @@
         "https://bypass.gastein.com/en/experiences-events/events/top-events/tanzfest/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-valley/",
+      "url": "https://passport.wcslevante.es/festival/swing-valley/",
       "city": {
         "name": "Bad Hofgastein",
         "region": "Salzburgo, Austria",
@@ -4023,12 +3770,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "2–5 jul 2026",
       "summary": {
         "es": "Evento de West Coast Swing de verano en Ikaalinen (Finlandia).",
@@ -4038,7 +3785,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/saunaswing/",
+      "url": "https://passport.wcslevante.es/festival/saunaswing/",
       "city": {
         "name": "Ikaalinen",
         "region": "Pirkanmaa, Finlandia",
@@ -4066,9 +3813,8 @@
       "start": "2027-07-08",
       "end": "2027-07-11",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar. Mostramos la edición 2026 (9–12 de julio según scoring.dance) trasladada al mismo fin de semana de 2027.",
+      "dateNote": "Edición cancelada. El calendario conserva un registro de cancelación para las suscripciones existentes.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "playa",
         "piscina",
@@ -4076,8 +3822,6 @@
         "resort",
         "verano"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Event Pass / Intensive / Hotel",
@@ -4091,16 +3835,9 @@
       "priceYear": "2026",
       "website": "https://mediterraneanopenwcs.com/en/home/",
       "summary": {
-        "es": "Sun, sea & swing: WSDC en un resort de playa del Maresme, con fiestas en la piscina y pistas enormes.",
-        "en": "Sun, sea & swing: a WSDC event at a Costa del Maresme beach resort with pool parties and huge floors."
+        "es": "La organización ha comunicado la cancelación de la edición de 2027.",
+        "en": "The organisers have announced that the 2027 edition has been cancelled."
       },
-      "description": "El Mediterranean Open es la versión «vacaciones» del circuito: un resort a pie de playa donde se combinan competiciones WSDC, clases y sociales con piscina y mar. Es ideal si quieres juntar viaje de verano y baile sin salir de España. El evento cuida el equilibrio de roles entre leaders y followers en las inscripciones.",
-      "highlights": [
-        "Resort a pie de playa con piscina.",
-        "Ambiente relajado: perfecto si los nervios de competir te frenan.",
-        "Cerca de Barcelona, muy fácil de combinar con turismo.",
-        "Equilibrio de roles en la inscripción."
-      ],
       "access": "Rodalies R1 hasta Santa Susanna y unos minutos a pie hasta el hotel, junto a la playa.",
       "sources": [
         "https://mediterraneanopenwcs.com/en/home/",
@@ -4119,12 +3856,12 @@
       "teachersStatus": "unconfirmed",
       "teachersNote": "Lista que aparece en la web oficial sin indicar el año.",
       "cancelled": true,
-      "cancelNote": "La organización lo comunicó el 2 de diciembre de 2026 en los grupos oficiales de WhatsApp de WCS Spain. La fecha que ves es la de la edición 2026 (9–12 jul), solo como referencia.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/mediterranean-open/",
+      "cancelNote": "La organización lo anunció el 2 de diciembre de 2026 en los grupos de WhatsApp de WCS Spain.",
+      "url": "https://passport.wcslevante.es/festival/mediterranean-open/",
       "city": {
         "name": "Santa Susanna",
         "region": "Maresme, Barcelona",
-        "intro": "Pueblo costero del Maresme, a una hora de Barcelona: playa larga, paseo marítimo y ambiente de vacaciones. El festival se vive entre la pista, la piscina y el mar.",
+        "intro": "Santa Susanna es una localidad costera del Maresme, al norte de Barcelona.",
         "culture": [
           "Escapada a Barcelona: Sagrada Família, Barrio Gótico y el Born.",
           "Tossa de Mar (≈ 30 min): villa medieval amurallada junto al mar.",
@@ -4136,7 +3873,7 @@
           "Crema catalana.",
           "Vinos y cavas de la D.O. Alella, la del propio Maresme."
         ],
-        "climate": "Julio mediterráneo: 22–30 °C y humedad. Bañador imprescindible, y prepárate para sudar en la pista.",
+        "climate": "Julio mediterráneo: 22–30 °C y humedad. Si tienes previsto ir a la playa, incluye el bañador en la maleta.",
         "airports": [
           {
             "code": "BCN",
@@ -4175,8 +3912,8 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
@@ -4189,7 +3926,7 @@
         "https://danceapp.net/en-us/events/214-Summer_Birthday_Swing_2027/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/summer-birthday-swing/",
+      "url": "https://passport.wcslevante.es/festival/summer-birthday-swing/",
       "city": {
         "name": "Colonia",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -4248,11 +3985,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swinglab-berlin/",
+      "url": "https://passport.wcslevante.es/festival/swinglab-berlin/",
       "city": {
         "name": "Berlín",
         "region": "Alemania",
-        "intro": "Historia, arte urbano y la vida nocturna más famosa de Europa. Diciembre llega con mercadillos navideños en cada barrio.",
+        "intro": "En Berlín puedes visitar espacios de arte urbano y, en diciembre, mercados navideños.",
         "culture": [
           "Puerta de Brandeburgo, el Reichstag y el Memorial del Holocausto.",
           "East Side Gallery (Muro de Berlín).",
@@ -4275,8 +4012,8 @@
         ],
         "train": "Berlin Hbf, con conexiones a toda Europa central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -4315,7 +4052,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/rock-the-barn/",
+      "url": "https://passport.wcslevante.es/festival/rock-the-barn/",
       "city": {
         "name": "Umeå",
         "region": "Västerbotten, Suecia",
@@ -4376,7 +4113,7 @@
         "http://wcsnights.ru"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/wcs-nights-spb/",
+      "url": "https://passport.wcslevante.es/festival/wcs-nights-spb/",
       "city": {
         "name": "San Petersburgo",
         "region": "Rusia",
@@ -4434,7 +4171,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/sea-sun-swing/",
+      "url": "https://passport.wcslevante.es/festival/sea-sun-swing/",
       "city": {
         "name": "Cap d'Agde",
         "region": "Occitania, Francia",
@@ -4458,7 +4195,7 @@
       "country": "Portugal",
       "countryCode": "PT",
       "cityId": "lisboa",
-      "venue": "VIP Executive Santa Iria Hotel **** (cerca del aeropuerto de Lisboa)",
+      "venue": "VIP Executive Santa Iria Hotel, Santa Iria de Azoia",
       "coords": [
         38.8463,
         -9.0898
@@ -4466,60 +4203,59 @@
       "start": "2027-07-29",
       "end": "2027-08-01",
       "dateStatus": "confirmed",
-      "dateNote": "Fechas publicadas en la web oficial. La WSDC lo lista del 30 de julio al 1 de agosto. La inscripción abre el 14 de enero de 2027 a las 17:00 (hora de Lisboa).",
+      "dateNote": "El festival anuncia del 29 de julio al 1 de agosto. La ficha del WSDC indica del 30 de julio al 1 de agosto.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "verano",
         "hotel",
-        "capital",
-        "asequible"
+        "Lisboa",
+        "descuento de grupo"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
-          "label": "Full Pass (2026)",
-          "value": "140 € super early · 160 € early · 170 € normal · 185 € late"
+          "label": "Full Pass y Party Pass",
+          "value": "Precios por anunciar"
         },
         {
-          "label": "Party Pass (2026)",
-          "value": "110 € early · 130 € normal"
-        },
-        {
-          "label": "Grupos",
-          "value": "−10 % en Full Pass para grupos de 10 o más (cierre de grupo el 1 de junio)"
+          "label": "Grupo de 10 o más",
+          "value": "10 € de descuento por Full Pass hasta el 1 de junio de 2027"
         }
       ],
-      "priceYear": "2026",
-      "priceRefEUR": 170,
-      "priceNote": "En 2026 el Full Pass llegó a agotarse: compra pronto.",
+      "priceYear": "2027",
+      "priceNote": "Se exige el mismo número de leaders y followers y que todos residan en un mismo país fuera de Portugal. No se aplica al early bird ni se acumula con otros descuentos.",
       "website": "https://lisbonwestiefest.com/",
       "summary": {
-        "es": "WSDC de verano en Lisboa: hotel junto al aeropuerto, comunidad portuguesa creciente y una ciudad preciosa para alargar el viaje.",
-        "en": "Summer WSDC event in Lisbon: airport-side hotel, a fast-growing Portuguese scene and a gorgeous city to extend your trip."
+        "es": "Lisboa abre inscripciones el 14 de enero de 2027 a las 17:00 en Lisboa, las 18:00 en la España peninsular.",
+        "en": "Registration opens on 14 January 2027 at 17:00 in Lisbon, 18:00 in mainland Spain."
       },
-      "description": "El Lisbon Westie Fest es el evento WSDC de Portugal: Jack & Jill oficiales, workshops y fiestas en un hotel cuatro estrellas cerca del aeropuerto. Incluye también un Invitational sin puntuación WSDC. Con vuelos directos desde casi toda España y precios contenidos, es una de las mejores opciones de verano.",
-      "highlights": [
-        "Descuento de grupo del 10 %: ideal para ir en grupo.",
-        "Lisboa en verano, con atardeceres sobre el Tajo.",
-        "Hotel a 15–20 min del aeropuerto.",
-        "Comunidad portuguesa en pleno crecimiento."
-      ],
-      "levanteTip": "Con grupo de 10 o más personas hay descuento: organizadlo con tiempo.",
+      "description": "La organización anuncia talleres, intensivos, competiciones y baile social. El programa publicado el 17 de diciembre es provisional.",
+      "levanteTip": "Para viajar en grupo, solicitad un código a la organización antes de inscribiros. Cada participante debe introducirlo en su registro. El precio de los diez primeros se fija al apuntarse la quinta pareja. Para el resto se aplica la tarifa vigente al inscribirse, menos 10 €.",
       "access": "Taxi o VTC desde el aeropuerto (≈ 15–20 min). Para ir al centro de Lisboa, tren o taxi (≈ 25 min).",
       "sources": [
         "https://lisbonwestiefest.com/",
         "https://lisbonwestiefest.com/schedule/",
-        "https://www.worldsdc.com/events/"
+        "https://www.worldsdc.com/events/",
+        "https://lisbonwestiefest.com/staff/",
+        "https://lisbonwestiefest.com/venue/",
+        "https://lisbonwestiefest.com/passes/",
+        "https://lisbonwestiefest.com/registration/"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-21",
       "organizer": "West Coast Swing Portugal",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/lisbon-westie-fest/",
+      "teachers": [
+        "Jordan Frisbee & Tatiana Mollmann",
+        "Sean & Alyssa McKeever",
+        "Igor Pitangui & Fernanda Dubiel",
+        "Daniel Pavlov & Lauren Jones",
+        "Ardena Gojani"
+      ],
+      "teachersStatus": "confirmed",
+      "teachersNote": "Equipo publicado en «Staff 2027». Paul Warden figura como juez principal.",
+      "url": "https://passport.wcslevante.es/festival/lisbon-westie-fest/",
       "city": {
         "name": "Lisboa",
         "region": "Portugal",
-        "intro": "Siete colinas, tranvías amarillos y atardeceres sobre el Tajo. Una de las capitales más baratas y acogedoras de Europa occidental, y con una escena de WCS en pleno crecimiento.",
+        "intro": "Lisboa se extiende por las colinas junto al Tajo. Comprueba la distancia entre tu alojamiento y la sede antes de elegir barrio.",
         "culture": [
           "Alfama y el Castillo de San Jorge.",
           "Belém: Torre, Monasterio de los Jerónimos y los famosos pastéis.",
@@ -4542,8 +4278,8 @@
         ],
         "train": "Lisboa no tiene tren directo con España: lo práctico es volar o ir en coche.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 1 h 15 min) o coche (≈ 6 h).",
-          "barcelona": "Vuelo directo (≈ 2 h)."
+          "madrid": "Vuelo directo según temporada (≈ 1 h 15 min) o coche (≈ 6 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h)."
         }
       }
     },
@@ -4593,11 +4329,11 @@
         "https://danceapp.net/en-us/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/infinite-swing/",
+      "url": "https://passport.wcslevante.es/festival/infinite-swing/",
       "city": {
         "name": "Múnich",
         "region": "Baviera, Alemania",
-        "intro": "La capital bávara combina cervecerías centenarias, museos de primer nivel y una escena de WCS muy activa.",
+        "intro": "La capital bávara reúne museos y cervecerías centenarias.",
         "culture": [
           "Marienplatz y el carillón del Ayuntamiento.",
           "Englischer Garten y los surfistas del Eisbach.",
@@ -4619,8 +4355,8 @@
         ],
         "train": "München Hbf, conectada con toda Alemania y Austria.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 40 min).",
-          "barcelona": "Vuelo directo (≈ 2 h)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 40 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h)."
         }
       }
     },
@@ -4658,11 +4394,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/warsaw-summer-nights/",
+      "url": "https://passport.wcslevante.es/festival/warsaw-summer-nights/",
       "city": {
         "name": "Varsovia",
         "region": "Polonia",
-        "intro": "La capital polaca, reconstruida tras la guerra, es hoy una metrópolis moderna con precios muy razonables. Halloween aquí es la fiesta de disfraces más grande del circuito.",
+        "intro": "El casco antiguo de Varsovia se reconstruyó tras la Segunda Guerra Mundial.",
         "culture": [
           "Casco antiguo (Stare Miasto), reconstruido piedra a piedra.",
           "Museo del Levantamiento de Varsovia.",
@@ -4689,8 +4425,8 @@
         ],
         "train": "Warszawa Centralna.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 3 h)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h)."
         }
       }
     },
@@ -4711,14 +4447,11 @@
       "end": "2027-08-08",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "verano",
         "sede histórica",
         "Selva Negra"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass (2025)",
@@ -4729,26 +4462,19 @@
       "priceRefEUR": 159,
       "website": "https://go-wcs.com/",
       "summary": {
-        "es": "El clásico alemán de verano en Friburgo: Strictly y Jack & Jill en todas las divisiones, 7 h de clases y 5 fiestas.",
-        "en": "Germany's summer classic in Freiburg: Strictly and J&J in all divisions, 7 h of workshops and 5 parties."
+        "es": "Talleres, Strictly y Jack & Jill en Friburgo, Alemania.",
+        "en": "Workshops, Strictly and Jack & Jill in Freiburg, Germany."
       },
-      "description": "El German Open mantiene un perfil competitivo muy alto en pleno verano: Strictly y Jack & Jill en todas las divisiones, 7 horas de workshops y 5 fiestas en el histórico Ballhaus de Friburgo, la puerta de la Selva Negra.",
-      "highlights": [
-        "Todas las divisiones de J&J y Strictly.",
-        "5 fiestas.",
-        "Friburgo en agosto: terrazas y Selva Negra."
-      ],
-      "levanteTip": "Agosto en Friburgo es caluroso: lleva ropa de recambio de sobra.",
       "access": "Tranvía desde Freiburg Hbf. Desde el aeropuerto de Basilea, bus (≈ 50 min).",
       "sources": [
         "https://go-wcs.com/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/german-open-wcs/",
+      "url": "https://passport.wcslevante.es/festival/german-open-wcs/",
       "city": {
         "name": "Friburgo de Brisgovia",
         "region": "Baden-Wurtemberg, Alemania",
-        "intro": "Ciudad universitaria y soleada a las puertas de la Selva Negra, con canalillos de agua (Bächle) recorriendo el casco antiguo. En agosto se vive en terrazas.",
+        "intro": "Friburgo está a las puertas de la Selva Negra. Por su casco antiguo discurren los canales conocidos como Bächle.",
         "culture": [
           "Catedral (Münster) y su mercado diario.",
           "Teleférico al Schauinsland.",
@@ -4760,7 +4486,7 @@
           "Jamón de la Selva Negra.",
           "Vinos de la región de Kaiserstuhl."
         ],
-        "climate": "Agosto: 15–28 °C, la ciudad más soleada de Alemania.",
+        "climate": "Agosto: 15–28 °C.",
         "airports": [
           {
             "code": "BSL",
@@ -4770,8 +4496,8 @@
         ],
         "train": "Freiburg Hbf, en la línea Basilea–Frankfurt.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Basilea (easyJet) y bus.",
-          "barcelona": "Vuelo directo a Basilea (≈ 1 h 40 min)."
+          "madrid": "Vuelo directo según temporada a Basilea (easyJet) y bus.",
+          "barcelona": "Vuelo directo según temporada a Basilea (≈ 1 h 40 min)."
         }
       }
     },
@@ -4809,7 +4535,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/grand-party-sofia/",
+      "url": "https://passport.wcslevante.es/festival/grand-party-sofia/",
       "city": {
         "name": "Sofía",
         "region": "Bulgaria",
@@ -4856,11 +4582,11 @@
         "http://www.uptownswing.se"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/uptown-swing/",
+      "url": "https://passport.wcslevante.es/festival/uptown-swing/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -4882,8 +4608,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     },
@@ -4922,7 +4648,7 @@
         "https://www.mannekenswing.com"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/manneken-swing/",
+      "url": "https://passport.wcslevante.es/festival/manneken-swing/",
       "city": {
         "name": "Bruselas",
         "region": "Bélgica",
@@ -4957,12 +4683,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "27–31 ago 2026",
       "summary": {
         "es": "Evento de West Coast Swing en Bron (Lyon).",
@@ -4972,11 +4698,11 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/rolling-swing/",
+      "url": "https://passport.wcslevante.es/festival/rolling-swing/",
       "city": {
         "name": "Lyon",
         "region": "Auvernia-Ródano-Alpes, Francia",
-        "intro": "La capital gastronómica de Francia, en la confluencia del Ródano y el Saona. Tiene una comunidad westie muy activa que organiza varios eventos al año.",
+        "intro": "Lyon se encuentra en la confluencia del Ródano y el Saona. Puedes recorrer el casco antiguo y conocer los bouchons, sus restaurantes tradicionales.",
         "culture": [
           "Vieux Lyon (Patrimonio de la Humanidad) y sus traboules, los pasajes secretos.",
           "Basílica de Fourvière y vistas de toda la ciudad.",
@@ -4996,10 +4722,10 @@
             "distance": "≈ 30 min del centro (Rhônexpress)"
           }
         ],
-        "train": "Part-Dieu: TGV directo a Barcelona (≈ 5 h) y París (≈ 2 h).",
+        "train": "Part-Dieu: tren a Barcelona (≈ 5 h) y París (≈ 2 h).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 1 h 50 min).",
-          "barcelona": "TGV directo (≈ 5 h) o vuelo directo (≈ 1 h 15 min)."
+          "madrid": "Vuelo directo según temporada (≈ 1 h 50 min).",
+          "barcelona": "Tren a Lyon (≈ 5 h) o vuelo directo según temporada (≈ 1 h 15 min)."
         }
       }
     },
@@ -5034,7 +4760,7 @@
         "Fiete"
       ],
       "teachersStatus": "confirmed",
-      "teachersNote": "Único nombre anunciado; el resto del equipo se revelará más adelante.",
+      "teachersNote": "Consulta la web para conocer el resto del equipo.",
       "website": "https://www.hamburgswing.dance",
       "summary": {
         "es": "WSDC Registry en Hamburgo.",
@@ -5045,7 +4771,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swing-creation-hamburg/",
+      "url": "https://passport.wcslevante.es/festival/swing-creation-hamburg/",
       "city": {
         "name": "Hamburgo",
         "region": "Alemania",
@@ -5076,12 +4802,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "28–30 ago 2026",
       "summary": {
         "es": "Evento de West Coast Swing de finales de verano en Bristol.",
@@ -5091,7 +4817,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/bristol-swing-fiesta/",
+      "url": "https://passport.wcslevante.es/festival/bristol-swing-fiesta/",
       "city": {
         "name": "Bristol",
         "region": "Inglaterra, Reino Unido",
@@ -5122,8 +4848,8 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
@@ -5137,14 +4863,14 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/wcs-magyar-kupa/",
+      "url": "https://passport.wcslevante.es/festival/wcs-magyar-kupa/",
       "city": {
         "name": "Budapest",
         "region": "Hungría",
-        "intro": "Buda y Pest a ambos lados del Danubio: balnearios termales, arquitectura imperial y ruin bars. Es una ciudad muy asequible y el escenario del evento más grande de Europa.",
+        "intro": "El Danubio separa Buda y Pest. La ciudad es conocida por sus baños termales.",
         "culture": [
           "Parlamento, Bastión de los Pescadores y el Castillo de Buda.",
-          "Balnearios Széchenyi y Gellért, perfectos para recuperar las piernas.",
+          "Baños Széchenyi. Comprueba los horarios y si hace falta reserva.",
           "Ruin bars del barrio judío (Szimpla Kert).",
           "Paseo nocturno junto al Danubio y el Puente de las Cadenas."
         ],
@@ -5164,8 +4890,8 @@
         ],
         "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -5205,11 +4931,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/bavarian-open/",
+      "url": "https://passport.wcslevante.es/festival/bavarian-open/",
       "city": {
         "name": "Múnich",
         "region": "Baviera, Alemania",
-        "intro": "La capital bávara combina cervecerías centenarias, museos de primer nivel y una escena de WCS muy activa.",
+        "intro": "La capital bávara reúne museos y cervecerías centenarias.",
         "culture": [
           "Marienplatz y el carillón del Ayuntamiento.",
           "Englischer Garten y los surfistas del Eisbach.",
@@ -5231,8 +4957,8 @@
         ],
         "train": "München Hbf, conectada con toda Alemania y Austria.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 40 min).",
-          "barcelona": "Vuelo directo (≈ 2 h)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 40 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h)."
         }
       }
     },
@@ -5255,12 +4981,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "17–20 sep 2026",
       "summary": {
         "es": "Evento de West Coast Swing en Viena.",
@@ -5270,7 +4996,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/wcsparty-vienna/",
+      "url": "https://passport.wcslevante.es/festival/wcsparty-vienna/",
       "city": {
         "name": "Viena",
         "region": "Austria",
@@ -5298,16 +5024,13 @@
       "start": "2027-09-17",
       "end": "2027-09-19",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "trial",
-      "size": "mediano",
       "tags": [
         "campeonato",
         "aeropuerto",
         "hotel"
       ],
-      "beginner": 2,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -5317,15 +5040,9 @@
       "priceYear": "—",
       "website": "https://www.globalgrandprixwcs.com/",
       "summary": {
-        "es": "Campeonato WSDC (Trial) en un hotel junto al aeropuerto de París-CDG.",
-        "en": "WSDC Trial championship at a Paris-CDG airport hotel."
+        "es": "Competición en la zona de París-Charles de Gaulle. Fechas de 2027 por confirmar.",
+        "en": "Competition near Paris Charles de Gaulle Airport. Dates for 2027 are unconfirmed."
       },
-      "description": "El Global Grand Prix es un campeonato con divisiones de competición, workshops y social en el Hilton de Charles de Gaulle, a pocos minutos a pie de la terminal 3. En 2026 celebró su quinto aniversario.",
-      "highlights": [
-        "Llegas en avión y bailas sin tocar el centro de París.",
-        "Formato campeonato con múltiples divisiones."
-      ],
-      "levanteTip": "Ideal para un fin de semana exprés: vuelo directo a CDG el viernes y vuelta el domingo.",
       "access": "Junto a la terminal 3 de CDG (a pie o en el tren CDGVAL).",
       "sources": [
         "https://www.globalgrandprixwcs.com/",
@@ -5350,11 +5067,11 @@
       ],
       "teachersStatus": "unconfirmed",
       "teachersNote": "Pro line-up de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/global-grand-prix/",
+      "url": "https://passport.wcslevante.es/festival/global-grand-prix/",
       "city": {
         "name": "París",
         "region": "Île-de-France, Francia",
-        "intro": "París es uno de los grandes polos del WCS europeo: acoge varios eventos al año y tiene un nivel técnico altísimo. Ideal para ver de cerca a profesionales de primera.",
+        "intro": "París acoge varios festivales de West Coast Swing. Comprueba la dirección de cada sede antes de elegir aeropuerto y alojamiento.",
         "culture": [
           "Torre Eiffel, Arco del Triunfo y los Campos Elíseos (junto a Le Méridien).",
           "Louvre, Orsay y el Centro Pompidou.",
@@ -5387,8 +5104,8 @@
         ],
         "train": "Gare de Lyon: TGV directo a Barcelona (≈ 6 h 30 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h). Muchas frecuencias diarias.",
-          "barcelona": "Vuelo directo (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 50 min) o TGV directo (≈ 6 h 30 min)."
         }
       }
     },
@@ -5417,7 +5134,7 @@
       ],
       "priceYear": "2027",
       "venue": "Tanzschule tanzraum Köln Zentrum, Salierring 33",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "18–20 sep 2026",
       "organizer": "Tanzschule tanzraum",
       "teachers": [
@@ -5442,7 +5159,7 @@
         "https://www.tickettailor.com/events/tanzschuletanzraum/2288019"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/cologne-swing-weekend/",
+      "url": "https://passport.wcslevante.es/festival/cologne-swing-weekend/",
       "city": {
         "name": "Colonia",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -5472,13 +5189,10 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "capital nórdica",
         "edificio histórico"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -5504,11 +5218,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/finnfest/",
+      "url": "https://passport.wcslevante.es/festival/finnfest/",
       "city": {
         "name": "Helsinki",
         "region": "Finlandia",
-        "intro": "Capital nórdica junto al mar, de diseño y saunas públicas. El festival se celebra en Paasitorni, un histórico edificio de congresos en el centro.",
+        "intro": "Helsinki está a orillas del Báltico. Paasitorni es un edificio histórico de congresos de la ciudad.",
         "culture": [
           "Catedral luterana y la Plaza del Senado.",
           "Fortaleza de Suomenlinna (en ferry).",
@@ -5530,8 +5244,8 @@
         ],
         "train": "Helsinki Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 4 h)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 4 h)."
         }
       }
     },
@@ -5553,13 +5267,10 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas publicadas en la web oficial (18.ª edición) y en la WSDC.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "aeropuerto",
         "sala social"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -5583,11 +5294,11 @@
         "https://midlandswingopen.com/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/midland-swing-open/",
+      "url": "https://passport.wcslevante.es/festival/midland-swing-open/",
       "city": {
         "name": "Londres (Heathrow)",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Varios de los grandes eventos británicos se celebran en hoteles pegados a Heathrow: llegas del avión a la pista sin pasar por el centro. Si te sobra un día, Londres está a 15 minutos en el Elizabeth Line o el Heathrow Express.",
+        "intro": "Varios festivales se celebran en hoteles de la zona de Heathrow. Si llegas a otro aeropuerto de Londres, calcula el tiempo de traslado hasta la sede.",
         "culture": [
           "Westminster, el Big Ben y el London Eye.",
           "Museos gratuitos: British Museum, National Gallery y Tate Modern.",
@@ -5619,8 +5330,8 @@
         ],
         "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
+          "madrid": "Vuelo directo según temporada a Heathrow (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada a Heathrow o Gatwick (≈ 2 h 10 min)."
         }
       }
     },
@@ -5643,8 +5354,8 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
@@ -5657,7 +5368,7 @@
         "https://danceapp.net/en-us/events/225-West_Coast_Swing_Karlsruhe_Festival_2027/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/karlsruhe-wcs-festival/",
+      "url": "https://passport.wcslevante.es/festival/karlsruhe-wcs-festival/",
       "city": {
         "name": "Karlsruhe",
         "region": "Baden-Wurtemberg, Alemania",
@@ -5688,12 +5399,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "1–5 oct 2026",
       "summary": {
         "es": "WSDC Trial en Dresde.",
@@ -5703,7 +5414,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/river-swing-nights/",
+      "url": "https://passport.wcslevante.es/festival/river-swing-nights/",
       "city": {
         "name": "Dresde",
         "region": "Sajonia, Alemania",
@@ -5751,7 +5462,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/mooseland-swing/",
+      "url": "https://passport.wcslevante.es/festival/mooseland-swing/",
       "city": {
         "name": "Östersund",
         "region": "Jämtland, Suecia",
@@ -5782,12 +5493,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "1–5 oct 2026",
       "summary": {
         "es": "Evento de West Coast Swing en Gotemburgo.",
@@ -5797,7 +5508,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westie-harbor/",
+      "url": "https://passport.wcslevante.es/festival/westie-harbor/",
       "city": {
         "name": "Gotemburgo",
         "region": "Suecia",
@@ -5825,17 +5536,14 @@
       "start": "2027-10-01",
       "end": "2027-10-03",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "none",
-      "size": "boutique",
       "tags": [
         "formativo",
         "sin competición",
         "escuela",
         "sociales"
       ],
-      "beginner": 5,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass (2026)",
@@ -5854,16 +5562,10 @@
         "Sara Mouchon & Fran Vidal"
       ],
       "summary": {
-        "es": "Fin de semana formativo en una escuela de Madrid: clases de alto nivel y tres sociales, sin presión de puntos.",
-        "en": "A training weekend at a Madrid dance school: top-level classes and three socials, no points pressure."
+        "es": "Encuentro de clases y baile social en Madrid. Fechas de 2027 por confirmar.",
+        "en": "Workshops and social dancing in Madrid. Dates for 2027 are unconfirmed."
       },
-      "description": "El Madrid Westie Fest no tiene competición WSDC, y precisamente ahí está su gracia: es un fin de semana para aprender y bailar. Se celebra en Círculo de Baile, la escuela de referencia de Sara Mouchon y Fran Vidal, pioneros del WCS en España, con profesores invitados internacionales. El pase incluye 6 clases y las sociales de viernes, sábado y domingo.",
-      "highlights": [
-        "Clases con Sara Mouchon y Fran Vidal, pioneros nacionales.",
-        "Precio muy asequible.",
-        "Perfecto para tu primer evento fuera de casa.",
-        "Ambiente de escuela, cercano y familiar."
-      ],
+      "description": "La edición de 2026 se celebró en Círculo de Baile. El programa de la próxima edición está pendiente de confirmación.",
       "access": "Metro Quevedo o Canal (líneas 2 y 7), a pocos minutos a pie.",
       "sources": [
         "https://wcswingmadrid.com/events/madrid-westie-fest-2026/",
@@ -5874,11 +5576,11 @@
       "organizer": "Círculo de Baile",
       "teachersStatus": "unconfirmed",
       "teachersNote": "Profesorado de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/madrid-westie-fest/",
+      "url": "https://passport.wcslevante.es/festival/madrid-westie-fest/",
       "city": {
         "name": "Madrid",
         "region": "Comunidad de Madrid",
-        "intro": "La capital tiene la comunidad westie más grande de España, con sociales casi a diario. Ir a un festival aquí es también la excusa perfecta para conocer la escena local.",
+        "intro": "En Madrid hay encuentros de West Coast Swing además de los festivales. Consulta la agenda de la ciudad si quieres bailar antes o después del evento.",
         "culture": [
           "Triángulo del Arte: Prado, Reina Sofía y Thyssen.",
           "Retiro y Madrid Río para descansar las piernas entre sociales.",
@@ -5924,8 +5626,8 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
@@ -5938,7 +5640,7 @@
         "https://danceapp.net/en-us/events/219-Friendship_Swing_2027/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/friendship-swing/",
+      "url": "https://passport.wcslevante.es/festival/friendship-swing/",
       "city": {
         "name": "Spiesen-Elversberg",
         "region": "Sarre, Alemania",
@@ -5968,14 +5670,11 @@
       "dateStatus": "confirmed",
       "dateNote": "«Save the date» de la web oficial: 8–10 de octubre. La WSDC lo lista del 7 al 10.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "lago Mjøsa",
         "hotel",
         "competición divertida"
       ],
-      "beginner": 4,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass",
@@ -5989,24 +5688,17 @@
         "es": "WSDC noruego a orillas del lago Mjøsa, con Jack & Jill de Newcomer a All-Star y Sophisticated.",
         "en": "Norwegian WSDC event on Lake Mjøsa, with J&J from Newcomer to All-Star plus Sophisticated."
       },
-      "description": "El Norwegian Open ofrece Jack & Jill de Newcomer a All-Star, división Sophisticated y una competición divertida el domingo. Se celebra en Hamar, junto al lago más grande de Noruega y a 45 minutos en tren del aeropuerto de Oslo. Empezó como evento Trial de la WSDC; comprueba su estatus actual en la WSDC.",
-      "highlights": [
-        "Divisiones de Newcomer a All-Star.",
-        "División Sophisticated.",
-        "Tren directo desde el aeropuerto."
-      ],
-      "levanteTip": "Combínalo con Oslo en otoño.",
       "access": "Tren desde el aeropuerto de Oslo-Gardermoen (≈ 45 min) y unos minutos a pie o en taxi.",
       "sources": [
         "https://norwegianopen.no/",
         "https://norwegianopen.no/about"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/norwegian-open-wcs/",
+      "url": "https://passport.wcslevante.es/festival/norwegian-open-wcs/",
       "city": {
         "name": "Hamar",
         "region": "Innlandet, Noruega",
-        "intro": "Ciudad noruega a orillas del lago Mjøsa, el más grande del país, a una hora al norte de Oslo. Fue sede olímpica en Lillehammer 1994.",
+        "intro": "Hamar está a orillas del lago Mjøsa, al norte de Oslo. Acogió pruebas de los Juegos Olímpicos de Invierno de 1994.",
         "culture": [
           "Vikingskipet, el estadio olímpico con forma de barco vikingo.",
           "Ruinas de la catedral medieval bajo su cúpula de cristal.",
@@ -6028,8 +5720,8 @@
         ],
         "train": "Hamar stasjon, con trenes directos desde el aeropuerto de Oslo.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Oslo y tren.",
-          "barcelona": "Vuelo directo a Oslo y tren."
+          "madrid": "Vuelo directo según temporada a Oslo y tren.",
+          "barcelona": "Vuelo directo según temporada a Oslo y tren."
         }
       }
     },
@@ -6049,16 +5741,13 @@
       "start": "2027-10-14",
       "end": "2027-10-17",
       "dateStatus": "confirmed",
-      "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC.",
+      "dateNote": "Fechas según el calendario del WSDC. La página anterior del festival ya no está disponible.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "otoño",
         "Milán",
         "hotel"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -6066,27 +5755,22 @@
         }
       ],
       "priceYear": "—",
-      "website": "https://www.westcoastswingmilan.com/milanmodernswing/",
       "summary": {
         "es": "El WSDC de otoño de la comunidad de Milán.",
         "en": "The Milan community's autumn WSDC event."
       },
       "description": "Milan Modern Swing es el evento WSDC de West Coast Swing Milan. Se celebra en Sesto San Giovanni, en el área metropolitana de Milán, a mediados de octubre.",
-      "highlights": [
-        "Milán, capital del diseño.",
-        "Vuelos baratos a Bérgamo y Malpensa."
-      ],
       "access": "Metro M1 hasta Sesto.",
       "sources": [
         "https://www.westcoastswingmilan.com/milanmodernswing/",
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/milan-modern-swing/",
+      "url": "https://passport.wcslevante.es/festival/milan-modern-swing/",
       "city": {
         "name": "Milán",
         "region": "Lombardía, Italia",
-        "intro": "Capital italiana de la moda y el diseño, con una de las comunidades de WCS más grandes de Italia.",
+        "intro": "Milán es conocida por la moda y el diseño. Sesto San Giovanni está en su área metropolitana.",
         "culture": [
           "Duomo y su terraza, y la Galería Vittorio Emanuele II.",
           "La Última Cena de Leonardo (reserva con mucha antelación).",
@@ -6118,8 +5802,8 @@
         ],
         "train": "Milano Centrale.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 1 h 35 min)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 1 h 35 min)."
         }
       }
     },
@@ -6170,7 +5854,7 @@
         "https://scoring.dance/esES/recent?type=1"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/wcs-festival-dusseldorf/",
+      "url": "https://passport.wcslevante.es/festival/wcs-festival-dusseldorf/",
       "city": {
         "name": "Düsseldorf",
         "region": "Renania del Norte-Westfalia, Alemania",
@@ -6199,14 +5883,11 @@
       "end": "2027-10-24",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "street style",
         "escuela",
         "aforo limitado"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -6220,11 +5901,6 @@
         "en": "Street-style WSDC event at a swing dance school in Augsburg."
       },
       "description": "La Westie Station se define como un evento de West Coast Swing «street style» y es WSDC Registry. Se celebra en el Hep Cat Club, una escuela de swing con mucha personalidad. La edición 2026 está agotada.",
-      "highlights": [
-        "Estilo urbano y ambiente de club.",
-        "Formato cercano.",
-        "A 40 minutos de Múnich."
-      ],
       "access": "Tren Múnich–Augsburgo (≈ 30–45 min) y tranvía o a pie.",
       "sources": [
         "https://www.festivalsindeutschland.de/festival/augsburg-westie-station",
@@ -6243,11 +5919,11 @@
       ],
       "teachersStatus": "unconfirmed",
       "teachersNote": "Equipo de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/augsburg-westie-station/",
+      "url": "https://passport.wcslevante.es/festival/augsburg-westie-station/",
       "city": {
         "name": "Augsburgo",
         "region": "Baviera, Alemania",
-        "intro": "Una de las ciudades más antiguas de Alemania, fundada por los romanos. Tranquila, monumental y a solo 40 minutos de Múnich.",
+        "intro": "Augsburgo es una ciudad de origen romano al noroeste de Múnich.",
         "culture": [
           "La Fuggerei, el complejo de viviendas sociales más antiguo del mundo (1521).",
           "Ayuntamiento renacentista y su Salón Dorado.",
@@ -6272,10 +5948,10 @@
             "distance": "≈ 1 h"
           }
         ],
-        "train": "Augsburg Hbf: trenes a Múnich cada pocos minutos (≈ 30–45 min).",
+        "train": "Augsburg Hbf: trenes a Múnich (≈ 30–45 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo a Múnich (≈ 2 h 40 min) y tren.",
-          "barcelona": "Vuelo directo a Múnich o Memmingen (≈ 2 h)."
+          "madrid": "Vuelo directo según temporada a Múnich (≈ 2 h 40 min) y tren.",
+          "barcelona": "Vuelo directo según temporada a Múnich o Memmingen (≈ 2 h)."
         }
       }
     },
@@ -6296,14 +5972,11 @@
       "end": "2027-10-24",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "100 % WCS",
         "palacio de congresos",
         "Benelux"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass (2024)",
@@ -6314,16 +5987,9 @@
       "priceRefEUR": 150,
       "website": "http://www.swingside-invitational.com",
       "summary": {
-        "es": "Evento 100 % West Coast Swing en el Palacio de Congresos de Lieja.",
-        "en": "A 100% West Coast Swing event at Liège's Palais des Congrès."
+        "es": "West Coast Swing en el Palacio de Congresos de Lieja.",
+        "en": "West Coast Swing at the Palais des Congrès in Liège."
       },
-      "description": "El Swingside Invitational es el evento WSDC de la escuela Swingside de Lieja. En 2026 se traslada al Palacio de Congresos de la ciudad, junto al río Mosa.",
-      "highlights": [
-        "100 % West Coast Swing.",
-        "Sede junto al Mosa.",
-        "Bien conectado por tren desde Bruselas."
-      ],
-      "levanteTip": "Prueba el gofre auténtico.",
       "access": "Desde Liège-Guillemins, ≈ 15 min a pie o en bus.",
       "sources": [
         "https://www.swingside.be/festival-westcoastswing/",
@@ -6342,11 +6008,11 @@
         "Teddy Sanchez & Dianéva Poirson"
       ],
       "teachersStatus": "confirmed",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swingside-invitational/",
+      "url": "https://passport.wcslevante.es/festival/swingside-invitational/",
       "city": {
         "name": "Lieja",
         "region": "Valonia, Bélgica",
-        "intro": "Ciudad valona con carácter, junto al río Mosa y a un paso de Maastricht y Aquisgrán.",
+        "intro": "Lieja se sitúa junto al Mosa, en la región belga de Valonia.",
         "culture": [
           "Escalera de la Montagne de Bueren (374 escalones).",
           "Estación de Liège-Guillemins, obra de Calatrava.",
@@ -6373,8 +6039,8 @@
         ],
         "train": "Liège-Guillemins: tren de alta velocidad desde Bruselas (≈ 1 h) y París.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Bruselas o Charleroi y tren.",
-          "barcelona": "Vuelo directo a Bruselas o Charleroi y tren."
+          "madrid": "Vuelo directo según temporada a Bruselas o Charleroi y tren.",
+          "barcelona": "Vuelo directo según temporada a Bruselas o Charleroi y tren."
         }
       }
     },
@@ -6394,16 +6060,13 @@
       "start": "2027-10-27",
       "end": "2027-10-31",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "hotel",
         "nivel nórdico",
         "otoño"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass (2025)",
@@ -6414,16 +6077,9 @@
       "priceRefEUR": 175,
       "website": "https://snowcs.se/",
       "summary": {
-        "es": "El gran WSDC sueco en un hotel-arena de Estocolmo: nivel nórdico altísimo.",
-        "en": "Sweden's big WSDC event at a Stockholm arena hotel: top Nordic level."
+        "es": "Festival de West Coast Swing en Estocolmo. Fechas de 2027 por confirmar.",
+        "en": "West Coast Swing festival in Stockholm. Dates for 2027 are unconfirmed."
       },
-      "description": "SNOW es el Scandinavian Open, el gran evento WSDC de Suecia, uno de los países con más nivel de WCS de Europa. Se celebra en el Quality Hotel junto al Strawberry Arena de Solna, en el área norte de Estocolmo.",
-      "highlights": [
-        "Nivel de baile nórdico, de los más altos de Europa.",
-        "Formato hotel.",
-        "Estocolmo, la ciudad de las 14 islas."
-      ],
-      "levanteTip": "Prepárate para pagar precios nórdicos en comida y bebida.",
       "access": "Desde Arlanda, tren o bus a Solna/Stockholm City y metro o pendeltåg hasta la zona del Strawberry Arena.",
       "sources": [
         "https://snowcs.se/register/",
@@ -6431,11 +6087,11 @@
       ],
       "verified": "2026-12-01",
       "prevEdition": "28 oct – 1 nov 2026",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/scandinavian-open-snow/",
+      "url": "https://passport.wcslevante.es/festival/scandinavian-open-snow/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -6457,8 +6113,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     },
@@ -6479,15 +6135,12 @@
       "end": "2027-11-01",
       "dateStatus": "tentative",
       "wsdc": "registry",
-      "size": "grande",
       "tags": [
         "disfraces",
         "Halloween",
         "hotel",
         "inscripción en pareja"
       ],
-      "beginner": 3,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass",
@@ -6512,19 +6165,11 @@
       ],
       "priceYear": "2026",
       "priceRefEUR": 195,
-      "priceNote": "Se paga la tarifa vigente en el momento del pago, no la del registro. Hay que pagar en 5 días o pasas a lista de espera.",
       "website": "https://warsawhalloweenswing.com/",
       "summary": {
-        "es": "11.º aniversario de la fiesta de disfraces más grande del WCS europeo, en el Westin de Varsovia.",
-        "en": "The 11th 'AnniverScary' of European WCS's biggest costume party, at the Westin Warsaw."
+        "es": "West Coast Swing y disfraces en Varsovia. Fechas de 2027 por confirmar.",
+        "en": "West Coast Swing and costumes in Warsaw. Dates for 2027 are unconfirmed."
       },
-      "description": "El Warsaw Halloween Swing celebra en 2026 su 11.º «AnniverScary»: un evento WSDC con workshops, competiciones y las fiestas de viernes, sábado y domingo, con la noche de disfraces como plato fuerte. La inscripción del Full Pass es solo en pareja (leader + follower).",
-      "highlights": [
-        "La fiesta de disfraces del año.",
-        "Precios polacos muy competitivos.",
-        "Hotel de cinco estrellas en el centro de Varsovia."
-      ],
-      "levanteTip": "El Full Pass se vende en pareja: busca pareja de inscripción con tiempo. Prepara el disfraz, aquí se lo toman muy en serio.",
       "access": "Desde Chopin, taxi o tren al centro (≈ 25 min). Desde Modlin, bus o tren (≈ 50 min).",
       "sources": [
         "https://warsawhalloweenswing.com/booking/",
@@ -6532,7 +6177,7 @@
       ],
       "verified": "2026-12-01",
       "prevEdition": "29 oct – 2 nov 2026",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "teachers": [
         "Thibault & Nicole",
         "Leo & Karin",
@@ -6541,11 +6186,11 @@
       ],
       "teachersStatus": "unconfirmed",
       "teachersNote": "Equipo de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/warsaw-halloween-swing/",
+      "url": "https://passport.wcslevante.es/festival/warsaw-halloween-swing/",
       "city": {
         "name": "Varsovia",
         "region": "Polonia",
-        "intro": "La capital polaca, reconstruida tras la guerra, es hoy una metrópolis moderna con precios muy razonables. Halloween aquí es la fiesta de disfraces más grande del circuito.",
+        "intro": "El casco antiguo de Varsovia se reconstruyó tras la Segunda Guerra Mundial.",
         "culture": [
           "Casco antiguo (Stare Miasto), reconstruido piedra a piedra.",
           "Museo del Levantamiento de Varsovia.",
@@ -6572,8 +6217,8 @@
         ],
         "train": "Warszawa Centralna.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 3 h)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h)."
         }
       }
     },
@@ -6602,7 +6247,7 @@
       ],
       "priceYear": "2027",
       "venue": "Academia de Baile y Teatro Syparyo (clases) y varios locales para los sociales",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "30 oct – 2 nov 2026",
       "organizer": "Mojo Swing Canarias",
       "teachers": [
@@ -6619,7 +6264,7 @@
         "https://www.tickettailor.com/events/mojoswingcanarias/2290779"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/gran-canaria-wcs-weekend/",
+      "url": "https://passport.wcslevante.es/festival/gran-canaria-wcs-weekend/",
       "city": {
         "name": "Las Palmas de Gran Canaria",
         "region": "Canarias, España",
@@ -6648,14 +6293,11 @@
       "end": "2027-11-14",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "hotel",
         "aeropuerto",
         "sur de Francia"
       ],
-      "beginner": 4,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -6665,17 +6307,10 @@
       "priceYear": "2026",
       "website": "https://www.westiepinkcity.fr/",
       "summary": {
-        "es": "El WSDC del suroeste francés en un hotel junto al aeropuerto de Toulouse: workshops por niveles, J&J y Strictly.",
-        "en": "South-west France's WSDC event at a Toulouse airport hotel: leveled workshops, J&J and Strictly."
+        "es": "West Coast Swing en Toulouse. Las fechas proceden del calendario del WSDC.",
+        "en": "West Coast Swing in Toulouse. Dates from the WSDC calendar."
       },
-      "description": "Westie Pink City se presenta como el primer evento del suroeste francés en un hotel de cuatro estrellas. El programa incluye 5 horas de workshops por niveles, 2 tasters, competiciones Jack & Jill y Strictly con puntos WSDC, y sociales cada noche.",
-      "highlights": [
-        "5 h de workshops por niveles y 2 tasters.",
-        "Jack & Jill y Strictly oficiales.",
-        "Hotel a 5 minutos del aeropuerto.",
-        "Barcelona a menos de 4 horas en coche."
-      ],
-      "levanteTip": "Desde Barcelona merece la pena en coche compartido.",
+      "description": "En 2026 el programa incluía talleres por niveles, competiciones de Jack & Jill y Strictly y baile social. Comprueba el programa de 2027 antes de elegir el pase.",
       "access": "Shuttle o taxi desde el aeropuerto de Toulouse-Blagnac (≈ 5–10 min). Tranvía T2 al centro.",
       "sources": [
         "https://www.westiepinkcity.fr/",
@@ -6684,11 +6319,11 @@
       ],
       "verified": "2026-12-01",
       "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC; la web del evento aún muestra la edición 2026 (6–8 nov).",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westie-pink-city/",
+      "url": "https://passport.wcslevante.es/festival/westie-pink-city/",
       "city": {
         "name": "Toulouse",
         "region": "Occitania, Francia",
-        "intro": "La «Ciudad Rosa», por el ladrillo de sus edificios. Es la capital europea de la aeronáutica (Airbus) y queda a un paso de los Pirineos. El festival se celebra en un hotel junto al aeropuerto.",
+        "intro": "Toulouse recibe el nombre de «Ciudad Rosa» por el ladrillo de sus edificios.",
         "culture": [
           "Place du Capitole y la basílica románica de Saint-Sernin.",
           "Paseo por el Canal du Midi y las orillas del Garona.",
@@ -6732,14 +6367,11 @@
       "end": "2027-11-14",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "solo styling",
         "técnica",
         "hotel"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Pases",
@@ -6756,13 +6388,7 @@
         "es": "Fin de semana WSDC centrado en el estilo individual (solo styling), con intensivo de musicalidad.",
         "en": "WSDC weekend focused on solo styling, with a musicality intensive."
       },
-      "description": "Westie's Angels es un evento WSDC con identidad propia: todo gira en torno al solo styling y la expresión individual. Hay competiciones para ponerte a prueba y workshops con profesores invitados, y un intensivo de musicalidad con Olivier & Virginie exclusivo para los participantes.",
-      "highlights": [
-        "Foco en solo styling y expresión personal.",
-        "Intensivo de musicalidad exclusivo.",
-        "Formato boutique, cerca de Lyon."
-      ],
-      "levanteTip": "Si ya llevas un año o más bailando y quieres pulir tu estilo, es una joya. Para un primer evento hay opciones más sencillas.",
+      "description": "El programa se centra en el estilo individual y la musicalidad.",
       "access": "A ≈ 20 min del centro de Lyon y ≈ 20 min del aeropuerto Saint-Exupéry. Lo más cómodo es el coche.",
       "sources": [
         "https://westiehub.dance/events/westies-angels-2026",
@@ -6773,11 +6399,11 @@
       "verified": "2026-12-01",
       "dateNote": "Fechas de la web de Frenchy Westy. La WSDC lo lista del 10 al 15 de noviembre (incluye días extra).",
       "organizer": "Frenchy Westy",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westies-angels/",
+      "url": "https://passport.wcslevante.es/festival/westies-angels/",
       "city": {
         "name": "Lyon",
         "region": "Auvernia-Ródano-Alpes, Francia",
-        "intro": "La capital gastronómica de Francia, en la confluencia del Ródano y el Saona. Tiene una comunidad westie muy activa que organiza varios eventos al año.",
+        "intro": "Lyon se encuentra en la confluencia del Ródano y el Saona. Puedes recorrer el casco antiguo y conocer los bouchons, sus restaurantes tradicionales.",
         "culture": [
           "Vieux Lyon (Patrimonio de la Humanidad) y sus traboules, los pasajes secretos.",
           "Basílica de Fourvière y vistas de toda la ciudad.",
@@ -6797,10 +6423,10 @@
             "distance": "≈ 30 min del centro (Rhônexpress)"
           }
         ],
-        "train": "Part-Dieu: TGV directo a Barcelona (≈ 5 h) y París (≈ 2 h).",
+        "train": "Part-Dieu: tren a Barcelona (≈ 5 h) y París (≈ 2 h).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 1 h 50 min).",
-          "barcelona": "TGV directo (≈ 5 h) o vuelo directo (≈ 1 h 15 min)."
+          "madrid": "Vuelo directo según temporada (≈ 1 h 50 min).",
+          "barcelona": "Tren a Lyon (≈ 5 h) o vuelo directo según temporada (≈ 1 h 15 min)."
         }
       }
     },
@@ -6822,14 +6448,11 @@
       "dateStatus": "confirmed",
       "dateNote": "Fechas de 2027 según la web oficial y la WSDC.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "WCS + Zouk",
         "hotel",
         "aeropuerto"
       ],
-      "beginner": 4,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Pases",
@@ -6842,13 +6465,7 @@
         "es": "Festival de West Coast Swing y Zouk junto a Heathrow, con Jack & Jill WSDC y BZDC.",
         "en": "West Coast Swing and Zouk festival by Heathrow, with WSDC and BZDC Jack & Jills."
       },
-      "description": "Flowstate une dos estilos de baile de conexión: West Coast Swing y Brazilian Zouk. Los workshops, las sociales, las competiciones y tu habitación están en el mismo hotel de Heathrow. Hay Jack & Jill oficiales de WSDC y BZDC.",
-      "highlights": [
-        "Dos estilos: perfecto si también bailas Zouk.",
-        "Todo en el mismo hotel de Heathrow.",
-        "Jack & Jill oficiales WSDC."
-      ],
-      "levanteTip": "Si te pica la curiosidad por el Zouk, es la excusa perfecta.",
+      "description": "El programa incluye talleres, baile social y competiciones de West Coast Swing y Brazilian Zouk en el mismo hotel.",
       "access": "Bus o shuttle desde Heathrow T5 (≈ 5 min).",
       "sources": [
         "https://flowstatefest.com/",
@@ -6866,11 +6483,11 @@
       ],
       "teachersStatus": "unconfirmed",
       "teachersNote": "Equipo de WCS de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/flowstate/",
+      "url": "https://passport.wcslevante.es/festival/flowstate/",
       "city": {
         "name": "Londres (Heathrow)",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Varios de los grandes eventos británicos se celebran en hoteles pegados a Heathrow: llegas del avión a la pista sin pasar por el centro. Si te sobra un día, Londres está a 15 minutos en el Elizabeth Line o el Heathrow Express.",
+        "intro": "Varios festivales se celebran en hoteles de la zona de Heathrow. Si llegas a otro aeropuerto de Londres, calcula el tiempo de traslado hasta la sede.",
         "culture": [
           "Westminster, el Big Ben y el London Eye.",
           "Museos gratuitos: British Museum, National Gallery y Tate Modern.",
@@ -6902,8 +6519,8 @@
         ],
         "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
+          "madrid": "Vuelo directo según temporada a Heathrow (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada a Heathrow o Gatwick (≈ 2 h 10 min)."
         }
       }
     },
@@ -6923,16 +6540,13 @@
       "start": "2027-11-12",
       "end": "2027-11-14",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Rising Star Tour",
         "hotel",
         "termas"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Workshop Pass",
@@ -6964,16 +6578,9 @@
         "Attila Kobori"
       ],
       "summary": {
-        "es": "El WSDC otoñal de Budapest, con división Rising Star y un cartel de profesores de lujo.",
-        "en": "Budapest's autumn WSDC event, with a Rising Star division and a stellar line-up."
+        "es": "Encuentro de otoño en Budapest. Fechas de 2027 por confirmar.",
+        "en": "Autumn event in Budapest. Dates for 2027 are unconfirmed."
       },
-      "description": "Autumn Swing Challenge es el «hermano pequeño» de BudaFest, pero con un cartel de profesores de primer nivel. Forma parte del Rising Star Tour, con su división oficial, y tiene competiciones para divertirse y sumar puntos WSDC en el hotel Aquincum, con balneario propio.",
-      "highlights": [
-        "Profesores top a precio razonable.",
-        "División Rising Star.",
-        "Hotel con balneario termal."
-      ],
-      "levanteTip": "Una forma más asequible y menos masiva de conocer Budapest que BudaFest.",
       "access": "Desde el aeropuerto, taxi (≈ 35 min) o bus 100E + HÉV hasta Árpád híd.",
       "sources": [
         "https://westiehub.dance/events/autumn-swing-challenge-2026",
@@ -6984,14 +6591,14 @@
       "organizer": "Zsigmond Máriás (director del evento) y su equipo",
       "teachersStatus": "unconfirmed",
       "teachersNote": "Equipo de la edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/autumn-swing-challenge/",
+      "url": "https://passport.wcslevante.es/festival/autumn-swing-challenge/",
       "city": {
         "name": "Budapest",
         "region": "Hungría",
-        "intro": "Buda y Pest a ambos lados del Danubio: balnearios termales, arquitectura imperial y ruin bars. Es una ciudad muy asequible y el escenario del evento más grande de Europa.",
+        "intro": "El Danubio separa Buda y Pest. La ciudad es conocida por sus baños termales.",
         "culture": [
           "Parlamento, Bastión de los Pescadores y el Castillo de Buda.",
-          "Balnearios Széchenyi y Gellért, perfectos para recuperar las piernas.",
+          "Baños Széchenyi. Comprueba los horarios y si hace falta reserva.",
           "Ruin bars del barrio judío (Szimpla Kert).",
           "Paseo nocturno junto al Danubio y el Puente de las Cadenas."
         ],
@@ -7011,8 +6618,8 @@
         ],
         "train": "Keleti y Nyugati, con conexiones a Viena (≈ 2 h 40 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 15 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 15 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -7033,11 +6640,10 @@
       "end": "2027-11-28",
       "dateStatus": "tentative",
       "prevEdition": "27–29 nov 2026",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "none",
       "tags": [
         "social",
-        "familiar",
         "sin competición",
         "Galicia"
       ],
@@ -7051,21 +6657,20 @@
       "website": "https://www.instagram.com/enxebrewcsweekend/",
       "organizer": "Inquedanza (Fran Vidal)",
       "summary": {
-        "es": "Fin de semana social de West Coast Swing en Santiago de Compostela, muy familiar, organizado por Inquedanza (Fran Vidal). Uno de los imprescindibles de la comunidad.",
-        "en": "A very friendly, family-style West Coast Swing social weekend in Santiago de Compostela, organised by Inquedanza (Fran Vidal). A community must."
+        "es": "Encuentro de West Coast Swing en Santiago de Compostela. Fechas de 2027 por confirmar.",
+        "en": "West Coast Swing weekend in Santiago de Compostela. Dates for 2027 are unconfirmed."
       },
-      "levanteTip": "Uno de los imprescindibles del calendario: ambiente social y familiar, sin presión de competir.",
       "sources": [
         "https://www.instagram.com/enxebrewcsweekend/",
         "https://www.yourdancebuddy.com/events/enxebre-westie-weekend-2026",
         "https://www.facebook.com/events/1507582007680293"
       ],
       "verified": "2026-12-07",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/enxebre-westie-weekend/",
+      "url": "https://passport.wcslevante.es/festival/enxebre-westie-weekend/",
       "city": {
         "name": "Santiago de Compostela",
         "region": "A Coruña, Galicia",
-        "intro": "Meta del Camino de Santiago y Patrimonio de la Humanidad. Monte do Gozo, la sede, es la colina desde la que los peregrinos ven por primera vez las torres de la catedral, a unos 5 km del centro.",
+        "intro": "Santiago de Compostela es el destino del Camino de Santiago. Monte do Gozo se encuentra a las afueras de la ciudad.",
         "culture": [
           "Catedral y plaza del Obradoiro.",
           "Casco histórico de piedra, con la Rúa do Franco y el Mercado de Abastos.",
@@ -7087,8 +6692,8 @@
         ],
         "train": "Estación de Santiago de Compostela, con alta velocidad desde Madrid.",
         "fromSpain": {
-          "madrid": "Tren de alta velocidad Madrid–Santiago (≈ 3 h 30 min) o vuelo directo (≈ 1 h 10 min).",
-          "barcelona": "Vuelo directo a Santiago (≈ 1 h 40 min)."
+          "madrid": "Tren de alta velocidad Madrid–Santiago (≈ 3 h 30 min) o vuelo directo según temporada (≈ 1 h 10 min).",
+          "barcelona": "Vuelo directo según temporada a Santiago (≈ 1 h 40 min)."
         }
       }
     },
@@ -7109,14 +6714,11 @@
       "end": "2027-11-28",
       "dateStatus": "tentative",
       "wsdc": "none",
-      "size": "boutique",
       "tags": [
         "cambio de rol",
         "switch",
         "formato original"
       ],
-      "beginner": 3,
-      "costLevel": 2,
       "prices": [
         {
           "label": "Full Pass",
@@ -7129,35 +6731,27 @@
       ],
       "priceYear": "2026",
       "priceRefEUR": 169,
-      "website": "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D",
       "teachers": [
         "Clem & Evi"
       ],
       "summary": {
-        "es": "El evento del cambio de rol: aprende a bailar tu segundo rol con Clem & Evi y compite en equipos que rotan.",
-        "en": "The role-switching event: learn your second role with Clem & Evi and compete in rotating teams."
+        "es": "Encuentro en Múnich dedicado al cambio de rol. Fechas de 2027 por confirmar.",
+        "en": "Event in Munich focused on switching dance roles. Dates for 2027 are unconfirmed."
       },
-      "description": "Project Switch está dedicado al «switch» (bailar ambos roles). Tiene dos tracks: Switch, con los básicos en tu segundo rol, y Switch++, con cambio de rol avanzado. Su competición estrella es original: te inscribes solo, te asignan a un grupo de cuatro y compites en equipo mientras las parejas rotan, los roles cambian y te «roban» en mitad de la canción.",
-      "highlights": [
-        "Único evento centrado en el doble rol.",
-        "Competición por equipos de cuatro.",
-        "Mercadillos navideños de Múnich recién abiertos."
-      ],
-      "levanteTip": "Si eres follower y quieres aprender a llevar (o al revés), no hay mejor sitio. No da puntos WSDC.",
       "access": "Metro U3/U6 o S-Bahn hasta la zona de Schlachthof/Poccistraße.",
       "sources": [
         "https://www.regioactive.de/tanz/project-switch-the-wcs-event-in-munich-muenchen-tumblingerstrasse-34a-2026-11-27-lnRvXQbj6D"
       ],
       "verified": "2026-12-01",
       "prevEdition": "27–29 nov 2026",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La única referencia disponible es de 2026 y el enlace ya no está activo. La fecha de 2027 es una estimación.",
       "teachersStatus": "unconfirmed",
       "teachersNote": "Edición 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/project-switch/",
+      "url": "https://passport.wcslevante.es/festival/project-switch/",
       "city": {
         "name": "Múnich",
         "region": "Baviera, Alemania",
-        "intro": "La capital bávara combina cervecerías centenarias, museos de primer nivel y una escena de WCS muy activa.",
+        "intro": "La capital bávara reúne museos y cervecerías centenarias.",
         "culture": [
           "Marienplatz y el carillón del Ayuntamiento.",
           "Englischer Garten y los surfistas del Eisbach.",
@@ -7179,8 +6773,8 @@
         ],
         "train": "München Hbf, conectada con toda Alemania y Austria.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 2 h 40 min).",
-          "barcelona": "Vuelo directo (≈ 2 h)."
+          "madrid": "Vuelo directo según temporada (≈ 2 h 40 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h)."
         }
       }
     },
@@ -7201,14 +6795,11 @@
       "end": "2027-12-05",
       "dateStatus": "tentative",
       "wsdc": "registry",
-      "size": "boutique",
       "tags": [
         "íntimo",
         "invierno",
         "aeropuerto"
       ],
-      "beginner": 4,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass (2023)",
@@ -7224,16 +6815,9 @@
       "priceNote": "Las tarifas de hotel del evento estuvieron disponibles hasta el 20 de septiembre de 2026.",
       "website": "https://www.winterwhite.no/",
       "summary": {
-        "es": "Evento WSDC íntimo y acogedor en Noruega, junto al aeropuerto de Oslo.",
-        "en": "A cosy, intimate WSDC event in Norway, next to Oslo airport."
+        "es": "Encuentro de West Coast Swing en la zona del aeropuerto de Oslo. Fechas de 2027 por confirmar.",
+        "en": "West Coast Swing event near Oslo Airport. Dates for 2027 are unconfirmed."
       },
-      "description": "Winter White se define como un evento «cozy» e íntimo. Es WSDC desde 2014 y en 2026 estrena sede en el hotel Scandic del aeropuerto de Oslo-Gardermoen. Diciembre noruego: nieve, velas y pista llena.",
-      "highlights": [
-        "Ambiente íntimo y acogedor.",
-        "Hotel en el mismo aeropuerto.",
-        "Experiencia invernal nórdica."
-      ],
-      "levanteTip": "Ropa de invierno de verdad: fuera se está bajo cero.",
       "access": "Lanzadera del hotel o a pie desde la terminal de Oslo-Gardermoen.",
       "sources": [
         "https://www.winterwhite.no/hotel",
@@ -7241,13 +6825,13 @@
       ],
       "verified": "2026-12-01",
       "prevEdition": "3–6 dic 2026",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "organizer": "Ardena",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/winter-white/",
+      "url": "https://passport.wcslevante.es/festival/winter-white/",
       "city": {
         "name": "Oslo (Gardermoen)",
         "region": "Noruega",
-        "intro": "El evento se celebra junto al aeropuerto de Oslo-Gardermoen, ideal para llegar sin complicaciones. Diciembre en Noruega es nieve, velas y hygge.",
+        "intro": "El aeropuerto de Oslo-Gardermoen está fuera del centro. Comprueba dónde se celebra el evento antes de elegir alojamiento.",
         "culture": [
           "Ópera de Oslo, cuya cubierta se puede recorrer a pie.",
           "Museo Munch y el Parque Vigeland.",
@@ -7269,8 +6853,8 @@
         ],
         "train": "Flytoget: tren del aeropuerto a Oslo centro (≈ 20 min).",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 30 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 30 min)."
         }
       }
     },
@@ -7290,16 +6874,13 @@
       "start": "2027-12-09",
       "end": "2027-12-12",
       "dateStatus": "tentative",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026 (según la WSDC).",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Navidad",
         "capital",
         "workshops"
       ],
-      "beginner": 3,
-      "costLevel": 3,
       "prices": [
         {
           "label": "Full Pass",
@@ -7324,19 +6905,11 @@
       ],
       "priceYear": "2026",
       "priceRefEUR": 190,
-      "priceNote": "No hay Party Pass completo. La fiesta del domingo sí está abierta al público.",
       "website": "https://berlinswingrevolution.com/",
       "summary": {
-        "es": "WSDC en Berlín en plena temporada de mercadillos navideños, con 9 horas de workshops.",
-        "en": "WSDC event in Berlin during Christmas-market season, with 9 hours of workshops."
+        "es": "Encuentro de West Coast Swing en Berlín. Fechas de 2027 por confirmar.",
+        "en": "West Coast Swing event in Berlin. Dates for 2027 are unconfirmed."
       },
-      "description": "Berlin Swing Revolution reúne 7 horas de workshops por niveles, 2 horas de clases para todos los niveles, tres fiestas y competiciones WSDC en Werk36. Diciembre en Berlín significa Glühwein y mercadillos en cada barrio.",
-      "highlights": [
-        "9 h de workshops en total.",
-        "Mercadillos navideños berlineses.",
-        "Fiesta del domingo abierta al público."
-      ],
-      "levanteTip": "Es un evento caro para quien va solo a bailar: si no vas a tomar clases, plantéate solo la fiesta del domingo.",
       "access": "Transporte público de Berlín (S-Bahn y U-Bahn). Desde BER, ≈ 40 min.",
       "sources": [
         "https://berlinswingrevolution.com/registration/index.en.html",
@@ -7344,11 +6917,11 @@
       ],
       "verified": "2026-12-01",
       "prevEdition": "10–13 dic 2026",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/berlin-swing-revolution/",
+      "url": "https://passport.wcslevante.es/festival/berlin-swing-revolution/",
       "city": {
         "name": "Berlín",
         "region": "Alemania",
-        "intro": "Historia, arte urbano y la vida nocturna más famosa de Europa. Diciembre llega con mercadillos navideños en cada barrio.",
+        "intro": "En Berlín puedes visitar espacios de arte urbano y, en diciembre, mercados navideños.",
         "culture": [
           "Puerta de Brandeburgo, el Reichstag y el Memorial del Holocausto.",
           "East Side Gallery (Muro de Berlín).",
@@ -7371,8 +6944,8 @@
         ],
         "train": "Berlin Hbf, con conexiones a toda Europa central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h).",
-          "barcelona": "Vuelo directo (≈ 2 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
         }
       }
     },
@@ -7393,14 +6966,11 @@
       "end": "2027-12-13",
       "dateStatus": "tentative",
       "wsdc": "registry",
-      "size": "mediano",
       "tags": [
         "Navidad",
         "mercadillo navideño",
         "hotel"
       ],
-      "beginner": 3,
-      "costLevel": 1,
       "prices": [
         {
           "label": "Full Pass",
@@ -7413,19 +6983,11 @@
       ],
       "priceYear": "2026",
       "priceRefEUR": 230,
-      "priceNote": "Varios listados lo marcan como AGOTADO. Las cancelaciones desde el 1 de octubre no se reembolsan.",
       "website": "https://www.santaswing.pl/",
       "summary": {
-        "es": "WSDC navideño en Cracovia, organizado por Skalski Dance en un hotel junto al Vístula.",
-        "en": "Christmas-themed WSDC event in Kraków by Skalski Dance, at a hotel on the Vistula."
+        "es": "Encuentro navideño de West Coast Swing en Cracovia. Fechas de 2027 por confirmar.",
+        "en": "Christmas West Coast Swing event in Kraków. Dates for 2027 are unconfirmed."
       },
-      "description": "Santa Swing es el evento navideño del circuito: un WSDC Registry en el Galaxy Hotel, a orillas del Vístula, organizado por la escuela Skalski Dance. De día, mercadillo navideño en la plaza del mercado; de noche, social.",
-      "highlights": [
-        "Ambiente navideño en una de las ciudades más bonitas de Europa.",
-        "Mercadillo de Navidad del Rynek.",
-        "Precios polacos."
-      ],
-      "levanteTip": "Si quieres competir en Cracovia con antelación, King Swing (marzo, misma ciudad) es la alternativa.",
       "access": "Desde el aeropuerto KRK, tren al centro (≈ 20 min) y taxi o tranvía.",
       "sources": [
         "https://www.santaswing.pl/prices/",
@@ -7433,14 +6995,14 @@
       ],
       "verified": "2026-12-01",
       "prevEdition": "10–14 dic 2026",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en 2026.",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/santa-swing/",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
+      "url": "https://passport.wcslevante.es/festival/santa-swing/",
       "city": {
         "name": "Cracovia",
         "region": "Polonia",
-        "intro": "Joya medieval intacta, antigua capital real y una de las ciudades más bonitas (y baratas) de Europa. Tiene dos eventos WSDC al año: King Swing en primavera y Santa Swing en Navidad.",
+        "intro": "Cracovia fue capital real de Polonia. La plaza del Mercado y el castillo de Wawel forman parte de su centro histórico.",
         "culture": [
-          "Rynek Główny, la plaza medieval más grande de Europa.",
+          "Rynek Główny, la plaza medieval del Mercado.",
           "Castillo de Wawel y el barrio judío de Kazimierz.",
           "Minas de sal de Wieliczka (≈ 30 min).",
           "Visita a Auschwitz-Birkenau (≈ 1 h 30 min), dura pero necesaria."
@@ -7466,8 +7028,8 @@
         ],
         "train": "Kraków Główny.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 3 h 30 min).",
-          "barcelona": "Vuelo directo (≈ 2 h 50 min)."
+          "madrid": "Vuelo directo según temporada (≈ 3 h 30 min).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 50 min)."
         }
       }
     },
@@ -7490,12 +7052,12 @@
       "tags": [],
       "prices": [
         {
-          "label": "Precios",
-          "value": "Desconocido (consulta la web oficial)"
+          "label": "Pases",
+          "value": "Desconocido"
         }
       ],
       "priceYear": "2027",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "11–13 dic 2026",
       "summary": {
         "es": "Evento de West Coast Swing en Tampere (Finlandia).",
@@ -7505,7 +7067,7 @@
         "https://danceapp.net/en-us/events/229-Fin4Swing2026/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/fin4swing/",
+      "url": "https://passport.wcslevante.es/festival/fin4swing/",
       "city": {
         "name": "Tampere",
         "region": "Pirkanmaa, Finlandia",
@@ -7542,7 +7104,7 @@
       ],
       "priceYear": "2027",
       "venue": "Hilton Geneva Hotel & Conference Centre",
-      "dateNote": "Fechas de 2027 sin publicar; mostramos el mismo fin de semana que en la edición anterior.",
+      "dateNote": "La fecha del calendario es una estimación basada en la edición anterior.",
       "prevEdition": "18–20 dic 2026",
       "organizer": "Ludovic Pelegrin, Alexandre Peducasse, Denise Richardet y Team Swiss Open",
       "teachers": [
@@ -7564,7 +7126,7 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swiss-open/",
+      "url": "https://passport.wcslevante.es/festival/swiss-open/",
       "city": {
         "name": "Ginebra",
         "region": "Suiza",
@@ -7612,11 +7174,11 @@
         "https://www.nysf.uk/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/new-years-swing-fling-2027/",
+      "url": "https://passport.wcslevante.es/festival/new-years-swing-fling-2027/",
       "city": {
         "name": "Londres (Heathrow)",
         "region": "Inglaterra, Reino Unido",
-        "intro": "Varios de los grandes eventos británicos se celebran en hoteles pegados a Heathrow: llegas del avión a la pista sin pasar por el centro. Si te sobra un día, Londres está a 15 minutos en el Elizabeth Line o el Heathrow Express.",
+        "intro": "Varios festivales se celebran en hoteles de la zona de Heathrow. Si llegas a otro aeropuerto de Londres, calcula el tiempo de traslado hasta la sede.",
         "culture": [
           "Westminster, el Big Ben y el London Eye.",
           "Museos gratuitos: British Museum, National Gallery y Tate Modern.",
@@ -7648,8 +7210,8 @@
         ],
         "train": "Eurostar desde París (≈ 2 h 20 min), si combinas viaje.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Heathrow (≈ 2 h 20 min).",
-          "barcelona": "Vuelo directo a Heathrow o Gatwick (≈ 2 h 10 min)."
+          "madrid": "Vuelo directo según temporada a Heathrow (≈ 2 h 20 min).",
+          "barcelona": "Vuelo directo según temporada a Heathrow o Gatwick (≈ 2 h 10 min)."
         }
       }
     },
@@ -7689,15 +7251,15 @@
         "https://www.swingvester.com/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/swingvester-2027/",
+      "url": "https://passport.wcslevante.es/festival/swingvester-2027/",
       "city": {
         "name": "Wels",
         "region": "Alta Austria",
-        "intro": "Pequeña ciudad austriaca entre Linz y Salzburgo. Despedir el año bailando aquí es toda una tradición del circuito.",
+        "intro": "Wels está entre Linz y Salzburgo. Si viajas en Nochevieja, comprueba los horarios de los festivos.",
         "culture": [
           "Stadtplatz, el casco histórico de Wels.",
           "Linz (≈ 25 min): el Danubio y el Ars Electronica Center.",
-          "Salzburgo (≈ 1 h): la ciudad de Mozart, y aún más bonita nevada."
+          "Salzburgo (≈ 1 h), ciudad natal de Mozart."
         ],
         "food": [
           "Wiener Schnitzel.",
@@ -7730,8 +7292,8 @@
         ],
         "train": "Wels Hbf: está en la línea principal Viena–Salzburgo.",
         "fromSpain": {
-          "madrid": "Vuelo directo a Viena o Múnich y tren.",
-          "barcelona": "Vuelo directo a Viena, Múnich o Salzburgo y tren."
+          "madrid": "Vuelo directo según temporada a Viena o Múnich y tren.",
+          "barcelona": "Vuelo directo según temporada a Viena, Múnich o Salzburgo y tren."
         }
       }
     },
@@ -7770,11 +7332,11 @@
         "https://www.worldsdc.com/events/"
       ],
       "verified": "2026-12-01",
-      "url": "https://raymonbil.github.io/wcs-passport/festival/westie-gala-2027/",
+      "url": "https://passport.wcslevante.es/festival/westie-gala-2027/",
       "city": {
         "name": "Estocolmo",
         "region": "Suecia",
-        "intro": "Capital construida sobre 14 islas: diseño, cafés fika y un nivel de baile altísimo, porque Suecia es una potencia del WCS europeo.",
+        "intro": "Estocolmo se extiende sobre varias islas. Comprueba la conexión entre la sede y tu alojamiento para la vuelta tras las fiestas.",
         "culture": [
           "Gamla Stan (ciudad vieja) y el Palacio Real.",
           "Museo Vasa, con un galeón del siglo XVII intacto.",
@@ -7796,8 +7358,8 @@
         ],
         "train": "Stockholm Central.",
         "fromSpain": {
-          "madrid": "Vuelo directo (≈ 4 h).",
-          "barcelona": "Vuelo directo (≈ 3 h 40 min)."
+          "madrid": "Vuelo directo según temporada (≈ 4 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 3 h 40 min)."
         }
       }
     }

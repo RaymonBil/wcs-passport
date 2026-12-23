@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:flowstate-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271115
 SUMMARY:Flowstate 2027 · WCS
@@ -17,8 +17,8 @@ LOCATION:Thistle Hotel Heathrow Terminal 5\, Londres
 GEO:51.4813;-0.5016
 DESCRIPTION:Festival de West Coast Swing y Zouk junto a Heathrow\, con Jack
   & Jill WSDC y BZDC.\n\nWeb oficial: https://flowstatefest.com/\n\nFicha c
- ompleta: https://raymonbil.github.io/wcs-passport/festival/flowstate/
-URL:https://raymonbil.github.io/wcs-passport/festival/flowstate/
+ ompleta: https://passport.wcslevante.es/festival/flowstate/
+URL:https://passport.wcslevante.es/festival/flowstate/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

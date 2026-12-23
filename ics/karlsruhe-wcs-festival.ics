@@ -9,16 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:karlsruhe-wcs-festival-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
 SUMMARY:West Coast Swing Karlsruhe Festival 2027 · WCS
 LOCATION:Alemania
 GEO:49.0069;8.4037
 DESCRIPTION:Festival de West Coast Swing en Karlsruhe.\n\nFicha completa: h
- ttps://raymonbil.github.io/wcs-passport/festival/karlsruhe-wcs-festival/
-URL:https://raymonbil.github.io/wcs-passport/festival/karlsruhe-wcs-festiva
- l/
+ ttps://passport.wcslevante.es/festival/karlsruhe-wcs-festival/
+URL:https://passport.wcslevante.es/festival/karlsruhe-wcs-festival/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

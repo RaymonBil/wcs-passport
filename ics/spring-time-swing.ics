@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:spring-time-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270525
 SUMMARY:Spring Time Swing 2027 · WCS
 LOCATION:M.A.K. Studios\, Kaiser-Joseph-Straße 268\, Friburgo
 GEO:47.999;7.8421
 DESCRIPTION:WSDC Registry en Friburgo con 6 parejas de profesores.\n\nWeb o
- ficial: https://springtimeswing.com/\n\nFicha completa: https://raymonbil.
- github.io/wcs-passport/festival/spring-time-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/spring-time-swing/
+ ficial: https://springtimeswing.com/\n\nFicha completa: https://passport.w
+ cslevante.es/festival/spring-time-swing/
+URL:https://passport.wcslevante.es/festival/spring-time-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

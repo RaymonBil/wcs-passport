@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wcs-magyar-kupa-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270831
 SUMMARY:(Por confirmar) WCS Magyar Kupa 2027 · WCS
@@ -17,16 +17,10 @@ LOCATION:Hungría
 GEO:47.4979;19.0402
 DESCRIPTION:Copa húngara de West Coast Swing (competición de dos días).\
  n\n⚠ Fechas por confirmar. Fechas de 2027 sin publicar\; mostramos los m
- ismos días de la semana que en 2026.\n\nFicha completa: https://raymonbil
- .github.io/wcs-passport/festival/wcs-magyar-kupa/
-URL:https://raymonbil.github.io/wcs-passport/festival/wcs-magyar-kupa/
+ ismos días de la semana que en 2026.\n\nFicha completa: https://passport.
+ wcslevante.es/festival/wcs-magyar-kupa/
+URL:https://passport.wcslevante.es/festival/wcs-magyar-kupa/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para WCS Magyar Kupa! Prepara la maleta 🕺
- 💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

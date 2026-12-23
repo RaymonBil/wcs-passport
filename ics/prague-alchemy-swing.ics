@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:prague-alchemy-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:Prague Alchemy Swing 2027 · WCS
 LOCATION:Praga (sede en la web oficial)
 GEO:50.0755;14.4378
-DESCRIPTION:WSDC en la ciudad de las cien torres\, a mediados de febrero.\n
- \nWeb oficial: https://praguealchemyswing.cz/\n\nFicha completa: https://r
- aymonbil.github.io/wcs-passport/festival/prague-alchemy-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/prague-alchemy-swing/
+DESCRIPTION:Talleres y competición WSDC en Praga.\n\nWeb oficial: https://
+ praguealchemyswing.cz/\n\nFicha completa: https://passport.wcslevante.es/f
+ estival/prague-alchemy-swing/
+URL:https://passport.wcslevante.es/festival/prague-alchemy-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

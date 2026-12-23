@@ -9,26 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cologne-swing-weekend-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:(Por confirmar) Cologne Swing Weekend 2027 · WCS
 LOCATION:Tanzschule tanzraum Köln Zentrum\, Salierring 33
 GEO:50.9375;6.9603
 DESCRIPTION:Festival social de West Coast Swing en Colonia.\n\n⚠ Fechas p
- or confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de sema
- na que en la edición anterior.\n\nWeb oficial: https://www.tickettailor.c
- om/events/tanzschuletanzraum/2288019\n\nFicha completa: https://raymonbil.
- github.io/wcs-passport/festival/cologne-swing-weekend/
-URL:https://raymonbil.github.io/wcs-passport/festival/cologne-swing-weekend
- /
+ or confirmar. La fecha del calendario es una estimación basada en la edic
+ ión anterior.\n\nWeb oficial: https://www.tickettailor.com/events/tanzsch
+ uletanzraum/2288019\n\nFicha completa: https://passport.wcslevante.es/fest
+ ival/cologne-swing-weekend/
+URL:https://passport.wcslevante.es/festival/cologne-swing-weekend/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Cologne Swing Weekend! Prepara la malet
- a 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

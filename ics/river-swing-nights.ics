@@ -9,24 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:river-swing-nights-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271005
 SUMMARY:(Por confirmar) River Swing Nights 2027 · WCS
 LOCATION:Alemania
 GEO:51.0504;13.7373
-DESCRIPTION:WSDC Trial en Dresde.\n\n⚠ Fechas por confirmar. Fechas de 20
- 27 sin publicar\; mostramos el mismo fin de semana que en la edición ante
- rior.\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival
- /river-swing-nights/
-URL:https://raymonbil.github.io/wcs-passport/festival/river-swing-nights/
+DESCRIPTION:WSDC Trial en Dresde.\n\n⚠ Fechas por confirmar. La fecha del
+  calendario es una estimación basada en la edición anterior.\n\nFicha co
+ mpleta: https://passport.wcslevante.es/festival/river-swing-nights/
+URL:https://passport.wcslevante.es/festival/river-swing-nights/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para River Swing Nights! Prepara la maleta 
- 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

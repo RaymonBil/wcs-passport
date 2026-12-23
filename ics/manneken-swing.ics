@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:manneken-swing-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270824
 SUMMARY:Manneken Swing 2027 · WCS
 LOCATION:Bélgica
 GEO:50.8503;4.3517
 DESCRIPTION:Evento WSDC en Bruselas.\n\nWeb oficial: https://www.mannekensw
- ing.com\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festiv
- al/manneken-swing/
-URL:https://raymonbil.github.io/wcs-passport/festival/manneken-swing/
+ ing.com\n\nFicha completa: https://passport.wcslevante.es/festival/manneke
+ n-swing/
+URL:https://passport.wcslevante.es/festival/manneken-swing/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

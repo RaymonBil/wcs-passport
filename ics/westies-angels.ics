@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westies-angels-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271115
 SUMMARY:Westie's Angels 2027 · WCS
@@ -17,9 +17,9 @@ LOCATION:Hotel Logis Est\, Saint-Maurice-de-Beynost (Lyon)
 GEO:45.8253;5.0006
 DESCRIPTION:Fin de semana WSDC centrado en el estilo individual (solo styli
  ng)\, con intensivo de musicalidad.\n\nWeb oficial: https://www.frenchywes
- ty.com/westiesangels\n\nFicha completa: https://raymonbil.github.io/wcs-pa
- ssport/festival/westies-angels/
-URL:https://raymonbil.github.io/wcs-passport/festival/westies-angels/
+ ty.com/westiesangels\n\nFicha completa: https://passport.wcslevante.es/fes
+ tival/westies-angels/
+URL:https://passport.wcslevante.es/festival/westies-angels/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

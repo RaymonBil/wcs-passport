@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:norway-westie-fest-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270309
 SUMMARY:Norway Westie Fest 2027 · WCS
 LOCATION:Quality Airport Hotel Værnes\, Stjørdal
 GEO:63.4573;10.924
 DESCRIPTION:Evento WSDC junto al aeropuerto de Trondheim.\n\nWeb oficial: h
- ttps://www.norwaywestiefest.com/\n\nFicha completa: https://raymonbil.gith
- ub.io/wcs-passport/festival/norway-westie-fest/
-URL:https://raymonbil.github.io/wcs-passport/festival/norway-westie-fest/
+ ttps://www.norwaywestiefest.com/\n\nFicha completa: https://passport.wcsle
+ vante.es/festival/norway-westie-fest/
+URL:https://passport.wcslevante.es/festival/norway-westie-fest/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

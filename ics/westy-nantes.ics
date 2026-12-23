@@ -9,17 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westy-nantes-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Westy Nantes 2027 · WCS
 LOCATION:Sure Hotel by Best Western Nantes Beaujoire\, 27 Rue du Chemin Rou
  ge
 GEO:47.2558;-1.5209
-DESCRIPTION:Evento regional asequible en Nantes\, con la técnica de la esc
- uela francesa.\n\nWeb oficial: https://www.westynantes.com/\n\nFicha compl
- eta: https://raymonbil.github.io/wcs-passport/festival/westy-nantes/
-URL:https://raymonbil.github.io/wcs-passport/festival/westy-nantes/
+DESCRIPTION:Encuentro de West Coast Swing en Nantes del 16 al 18 de abril d
+ e 2027.\n\nWeb oficial: https://www.westynantes.com/\n\nFicha completa: ht
+ tps://passport.wcslevante.es/festival/westy-nantes/
+URL:https://passport.wcslevante.es/festival/westy-nantes/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

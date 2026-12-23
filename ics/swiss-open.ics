@@ -9,25 +9,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:swiss-open-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271220
 SUMMARY:(Por confirmar) Swiss Open WCS 2027 · WCS
 LOCATION:Hilton Geneva Hotel & Conference Centre
 GEO:46.2044;6.1432
 DESCRIPTION:WSDC Trial en el Hilton del aeropuerto de Ginebra.\n\n⚠ Fecha
- s por confirmar. Fechas de 2027 sin publicar\; mostramos el mismo fin de s
- emana que en la edición anterior.\n\nWeb oficial: http://www.swissopenwcs
- .ch\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/s
- wiss-open/
-URL:https://raymonbil.github.io/wcs-passport/festival/swiss-open/
+ s por confirmar. La fecha del calendario es una estimación basada en la e
+ dición anterior.\n\nWeb oficial: http://www.swissopenwcs.ch\n\nFicha comp
+ leta: https://passport.wcslevante.es/festival/swiss-open/
+URL:https://passport.wcslevante.es/festival/swiss-open/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Swiss Open WCS! Prepara la maleta 🕺
- 💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

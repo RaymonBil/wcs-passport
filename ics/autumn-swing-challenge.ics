@@ -9,26 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:autumn-swing-challenge-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271112
 DTEND;VALUE=DATE:20271115
 SUMMARY:(Por confirmar) Autumn Swing Challenge 2027 · WCS
 LOCATION:Verdi Budapest Aquincum
 GEO:47.5486;19.0466
-DESCRIPTION:El WSDC otoñal de Budapest\, con división Rising Star y un ca
- rtel de profesores de lujo.\n\n⚠ Fechas por confirmar. Fechas de 2027 si
- n publicar\; mostramos el mismo fin de semana que en 2026.\n\nWeb oficial:
-  https://www.asc-budapest.com/\n\nFicha completa: https://raymonbil.github
- .io/wcs-passport/festival/autumn-swing-challenge/
-URL:https://raymonbil.github.io/wcs-passport/festival/autumn-swing-challeng
- e/
+DESCRIPTION:Encuentro de otoño en Budapest. Fechas de 2027 por confirmar.\
+ n\n⚠ Fechas por confirmar. La fecha del calendario es una estimación ba
+ sada en la edición anterior.\n\nWeb oficial: https://www.asc-budapest.com
+ /\n\nFicha completa: https://passport.wcslevante.es/festival/autumn-swing-
+ challenge/
+URL:https://passport.wcslevante.es/festival/autumn-swing-challenge/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:¡Quedan 2 semanas para Autumn Swing Challenge! Prepara la male
- ta 🕺💃
-TRIGGER:-P14D
-END:VALARM
 END:VEVENT
 END:VCALENDAR

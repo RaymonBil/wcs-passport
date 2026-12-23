@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:norwegian-open-wcs-2027@wcs-passport
-DTSTAMP:20261220T140803Z
+DTSTAMP:20261223T181638Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:Norwegian Open WCS 2027 · WCS
@@ -17,9 +17,9 @@ LOCATION:Scandic Hamar\, Vangsveien 121 (sede 2025–2026)
 GEO:60.7945;11.0997
 DESCRIPTION:WSDC noruego a orillas del lago Mjøsa\, con Jack & Jill de New
  comer a All-Star y Sophisticated.\n\nWeb oficial: https://norwegianopen.no
- /\n\nFicha completa: https://raymonbil.github.io/wcs-passport/festival/nor
- wegian-open-wcs/
-URL:https://raymonbil.github.io/wcs-passport/festival/norwegian-open-wcs/
+ /\n\nFicha completa: https://passport.wcslevante.es/festival/norwegian-ope
+ n-wcs/
+URL:https://passport.wcslevante.es/festival/norwegian-open-wcs/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
