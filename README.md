@@ -7,7 +7,7 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 
 ## Qué incluye
 
-- **100 ediciones no canceladas en 20 países para la temporada 2027**: fechas confirmadas o estimadas a partir de la edición anterior, sede, organización, profesorado (confirmado o pendiente), tipo WSDC, precios cuando constan, distancia aproximada desde Madrid o Barcelona y fuentes.
+- **101 ediciones no canceladas en 20 países para la temporada 2027**: fechas confirmadas o estimadas a partir de la edición anterior, sede, organización, profesorado (confirmado o pendiente), tipo WSDC, precios cuando constan, distancia aproximada desde Madrid o Barcelona y fuentes.
 - **Explorar:** buscador tolerante a erratas, filtros (país, mes, tipo, confirmados…), orden por fecha/distancia/precio y vista en **cuadrícula, lista o mapa**.
 - **Agenda** mes a mes y **calendario suscribible** (`calendario.ics`) que se actualiza cuando la aplicación lo sincroniza. Botón «Al calendario» en las ediciones no canceladas (Google Calendar o `.ics`).
 - **Mi Pasaporte:** favoritos, sellos de festivales asistidos (con estadísticas), checklist de maleta y presupuesto de temporada. Se guarda en el dispositivo.

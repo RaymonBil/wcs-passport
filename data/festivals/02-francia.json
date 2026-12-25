@@ -541,15 +541,16 @@
     "priceYear": "—",
     "website": "https://www.globalgrandprixwcs.com/",
     "summary": {
-      "es": "Competición en la zona de París-Charles de Gaulle. Fechas de 2027 por confirmar.",
-      "en": "Competition near Paris Charles de Gaulle Airport. Dates for 2027 are unconfirmed."
+      "es": "El Global Grand Prix (GGP) se celebró en Toulouse en 2025 y en París en 2026. La sede y las fechas de 2027 están pendientes de confirmación.",
+      "en": "The Global Grand Prix (GGP) took place in Toulouse in 2025 and Paris in 2026. The 2027 venue and dates are still unconfirmed."
     },
-    "access": "Junto a la terminal 3 de CDG (a pie o en el tren CDGVAL).",
+    "access": "La sede de 2026 estaba junto a la terminal 3 de París-CDG, accesible a pie o en el tren CDGVAL.",
     "sources": [
       "https://www.globalgrandprixwcs.com/",
+      "https://www.yourdancebuddy.com/events/global-grand-prix-west-coast-swing-championships-2025",
       "https://www.yourdancebuddy.com/events/global-grand-prix-west-coast-swing-championships-2026"
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-25",
     "prevEdition": "18–20 sep 2026",
     "organizer": "Igor Pitangui (dirección) y Antoine Piedfert (codirección)",
     "teachers": [

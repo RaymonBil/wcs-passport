@@ -501,6 +501,75 @@
     "verified": "2026-12-01"
   },
   {
+    "slug": "switchxperience-berlin",
+    "name": "SwitchXperience Berlin",
+    "edition": "2027",
+    "region": "europa",
+    "country": "Alemania",
+    "countryCode": "DE",
+    "cityId": "berlin",
+    "venue": "Tanzschule Dieter Keller, Rheinstraße 44, 12161 Berlin",
+    "coords": [
+      52.466336,
+      13.330139
+    ],
+    "start": "2027-05-14",
+    "end": "2027-05-17",
+    "dateStatus": "confirmed",
+    "wsdc": "none",
+    "tags": [
+      "switch",
+      "steal",
+      "cambio de rol",
+      "rol secundario"
+    ],
+    "prices": [
+      {
+        "label": "Late Rabbit Full Pass",
+        "value": "180 €"
+      },
+      {
+        "label": "Dormouse Party Pass",
+        "value": "120 €"
+      },
+      {
+        "label": "Intensivo de 3 horas",
+        "value": "40 €"
+      }
+    ],
+    "priceYear": "2027",
+    "priceRefEUR": 180,
+    "priceNote": "El Party Pass incluye fiestas y competiciones. Para los talleres, comprueba que el formulario permite elegir el Full Pass antes de reservar el viaje. El plazo para solicitarlo termina el 30 de abril de 2027.",
+    "website": "https://www.switchxperience.com/berlin",
+    "summary": {
+      "es": "En los talleres de Switch & Steal aprenderás a cambiar de rol en mitad de un baile y a entrar en una pareja que ya está bailando. Puedes inscribirte sin pareja.",
+      "en": "Switch & Steal workshops teach you to swap lead and follow mid-dance and join a couple already dancing. You can register solo."
+    },
+    "description": "Para los talleres debes conocer el Left Side Pass, Underarm Turn, Sugar Push, Sugar Tuck, Walking Tuck y Whip en tu rol habitual. Durante las sesiones de 30 minutos de Switch & Steal Madness, quienes entran en la pista aceptan los cambios de rol y de pareja.",
+    "levanteTip": "Si buscas alojamiento en casa de alguien de la comunidad local, indícalo en la inscripción. La organización facilita el contacto con bailarines de Berlín.",
+    "access": "Metro U9 hasta Walther-Schreiber-Platz o S-Bahn S1 hasta Feuerbachstraße. Desde el aeropuerto BER necesitas un billete ABC.",
+    "teachers": [
+      "Samantha",
+      "Christina & Tobias",
+      "Hélène & Raphaël",
+      "Franz & Alicia",
+      "Clem & Evi"
+    ],
+    "teachersStatus": "unconfirmed",
+    "teachersNote": "La página del equipo de Berlín no especifica el año. El horario publicado corresponde a 2026.",
+    "sources": [
+      "https://www.switchxperience.com/berlin",
+      "https://www.switchxperience.com/concept",
+      "https://www.switchxperience.com/venue",
+      "https://www.switchxperience.com/accommodation",
+      "https://www.switchxperience.com/passes",
+      "https://www.switchxperience.com/tc",
+      "https://www.switchxperience.com/staff",
+      "https://www.switchxperience.com/schedule"
+    ],
+    "verified": "2026-12-25"
+  },
+  {
     "slug": "spring-time-swing",
     "name": "Spring Time Swing",
     "edition": "2027",

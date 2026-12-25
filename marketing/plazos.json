@@ -10,5 +10,11 @@
     "fecha": "2027-06-01",
     "fuente": "https://lisbonwestiefest.com/",
     "detalle": "Límite para inscribirse con código de grupo. Comprobar condiciones y disponibilidad. Descuento de 10 € en Full Pass, excluido el early bird."
+  },
+  {
+    "slug": "switchxperience-berlin",
+    "fecha": "2027-04-30",
+    "fuente": "https://www.switchxperience.com/tc",
+    "detalle": "Límite para inscripciones con Full Pass y traspasos. Comprobar qué pases admite el formulario antes de anunciar disponibilidad."
   }
 ]
