@@ -9,17 +9,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:global-grand-prix-2027@wcs-passport
-DTSTAMP:20261223T182146Z
+DTSTAMP:20261225T172058Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:(Por confirmar) Global Grand Prix WCS Championships 2027 · WCS
 LOCATION:Hilton Paris Charles de Gaulle Airport
 GEO:49.0003;2.5708
-DESCRIPTION:Competición en la zona de París-Charles de Gaulle. Fechas de 
- 2027 por confirmar.\n\n⚠ Fechas por confirmar. La fecha del calendario e
- s una estimación basada en la edición anterior.\n\nWeb oficial: https://
- www.globalgrandprixwcs.com/\n\nFicha completa: https://passport.wcslevante
- .es/festival/global-grand-prix/
+DESCRIPTION:El Global Grand Prix (GGP) se celebró en Toulouse en 2025 y en
+  París en 2026. La sede y las fechas de 2027 están pendientes de confirm
+ ación.\n\n⚠ Fechas por confirmar. La fecha del calendario es una estima
+ ción basada en la edición anterior.\n\nWeb oficial: https://www.globalgr
+ andprixwcs.com/\n\nFicha completa: https://passport.wcslevante.es/festival
+ /global-grand-prix/
 URL:https://passport.wcslevante.es/festival/global-grand-prix/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

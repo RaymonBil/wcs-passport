@@ -1,7 +1,7 @@
 {
   "name": "West Coast Swing Passport 2027",
   "source": "https://passport.wcslevante.es",
-  "generated": "2026-12-23T18:21:46.562Z",
+  "generated": "2026-12-25T17:20:58.585Z",
   "festivals": [
     {
       "slug": "new-years-swing-fling",
@@ -2972,6 +2972,106 @@
       }
     },
     {
+      "slug": "switchxperience-berlin",
+      "name": "SwitchXperience Berlin",
+      "edition": "2027",
+      "region": "europa",
+      "country": "Alemania",
+      "countryCode": "DE",
+      "cityId": "berlin",
+      "venue": "Tanzschule Dieter Keller, Rheinstraße 44, 12161 Berlin",
+      "coords": [
+        52.466336,
+        13.330139
+      ],
+      "start": "2027-05-14",
+      "end": "2027-05-17",
+      "dateStatus": "confirmed",
+      "wsdc": "none",
+      "tags": [
+        "switch",
+        "steal",
+        "cambio de rol",
+        "rol secundario"
+      ],
+      "prices": [
+        {
+          "label": "Late Rabbit Full Pass",
+          "value": "180 €"
+        },
+        {
+          "label": "Dormouse Party Pass",
+          "value": "120 €"
+        },
+        {
+          "label": "Intensivo de 3 horas",
+          "value": "40 €"
+        }
+      ],
+      "priceYear": "2027",
+      "priceRefEUR": 180,
+      "priceNote": "El Party Pass incluye fiestas y competiciones. Para los talleres, comprueba que el formulario permite elegir el Full Pass antes de reservar el viaje. El plazo para solicitarlo termina el 30 de abril de 2027.",
+      "website": "https://www.switchxperience.com/berlin",
+      "summary": {
+        "es": "En los talleres de Switch & Steal aprenderás a cambiar de rol en mitad de un baile y a entrar en una pareja que ya está bailando. Puedes inscribirte sin pareja.",
+        "en": "Switch & Steal workshops teach you to swap lead and follow mid-dance and join a couple already dancing. You can register solo."
+      },
+      "description": "Para los talleres debes conocer el Left Side Pass, Underarm Turn, Sugar Push, Sugar Tuck, Walking Tuck y Whip en tu rol habitual. Durante las sesiones de 30 minutos de Switch & Steal Madness, quienes entran en la pista aceptan los cambios de rol y de pareja.",
+      "levanteTip": "Si buscas alojamiento en casa de alguien de la comunidad local, indícalo en la inscripción. La organización facilita el contacto con bailarines de Berlín.",
+      "access": "Metro U9 hasta Walther-Schreiber-Platz o S-Bahn S1 hasta Feuerbachstraße. Desde el aeropuerto BER necesitas un billete ABC.",
+      "teachers": [
+        "Samantha",
+        "Christina & Tobias",
+        "Hélène & Raphaël",
+        "Franz & Alicia",
+        "Clem & Evi"
+      ],
+      "teachersStatus": "unconfirmed",
+      "teachersNote": "La página del equipo de Berlín no especifica el año. El horario publicado corresponde a 2026.",
+      "sources": [
+        "https://www.switchxperience.com/berlin",
+        "https://www.switchxperience.com/concept",
+        "https://www.switchxperience.com/venue",
+        "https://www.switchxperience.com/accommodation",
+        "https://www.switchxperience.com/passes",
+        "https://www.switchxperience.com/tc",
+        "https://www.switchxperience.com/staff",
+        "https://www.switchxperience.com/schedule"
+      ],
+      "verified": "2026-12-25",
+      "url": "https://passport.wcslevante.es/festival/switchxperience-berlin/",
+      "city": {
+        "name": "Berlín",
+        "region": "Alemania",
+        "intro": "En Berlín puedes visitar espacios de arte urbano y, en diciembre, mercados navideños.",
+        "culture": [
+          "Puerta de Brandeburgo, el Reichstag y el Memorial del Holocausto.",
+          "East Side Gallery (Muro de Berlín).",
+          "Isla de los Museos.",
+          "Mercadillos de Navidad: Gendarmenmarkt y Charlottenburg."
+        ],
+        "food": [
+          "Currywurst.",
+          "Döner kebab berlinés.",
+          "Glühwein (vino caliente) en los mercadillos.",
+          "Berliner (bollo relleno)."
+        ],
+        "climate": "Diciembre: −2 a 5 °C. Abrigo serio.",
+        "airports": [
+          {
+            "code": "BER",
+            "name": "Berlín-Brandeburgo",
+            "distance": "≈ 40 min al centro"
+          }
+        ],
+        "train": "Berlin Hbf, con conexiones a toda Europa central.",
+        "fromSpain": {
+          "madrid": "Vuelo directo según temporada (≈ 3 h).",
+          "barcelona": "Vuelo directo según temporada (≈ 2 h 40 min)."
+        }
+      }
+    },
+    {
       "slug": "spring-time-swing",
       "name": "Spring Time Swing",
       "edition": "2027",
@@ -5040,15 +5140,16 @@
       "priceYear": "—",
       "website": "https://www.globalgrandprixwcs.com/",
       "summary": {
-        "es": "Competición en la zona de París-Charles de Gaulle. Fechas de 2027 por confirmar.",
-        "en": "Competition near Paris Charles de Gaulle Airport. Dates for 2027 are unconfirmed."
+        "es": "El Global Grand Prix (GGP) se celebró en Toulouse en 2025 y en París en 2026. La sede y las fechas de 2027 están pendientes de confirmación.",
+        "en": "The Global Grand Prix (GGP) took place in Toulouse in 2025 and Paris in 2026. The 2027 venue and dates are still unconfirmed."
       },
-      "access": "Junto a la terminal 3 de CDG (a pie o en el tren CDGVAL).",
+      "access": "La sede de 2026 estaba junto a la terminal 3 de París-CDG, accesible a pie o en el tren CDGVAL.",
       "sources": [
         "https://www.globalgrandprixwcs.com/",
+        "https://www.yourdancebuddy.com/events/global-grand-prix-west-coast-swing-championships-2025",
         "https://www.yourdancebuddy.com/events/global-grand-prix-west-coast-swing-championships-2026"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-25",
       "prevEdition": "18–20 sep 2026",
       "organizer": "Igor Pitangui (dirección) y Antoine Piedfert (codirección)",
       "teachers": [

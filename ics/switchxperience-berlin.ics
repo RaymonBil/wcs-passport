@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WCS Levante//WCS Passport//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SwitchXperience Berlin 2027
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:switchxperience-berlin-2027@wcs-passport
+DTSTAMP:20261225T172058Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270518
+SUMMARY:SwitchXperience Berlin 2027 · WCS
+LOCATION:Tanzschule Dieter Keller\, Rheinstraße 44\, 12161 Berlin
+GEO:52.466336;13.330139
+DESCRIPTION:En los talleres de Switch & Steal aprenderás a cambiar de rol 
+ en mitad de un baile y a entrar en una pareja que ya está bailando. Puede
+ s inscribirte sin pareja.\n\nWeb oficial: https://www.switchxperience.com/
+ berlin\n\nFicha completa: https://passport.wcslevante.es/festival/switchxp
+ erience-berlin/
+URL:https://passport.wcslevante.es/festival/switchxperience-berlin/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:¡Quedan 2 semanas para SwitchXperience Berlin! Prepara la male
+ ta 🕺💃
+TRIGGER:-P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
