@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:westie-pink-city-2027@wcs-passport
-DTSTAMP:20261225T172058Z
+DTSTAMP:20261226T170933Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271115
 SUMMARY:Westie Pink City 2027 · WCS
-LOCATION:NH Toulouse Airport ****\, Blagnac
+LOCATION:Avenue Charles Lindbergh\, Blagnac (WSDC)
 GEO:43.6455;1.3745
 DESCRIPTION:West Coast Swing en Toulouse. Las fechas proceden del calendari
  o del WSDC.\n\nWeb oficial: https://www.westiepinkcity.fr/\n\nFicha comple

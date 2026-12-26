@@ -1,7 +1,7 @@
 {
   "name": "West Coast Swing Passport 2027",
   "source": "https://passport.wcslevante.es",
-  "generated": "2026-12-25T17:20:58.585Z",
+  "generated": "2026-12-26T17:09:33.840Z",
   "festivals": [
     {
       "slug": "new-years-swing-fling",
@@ -3898,6 +3898,60 @@
       }
     },
     {
+      "slug": "westie-on-the-promenade",
+      "name": "Westie on the Promenade",
+      "edition": "2027",
+      "region": "europa",
+      "country": "Francia",
+      "countryCode": "FR",
+      "dateStatus": "confirmed",
+      "wsdc": "none",
+      "priceYear": "2027",
+      "verified": "2026-12-26",
+      "cityId": "mandelieu-la-napoule",
+      "venue": "Centre Expo Congrès, 806 avenue de Cannes",
+      "coords": [
+        43.546,
+        6.938
+      ],
+      "start": "2027-07-03",
+      "end": "2027-07-09",
+      "organizer": "LEGASWING",
+      "tags": [
+        "WOTP",
+        "baile social",
+        "Costa Azul"
+      ],
+      "prices": [
+        {
+          "label": "Precios",
+          "value": "Desconocido (consulta la web oficial)"
+        }
+      ],
+      "website": "https://westieonthepromenade.com/",
+      "summary": {
+        "es": "Siete noches de baile social en la Costa Azul, sin competiciones.",
+        "en": "Seven nights of social dancing on the French Riviera, with no competitions."
+      },
+      "description": "La 15.ª edición combina clases por niveles y prácticas dirigidas. La organización anuncia siete fiestas hasta las cinco de la mañana.",
+      "sources": [
+        "https://westieonthepromenade.com/"
+      ],
+      "url": "https://passport.wcslevante.es/festival/westie-on-the-promenade/",
+      "city": {
+        "name": "Mandelieu-La Napoule",
+        "region": "Alpes Marítimos, Costa Azul",
+        "intro": "La sede está en Mandelieu-La Napoule, al oeste de Cannes. Para buscar alojamiento usa la dirección del Centre Expo Congrès.",
+        "airports": [
+          {
+            "code": "NCE",
+            "name": "Niza Costa Azul"
+          }
+        ],
+        "train": "Consulta los servicios TER a Mandelieu-la-Napoule y el traslado desde la estación hasta el recinto."
+      }
+    },
+    {
       "slug": "mediterranean-open",
       "name": "Mediterranean Open WCS",
       "edition": "2027",
@@ -4118,6 +4172,66 @@
       }
     },
     {
+      "slug": "westie-camp",
+      "name": "Westie Camp",
+      "edition": "2027",
+      "region": "europa",
+      "country": "Francia",
+      "countryCode": "FR",
+      "dateStatus": "confirmed",
+      "wsdc": "none",
+      "priceYear": "2027",
+      "verified": "2026-12-26",
+      "cityId": "autrans-meaudre",
+      "venue": "Village vacances L’Escandille, Autrans",
+      "coords": [
+        45.185,
+        5.542
+      ],
+      "start": "2027-07-17",
+      "end": "2027-07-24",
+      "organizer": "Frenchy Westy",
+      "tags": [
+        "Wild Swing",
+        "Vercors",
+        "alojamiento incluido"
+      ],
+      "prices": [
+        {
+          "label": "Por persona en habitación o apartamento de 4–5 plazas",
+          "value": "849 €"
+        },
+        {
+          "label": "Por persona en habitación doble",
+          "value": "939 €"
+        }
+      ],
+      "priceNote": "Incluye alojamiento, comidas y club infantil durante las clases.",
+      "website": "https://frenchywesty.com/westie-camp",
+      "summary": {
+        "es": "Una semana de clases, talleres y baile cada noche en el macizo del Vercors.",
+        "en": "A week of classes, workshops and nightly dancing in the Vercors mountains."
+      },
+      "description": "La 9.ª edición, Wild Swing, comienza el sábado 17 a las 16 h y termina el sábado 24 después de comer. El horario de ejemplo y el profesorado publicados corresponden a 2026.",
+      "dateNote": "Coincide con Sea Sun & Swing el 23 y 24 de julio.",
+      "sources": [
+        "https://frenchywesty.com/westie-camp"
+      ],
+      "url": "https://passport.wcslevante.es/festival/westie-camp/",
+      "city": {
+        "name": "Autrans-Méaudre en Vercors",
+        "region": "Isère, Auvernia-Ródano-Alpes",
+        "intro": "L’Escandille se encuentra a 1.050 m de altitud en el parque natural regional del Vercors. El campamento recomienda llevar ropa de abrigo para las noches y bañador para la piscina.",
+        "airports": [
+          {
+            "code": "LYS",
+            "name": "Lyon-Saint Exupéry"
+          }
+        ],
+        "train": "Desde Grenoble, planifica el trayecto por carretera hasta Autrans antes de reservar el tren."
+      }
+    },
+    {
       "slug": "rock-the-barn",
       "name": "Rock the Barn",
       "edition": "2027",
@@ -4241,7 +4355,11 @@
       "end": "2027-07-26",
       "dateStatus": "confirmed",
       "wsdc": "registry",
-      "tags": [],
+      "tags": [
+        "Mediterráneo",
+        "competición",
+        "baile social"
+      ],
       "prices": [
         {
           "label": "Precios",
@@ -4250,7 +4368,7 @@
       ],
       "priceYear": "2027",
       "venue": "Palais des Congrès Cap d'Agde Méditerranée",
-      "dateNote": "Fechas según la WSDC (que lo sitúa en Montpellier); la web oficial indica la sede de Cap d'Agde.",
+      "dateNote": "El cartel oficial y el calendario de la WSDC coinciden en las fechas y en la nueva sede de Cap d’Agde. Coincide con Westie Camp el 23 y 24 de julio.",
       "teachers": [
         "Bret & Joëlle",
         "Arnaud & Marina",
@@ -4268,9 +4386,12 @@
       },
       "sources": [
         "https://seasunswing.fr/",
-        "https://www.worldsdc.com/events/"
+        "https://www.worldsdc.com/events/",
+        "https://seasunswing.fr/lieu/",
+        "https://seasunswing.fr/wp-content/uploads/2026/10/SSS27_BigSlide1-1920x1080.png"
       ],
-      "verified": "2026-12-01",
+      "verified": "2026-12-26",
+      "description": "La edición de 2027 pasa de siete a cuatro días. El Palais des Congrès acoge talleres, competiciones, prácticas y cuatro fiestas.",
       "url": "https://passport.wcslevante.es/festival/sea-sun-swing/",
       "city": {
         "name": "Cap d'Agde",
@@ -6385,7 +6506,7 @@
       "country": "Francia",
       "countryCode": "FR",
       "cityId": "toulouse",
-      "venue": "NH Toulouse Airport ****, Blagnac",
+      "venue": "Avenue Charles Lindbergh, Blagnac (WSDC)",
       "coords": [
         43.6455,
         1.3745
@@ -6395,7 +6516,6 @@
       "dateStatus": "confirmed",
       "wsdc": "registry",
       "tags": [
-        "hotel",
         "aeropuerto",
         "sur de Francia"
       ],
@@ -6405,21 +6525,22 @@
           "value": "Desconocido: consulta la web oficial"
         }
       ],
-      "priceYear": "2026",
+      "priceYear": "2027",
       "website": "https://www.westiepinkcity.fr/",
       "summary": {
         "es": "West Coast Swing en Toulouse. Las fechas proceden del calendario del WSDC.",
         "en": "West Coast Swing in Toulouse. Dates from the WSDC calendar."
       },
       "description": "En 2026 el programa incluía talleres por niveles, competiciones de Jack & Jill y Strictly y baile social. Comprueba el programa de 2027 antes de elegir el pase.",
-      "access": "Shuttle o taxi desde el aeropuerto de Toulouse-Blagnac (≈ 5–10 min). Tranvía T2 al centro.",
+      "access": "En 2026 se celebró en el NH Toulouse Airport. La WSDC indica la avenida para 2027, sin especificar el hotel.",
       "sources": [
         "https://www.westiepinkcity.fr/",
         "https://www.westiepinkcity.fr/planning-schedule",
-        "https://www.worldsdc.com/events/"
+        "https://www.worldsdc.com/events/",
+        "https://www.westiepinkcity.fr/lieu-venue"
       ],
-      "verified": "2026-12-01",
-      "dateNote": "Fechas de 2027 según el calendario oficial de la WSDC; la web del evento aún muestra la edición 2026 (6–8 nov).",
+      "verified": "2026-12-26",
+      "dateNote": "La WSDC confirma del 11 al 14 de noviembre de 2027. La web del festival aún muestra el 6–8 de noviembre de 2026. Confirma el hotel con la organización antes de reservar.",
       "url": "https://passport.wcslevante.es/festival/westie-pink-city/",
       "city": {
         "name": "Toulouse",
