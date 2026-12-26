@@ -1567,5 +1567,29 @@
       "madrid": "Alta velocidad a Alicante (≈ 2 h 15 min) y coche o TRAM hasta Calpe.",
       "barcelona": "Vuelo directo según temporada a Alicante (≈ 1 h 10 min) o tren a Alicante, y coche hasta Calpe."
     }
+  },
+  "mandelieu-la-napoule": {
+    "name": "Mandelieu-La Napoule",
+    "region": "Alpes Marítimos, Costa Azul",
+    "intro": "La sede está en Mandelieu-La Napoule, al oeste de Cannes. Para buscar alojamiento usa la dirección del Centre Expo Congrès.",
+    "airports": [
+      {
+        "code": "NCE",
+        "name": "Niza Costa Azul"
+      }
+    ],
+    "train": "Consulta los servicios TER a Mandelieu-la-Napoule y el traslado desde la estación hasta el recinto."
+  },
+  "autrans-meaudre": {
+    "name": "Autrans-Méaudre en Vercors",
+    "region": "Isère, Auvernia-Ródano-Alpes",
+    "intro": "L’Escandille se encuentra a 1.050 m de altitud en el parque natural regional del Vercors. El campamento recomienda llevar ropa de abrigo para las noches y bañador para la piscina.",
+    "airports": [
+      {
+        "code": "LYS",
+        "name": "Lyon-Saint Exupéry"
+      }
+    ],
+    "train": "Desde Grenoble, planifica el trayecto por carretera hasta Autrans antes de reservar el tren."
   }
 }
