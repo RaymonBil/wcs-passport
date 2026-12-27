@@ -85,7 +85,8 @@ export function Explorer() {
   // Permite enlazar búsquedas desde Inicio: /explorar/?q=paris o ?filtro=espana
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    if (p.get("vista") === "map") setView("map");
+    const requested = p.get("vista");
+    if (requested === "map" || requested === "grid" || requested === "list") setView(requested);
     if (p.get("q")) setQ(p.get("q")!);
     const f = p.get("filtro") as Quick | null;
     if (f && QUICKS.includes(f)) setQuick(f);

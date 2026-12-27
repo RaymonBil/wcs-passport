@@ -8,7 +8,7 @@ West Coast Swing Passport 2027: app web estática (PWA) con los festivales de We
 
 ## Stack
 
-Next.js 15 (App Router, `output: "export"`), React 19, TypeScript 5, Tailwind CSS 3, shadcn/ui, Framer Motion, lucide-react, zustand (estado guardado en localStorage), Fuse.js (buscador), Leaflet/react-leaflet (mapa OpenStreetMap), react-qr-code. Sin backend.
+Next.js 15 (App Router, `output: "export"`), React 19, TypeScript 5, Tailwind CSS 3, shadcn/ui, Framer Motion, lucide-react, zustand (estado guardado en localStorage), Fuse.js (buscador), Leaflet/react-leaflet (mapa local de Natural Earth), react-qr-code. Sin backend.
 
 ## Comandos
 

@@ -80,8 +80,9 @@ export function Join() {
     const day = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Madrid"}).format(new Date());
     setChristmas(day >= "2026-12-19" && day <= "2027-01-06");
     const update = () => {
-      const rect = signup.current!.getBoundingClientRect();
-      setSticky(heroLink.current!.getBoundingClientRect().bottom < 0 && (rect.top > window.innerHeight || rect.bottom < 0));
+      if (!signup.current || !heroLink.current) return;
+      const rect = signup.current.getBoundingClientRect();
+      setSticky(heroLink.current.getBoundingClientRect().bottom < 0 && (rect.top > window.innerHeight || rect.bottom < 0));
     };
     const observer = new IntersectionObserver(update);
     observer.observe(heroLink.current!);
@@ -112,6 +113,7 @@ export function Join() {
           <p className={s.intro}>{L("El West Coast Swing europeo en tu bolsillo.", "Europe’s West Coast Swing scene in your pocket.")}</p>
           <p className={s.stats}>{count} {L("festivales","festivals")} <i/> {countries} {L("países","countries")} <i/> {L("Una sola app","One app")}</p>
           <a ref={heroLink} className={s.primary} href={target}>{cta}<ArrowRight size={21}/></a>
+          {!active && <a className="mt-4 block text-sm font-bold underline" href={withBase("/acceso/")}>{L("Ya tengo mi correo de acceso", "I already have my access email")}</a>}
           <a href="#descubre" className={s.more}><ArrowDown size={17}/>{L("Descubre todo lo que incluye","See what’s inside")}</a>
         </div>
       </div>

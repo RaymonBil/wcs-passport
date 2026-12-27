@@ -13,16 +13,16 @@ export function TopBar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/5 bg-slate-950/80 pt-[env(safe-area-inset-top)] backdrop-blur-xl">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4">
+      <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-2 min-[365px]:gap-2 min-[365px]:px-4">
         <Link href="/" className="mr-auto flex items-center gap-2" aria-label="WCS Passport — inicio">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-neon-magenta to-neon-cyan text-snow">
+          <span className="hidden h-8 w-8 items-center justify-center rounded-lg min-[365px]:flex bg-gradient-to-br from-neon-magenta to-neon-cyan text-snow">
             <Stamp className="h-4 w-4" aria-hidden="true" />
           </span>
           <span className="font-display text-sm font-extrabold uppercase tracking-wider">
             Passport <span className="text-neon-gradient">2027</span>
           </span>
         </Link>
-        <InstallButton className="h-8 px-3" />
+        <InstallButton className="h-8 px-2 min-[365px]:px-3" />
         <Link
           href="/comunidad/"
           className="flex h-8 w-8 items-center justify-center rounded-full text-slate-300 hover:bg-white/10 hover:text-white"

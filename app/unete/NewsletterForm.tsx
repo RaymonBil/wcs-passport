@@ -10,28 +10,16 @@ import { provinceFromPostalCode } from "@/lib/postal";
 import { withBase } from "@/lib/base-path";
 import { usePassport } from "@/lib/store";
 
-async function post(data: Record<string, string>, expected: "solicitado" | "acceso") {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 25000);
-  try {
-    const res = await fetch(site.newsletter.endpoint, {
-      method: "POST", body: new URLSearchParams(data), signal: controller.signal,
-      credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store",
-    });
-    return res.ok && (await res.json())?.[expected] === true;
-  } catch { return false; }
-  finally { clearTimeout(timer); }
-}
+import { post } from "@/lib/newsletter";
 
 export function NewsletterForm() {
   const { L, lang } = useLang();
   const router = useRouter();
-  const activate = usePassport(s => s.activate);
   const active = usePassport(s => s.activated);
   const [foreign, setForeign] = useState(false);
   const [cp, setCp] = useState("");
   const [country, setCountry] = useState("");
-  const [state, setState] = useState<"form"|"sending"|"sent"|"error"|"opening"|"invalid">("form");
+  const [state, setState] = useState<"form"|"sending"|"sent"|"error">("form");
   const [lastEmail, setLastEmail] = useState("");
   const [email, setEmail] = useState("");
   const cooldown = Boolean(lastEmail && lastEmail === email.trim().toLowerCase());
@@ -40,22 +28,7 @@ export function NewsletterForm() {
   const place = provinceFromPostalCode(cp);
 
   useEffect(() => {
-    const token = new URLSearchParams(location.hash.slice(1)).get("acceso");
-    if (token === null || busy.current) return;
-    history.replaceState(history.state, "", location.pathname + location.search);
-    if (!/^[a-f0-9-]{36}$/i.test(token)) { setState("invalid"); return; }
-    busy.current = true;
-    setState("opening");
-    post({accion:"confirmar", token}, "acceso").then(ok => {
-      busy.current = false;
-      if (!ok) { setState("invalid"); return; }
-      activate();
-      router.replace("/");
-    });
-  }, [activate, router]);
-
-  useEffect(() => {
-    if (state === "opening" || state === "invalid" || state === "sent") {
+    if (state === "sent") {
       document.getElementById("suscribete")?.scrollIntoView({ behavior: "instant", block: "center" });
     }
   }, [state]);
@@ -88,7 +61,6 @@ export function NewsletterForm() {
 
   const field = "mt-1 block w-full min-w-0 rounded-xl border border-slate-600/60 bg-background px-3 py-3 text-base font-normal focus:outline-neon-cyan";
   const action = "flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#6200de] px-3 py-3 font-bold text-snow hover:bg-[#4800ab] disabled:opacity-60";
-  if (state === "opening") return <p role="status">{L("Abriendo tu Passport…","Opening your Passport…")}</p>;
   if (active) return <button className={action} onClick={() => router.push("/")}>{L("Abrir mi Passport","Open my Passport")} <ArrowRight size={18}/></button>;
   if (state === "sent") return <div role="status" className="space-y-4">
     <MailCheck size={36} className="text-cyan-300"/>
@@ -97,7 +69,7 @@ export function NewsletterForm() {
     <button className="underline" onClick={()=>setState("form")}>{L("Corregir el correo o volver a solicitarlo","Correct my email or request another link")}</button>
   </div>;
   return <form onSubmit={submit} className="space-y-4 text-sm">
-    {state === "invalid" && <p role="alert" className="text-rose-300">{L("No se pudo validar el enlace. Comprueba tu conexión y vuelve a abrir el correo o solicita otro enlace.","Check your connection and reopen the email, or request a new link.")}</p>}
+    <a className="block py-2 font-bold underline" href={withBase("/acceso/")}>{L("¿Ya confirmaste tu correo? Entra aquí", "Already confirmed your email? Enter here")}</a>
     <label className="block font-bold">{L("Correo electrónico","Email")}
       <input className={field} type="email" name="email" value={email} onChange={e=>setEmail(e.target.value)} required autoComplete="email" placeholder="westie@example.com" maxLength={254} pattern=".+@.+\..+" />
     </label>

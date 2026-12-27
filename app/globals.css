@@ -188,16 +188,21 @@
   }
 }
 
-/* Mapa: teselas de OpenStreetMap (invertidas en modo oscuro) y popups con la estética de la app */
+/* Mapa: geografía local de Natural Earth y popups con la estética de la app */
 .wcs-map .leaflet-container {
-  background: #ece7f3;
+  background: #dae9f4;
   font-family: var(--font-grotesk), system-ui, sans-serif;
 }
 .dark .wcs-map .leaflet-container {
   background: #1d1330;
 }
-.dark .wcs-map .leaflet-tile-pane {
-  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9) saturate(0.6);
+.wcs-map .country {
+  fill: #faf9fa;
+  stroke: #b6aec6;
+}
+.dark .wcs-map .country {
+  fill: #423953;
+  stroke: #736a83;
 }
 .wcs-map .leaflet-popup-content-wrapper,
 .wcs-map .leaflet-popup-tip {

@@ -21,7 +21,7 @@ export const useInstall = () => useContext(Ctx);
 
 /**
  * Android/Chrome: usa el diálogo nativo (beforeinstallprompt).
- * iPhone/iPad: Safari no lo permite, así que mostramos una guía de 2 pasos.
+ * iPhone/iPad: Safari no lo permite, así que mostramos una guía.
  */
 export function InstallProvider({ children }: { children: React.ReactNode }) {
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
@@ -31,7 +31,7 @@ export function InstallProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const ua = navigator.userAgent;
-    setIsIOS(/iPad|iPhone|iPod/.test(ua) || (ua.includes("Mac") && "ontouchend" in document));
+    setIsIOS(/iPad|iPhone|iPod/.test(ua) || (ua.includes("Mac") && navigator.maxTouchPoints > 1));
     setStandalone(
       window.matchMedia("(display-mode: standalone)").matches ||
         (navigator as Navigator & { standalone?: boolean }).standalone === true
@@ -87,7 +87,7 @@ function InstallSheet({ open, onClose, isIOS }: { open: boolean; onClose: () => 
             role="dialog"
             aria-modal="true"
             aria-labelledby="install-title"
-            className="glass w-full max-w-md rounded-t-3xl bg-slate-950/95 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:rounded-3xl"
+            className="glass max-h-[90svh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-950/95 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:rounded-3xl"
             initial={{ y: 80 }}
             animate={{ y: 0 }}
             exit={{ y: 80 }}
@@ -103,18 +103,20 @@ function InstallSheet({ open, onClose, isIOS }: { open: boolean; onClose: () => 
             </div>
             {isIOS ? (
               <ol className="space-y-4 text-sm text-slate-300">
+                <li>{L("1. Abre Passport en Safari. Si estás en WhatsApp o en el correo, copia el enlace personal del email y pégalo en Safari.", "1. Open Passport in Safari. From WhatsApp or an email app, copy the personal link in your email and paste it into Safari.")}</li>
                 <li className="flex items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10">
                     <Share className="h-5 w-5 text-neon-cyan" />
                   </span>
-                  {L("1. En Safari, toca el botón Compartir (abajo o arriba).", "1. In Safari, tap the Share button.")}
+                  {L("2. Toca Compartir. Si no lo ves, abre el menú (…).", "2. Tap Share. If hidden, open the (…) menu.")}
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10">
                     <PlusSquare className="h-5 w-5 text-neon-magenta" />
                   </span>
-                  {L("2. Elige «Añadir a pantalla de inicio» y confirma.", "2. Choose 'Add to Home Screen' and confirm.")}
+                  {L("3. Elige «Añadir a pantalla de inicio». Si falta, busca «Editar acciones».", "3. Choose 'Add to Home Screen'. If missing, look under 'Edit Actions'.")}
                 </li>
+                <li>{L("4. Si aparece «Abrir como app web», actívalo y pulsa «Añadir».", "4. Enable 'Open as Web App' if shown, then tap 'Add'.")}</li>
               </ol>
             ) : (
               <p className="text-sm text-slate-300">
@@ -126,8 +128,8 @@ function InstallSheet({ open, onClose, isIOS }: { open: boolean; onClose: () => 
             )}
             <p className="mt-5 text-xs text-slate-500">
               {L(
-                "Las fichas guardadas se pueden consultar sin conexión. El mapa y los enlaces externos requieren internet.",
-                "Cached listings are available offline. The map and external links need internet."
+                "Las fichas guardadas se pueden consultar sin conexión. Abre el mapa por primera vez con conexión. Los enlaces externos necesitan internet.",
+                "Cached listings are available offline. Go online to load the map for the first time and to open external links."
               )}
             </p>
             <Button className="mt-5 w-full" onClick={onClose}>

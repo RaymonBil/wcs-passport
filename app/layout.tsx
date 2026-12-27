@@ -49,6 +49,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es" className={grotesk.variable} suppressHydrationWarning>
       <head>
+        {/* Los primeros correos enlazaban al formulario. Conserva el fragmento privado sin enviarlo al servidor. */}
+        <script dangerouslySetInnerHTML={{ __html: `if (/\\/unete\\/?$/.test(location.pathname) && location.hash.startsWith('#acceso=')) location.replace(location.pathname.replace(/unete\\/?$/, 'acceso/') + location.hash);` }} />
         {/* Tema: claro por defecto; oscuro solo si la persona lo eligió (misma clave que el resto de apps WCSL) */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>

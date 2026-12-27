@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: `Cómo trata ${site.legal.entity} los datos de la newsletter de WCS Levante y del WCS Passport.`,
 };
 
-const UPDATED = "20 de diciembre de 2026";
+const UPDATED = "27 de diciembre de 2026";
 
 export default function PrivacyPage() {
   const { legal } = site;
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
         Para solicitar el Passport recogemos tu correo, idioma y código postal en España (del que deducimos provincia y comunidad) o tu país si vives fuera. Registramos el canal de llegada, la fecha de solicitud, la versión del formulario y la confirmación del enlace. Acumbamail puede registrar aperturas y clics.
       </p>
       <p className="mt-2">
-        Guardamos en este dispositivo la activación del Passport para que puedas volver sin contraseña. Tus favoritos, sellos, presupuestos y preferencias se guardan localmente.
+        Guardamos en este dispositivo la activación del Passport para que puedas volver sin contraseña. Una cookie técnica propia (wcs_passport_activated, hasta un año) indica que ya activaste la guía y facilita el acceso al instalarla. No contiene tu correo ni tu enlace personal. Tus favoritos, sellos, presupuestos y preferencias se guardan localmente.
       </p>
 
       <h2 className={h2}>Para qué los usamos</h2>

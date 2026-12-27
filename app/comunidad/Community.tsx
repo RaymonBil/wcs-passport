@@ -106,7 +106,7 @@ export function Community() {
             "Each listing includes sources and a review date. Check the festival website before booking."
           )}
         </p>
-        <p className="mt-1">{L("Mapas © colaboradores de OpenStreetMap.", "Maps © OpenStreetMap contributors.")}</p>
+        <p className="mt-1">{L("Cartografía de Natural Earth (dominio público).", "Map data from Natural Earth (public domain).")}</p>
       </footer>
     </div>
   );

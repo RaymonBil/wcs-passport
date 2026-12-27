@@ -222,7 +222,7 @@ export function Home() {
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta font-display text-sm font-black text-snow">WCS</span>
             <div className="flex-1">
               <p className="font-display text-lg font-bold">{L("Llévalo siempre contigo", "Take it everywhere")}</p>
-              <p className="text-sm text-slate-400">{L("Puedes consultar las fichas guardadas sin conexión. El mapa y los enlaces externos necesitan internet.", "Cached listings are available offline. The map and external links need internet.")}</p>
+              <p className="text-sm text-slate-400">{L("Puedes consultar las fichas guardadas sin conexión. Abre el mapa por primera vez con conexión. Los enlaces externos necesitan internet.", "Cached listings are available offline. Go online to load the map for the first time and to open external links.")}</p>
             </div>
             <Button onClick={install}>{L("Añadir a inicio", "Add to home screen")}</Button>
           </section>
