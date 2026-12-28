@@ -103,7 +103,7 @@ function InstallSheet({ open, onClose, isIOS }: { open: boolean; onClose: () => 
             </div>
             {isIOS ? (
               <ol className="space-y-4 text-sm text-slate-300">
-                <li>{L("1. Abre Passport en Safari. Si estás en WhatsApp o en el correo, copia el enlace personal del email y pégalo en Safari.", "1. Open Passport in Safari. From WhatsApp or an email app, copy the personal link in your email and paste it into Safari.")}</li>
+                <li>{L("1. Si estás en WhatsApp o en el correo, toca el icono de la brújula o elige «Abrir en Safari» en el menú.", "1. In WhatsApp or an email app, tap the compass icon or choose “Open in Safari” from the menu.")}</li>
                 <li className="flex items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10">
                     <Share className="h-5 w-5 text-neon-cyan" />

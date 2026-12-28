@@ -55,8 +55,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>
       <body className="overflow-x-hidden">
-        <PassportShell>{children}</PassportShell>
         <Hydrator />
+        <PassportShell>{children}</PassportShell>
         <ServiceWorkerRegister />
       </body>
     </html>

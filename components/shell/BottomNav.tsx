@@ -22,7 +22,7 @@ export function BottomNav() {
   const current = trim(pathname);
   const active = (href: string) => {
     const h = trim(href);
-    if (h === "/") return current === "/";
+    if (h === "/") return current === "/" || current === "/acceso";
     return current.startsWith(h) || (h === "/explorar" && current.startsWith("/festival"));
   };
 

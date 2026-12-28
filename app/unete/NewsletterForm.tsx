@@ -65,7 +65,8 @@ export function NewsletterForm() {
   if (state === "sent") return <div role="status" className="space-y-4">
     <MailCheck size={36} className="text-cyan-300"/>
     <h2 className="text-2xl font-bold">{L("Mira tu correo","Check your inbox")}</h2>
-    <p>{L("Abre el enlace de WCS Levante en este dispositivo para confirmar y entrar. Dura 48 horas. Si tarda, revisa Promociones y spam.","Open the WCS Levante link on this device to confirm and enter. It lasts 48 hours. Check Promotions and spam if needed.")}</p>
+    <p>{L("Toca el botón del correo de WCS Levante para confirmar la newsletter y abrir el Passport. Tienes 48 horas para confirmar. Si tarda, revisa Promociones y spam.","Tap the button in your WCS Levante email to confirm the newsletter and open Passport. You have 48 hours to confirm. Check Promotions and spam if needed.")}</p>
+    <a className={action} href={withBase("/acceso/")}>{L("Abrir mi Passport", "Open my Passport")} <ArrowRight size={18}/></a>
     <button className="underline" onClick={()=>setState("form")}>{L("Corregir el correo o volver a solicitarlo","Correct my email or request another link")}</button>
   </div>;
   return <form onSubmit={submit} className="space-y-4 text-sm">

@@ -23,6 +23,7 @@ export interface BudgetExtra {
 }
 
 interface PassportState {
+  /** Confirmación de newsletter recordada en este navegador. La guía es de acceso directo. */
   activated: boolean;
   activate: () => void;
   lang: Lang;

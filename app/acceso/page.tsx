@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Home } from "../Home";
 import { Access } from "./Access";
 
 export const metadata: Metadata = {
@@ -8,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function AccessPage() {
-  return <Access />;
+  return <><Access /><Home /></>;
 }

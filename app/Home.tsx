@@ -24,6 +24,7 @@ export function Home() {
   const today = useToday();
   const router = useRouter();
   const [q, setQ] = useState("");
+  const confirmedHere = usePassport(s => s.activated);
   const favorites = usePassport((s) => s.favorites);
   const { canInstall, install } = useInstall();
 
@@ -65,7 +66,7 @@ export function Home() {
 
         <div className="mx-auto max-w-4xl text-center">
           <motion.h1
-            initial={{ opacity: 0, y: 24 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className="font-display text-[2.4rem] font-black uppercase leading-[0.95] tracking-tight sm:text-6xl md:text-7xl"
@@ -216,6 +217,12 @@ export function Home() {
           ))}
         </section>
 
+
+        {!confirmedHere && (
+          <a className="block text-center text-sm font-bold text-neon-cyan underline" href={withBase("/unete/?origen=directo#suscribete")}>
+            {L("Recibir cada mes consejos de baile y novedades de festivales", "Get monthly dance tips and festival news")}
+          </a>
+        )}
 
         {canInstall && (
           <section className="glass flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
