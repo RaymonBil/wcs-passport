@@ -2,8 +2,9 @@
 
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Download, PlusSquare, Share, X } from "lucide-react";
+import { AlignLeft, ChevronDown, Check, Download, PlusSquare, Share, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { withBase } from "@/lib/base-path";
 import publicSite from "@/data/public-site.json";
 import { useLang } from "@/lib/i18n";
 
@@ -121,32 +122,7 @@ function InstallSheet({ open, onClose, platform }: { open: boolean; onClose: () 
               </button>
             </div>
             {platform.startsWith("ios") ? (
-              <>
-                <ol className="space-y-4 text-sm text-slate-300">
-                  <li className="flex items-center gap-3">
-                    <Share className="h-6 w-6 shrink-0 text-neon-cyan" aria-hidden />
-                    <span>{platform === "ios-chrome"
-                      ? L("1. Toca Compartir en la barra de Chrome.", "1. Tap Share in the Chrome toolbar.")
-                      : platform === "ios-legacy"
-                      ? L("1. En esta versión de iOS, abre Passport en Safari y toca Compartir.", "1. On this iOS version, open Passport in Safari and tap Share.")
-                      : L("1. Toca Compartir en la barra del navegador. Es el cuadrado con la flecha hacia arriba.", "1. Tap Share in the browser toolbar. Look for the square with the upward arrow.")}</span>
-                  </li>
-                  <li className="flex items-center gap-3">
-                    <PlusSquare className="h-6 w-6 shrink-0 text-neon-magenta" aria-hidden />
-                    <span>{L("2. Baja por el menú y toca «Añadir a pantalla de inicio».", "2. Scroll down and tap “Add to Home Screen”.")}</span>
-                  </li>
-                  <li className="pl-9">{L("3. Si ves «Abrir como app web», déjalo activado. Pulsa «Añadir».", "3. If you see “Open as Web App”, keep it on. Tap “Add”.")}</li>
-                </ol>
-                <div className="mt-4 border-t pt-3 text-sm text-slate-300">
-                  <p>{L("¿No aparece la opción? Busca «Editar acciones» al final del menú.", "Option missing? Look for “Edit Actions” at the bottom of the menu.")}</p>
-                  {platform === "ios" && <>
-                    <p className="mt-2">{L("Si sigue sin aparecer y tienes Chrome, prueba allí.", "If it’s still missing and Chrome is installed, try it there.")}</p>
-                    <Button asChild className="mt-3 w-full">
-                      <a href={chromeURL}>{L("Abrir en Chrome", "Open in Chrome")}</a>
-                    </Button>
-                  </>}
-                </div>
-              </>
+              <IOSSteps platform={platform} />
             ) : (
               <p className="text-sm text-slate-300">
                 {platform === "android"
@@ -154,14 +130,53 @@ function InstallSheet({ open, onClose, platform }: { open: boolean; onClose: () 
                   : L("Abre el menú del navegador y elige «Instalar aplicación».", "Open the browser menu and choose “Install app”.")}
               </p>
             )}
-            <Button variant={platform === "ios" ? "ghost" : "default"} className="mt-3 w-full" onClick={onClose}>
-              {L("Entendido", "Got it")}
+            <Button className="mt-3 w-full" onClick={onClose}>
+              {platform.startsWith("ios") ? L("Volver a Passport", "Back to Passport") : L("Entendido", "Got it")}
             </Button>
           </motion.div>
         </motion.div>
       )}
     </AnimatePresence>
   );
+}
+
+function IOSSteps({ platform }: { platform: Platform }) {
+  const { L, lang } = useLang();
+  const chrome = platform === "ios-chrome";
+  const steps = [
+    ...(!chrome ? [{
+      Icon: AlignLeft,
+      text: L("En Safari, toca las tres líneas junto a la dirección. Si ves Compartir, empieza ahí.", "In Safari, tap the three lines beside the address. If you see Share, start there."),
+    }] : []),
+    { Icon: Share, text: chrome
+      ? L("Toca Compartir en la barra de Chrome.", "Tap Share in the Chrome toolbar.")
+      : L("Toca «Compartir».", "Tap “Share”.") },
+    { Icon: ChevronDown, text: L("Toca «Ver más» si aparece al final de la fila de acciones.", "Tap “More” if shown at the end of the actions row.") },
+    { Icon: PlusSquare, text: L("Desliza hacia arriba y toca «Añadir a pantalla de inicio».", "Swipe up and tap “Add to Home Screen”.") },
+    { Icon: Check, text: L("Activa «Abrir como app web» si aparece y toca «Añadir».", "Turn on “Open as Web App” if shown and tap “Add”.") },
+  ];
+  return <>
+    <ol className="space-y-3 text-sm text-slate-300">
+      {steps.map(({ Icon, text }, i) => <li key={i} className="flex items-start gap-3">
+        <Icon className="h-5 w-5 shrink-0 text-neon-cyan" aria-hidden />
+        <span><b>{i + 1}.</b> {text}</span>
+      </li>)}
+    </ol>
+    <div className="mt-4 border-t pt-3 text-sm text-slate-300">
+      {!chrome && lang === "es" && <a className="mb-2 inline-block py-1 font-bold text-neon-cyan underline"
+        href={withBase("/guia-iphone.png")} target="_blank" rel="noopener noreferrer">Ver guía visual de Safari</a>}
+      <details>
+        <summary className="cursor-pointer py-2 font-bold">{L("¿Falta «Añadir a pantalla de inicio»?", "Missing “Add to Home Screen”?")}</summary>
+        <p>{L("Al final de la lista, toca «Editar acciones» y añade esa opción.", "At the bottom of the list, tap “Edit Actions” to add the option.")}</p>
+        {platform === "ios" && <>
+          <p className="mt-2">{L("Si sigue sin aparecer y tienes Chrome, prueba allí.", "If it’s still missing and Chrome is installed, try it there.")}</p>
+          <Button asChild className="mt-3 w-full">
+            <a href={chromeURL}>{L("Abrir en Chrome", "Open in Chrome")}</a>
+          </Button>
+        </>}
+      </details>
+    </div>
+  </>;
 }
 
 export function InstallButton({ className }: { className?: string }) {
