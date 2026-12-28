@@ -1,68 +1,59 @@
-// Service worker: guarda todas las páginas de la guía para usarla sin conexión.
-// HTML: red primero y caché como respaldo. Recursos estáticos (_next, iconos, mapas): caché primero.
-const VERSION = "wcs-passport-v10";
+// npm run build inserta la misma versión que ve la interfaz y sus ficheros estáticos.
+const VERSION = "wcs-passport-v__RELEASE__";
+const ASSETS = [/*ASSETS*/];
 const BASE = new URL(self.registration.scope).pathname;
 
-self.addEventListener("install", (e) => {
-  e.waitUntil(
-    (async () => {
-      const cache = await caches.open(VERSION);
-      try {
-        const routes = await (await fetch(`${BASE}precache.json`, { cache: "no-store" })).json();
-        const urls = [...routes.map((r) => `${BASE}${r}`), `${BASE}icon.svg`, `${BASE}manifest.webmanifest`, `${BASE}calendario.ics`];
-        // Una página que falle no debe impedir la instalación del resto.
-        await Promise.all(urls.map((u) => cache.add(u).catch(() => {})));
-      } catch {}
-      await self.skipWaiting();
-    })()
-  );
+self.addEventListener("install", (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(VERSION);
+    const routes = await (await fetch(BASE + "precache.json", { cache: "no-store" })).json();
+    // Una actualización incompleta no debe sustituir la copia que aún funciona.
+    const save = path => cache.add(new Request(BASE + path, { cache: "reload" }));
+    const essentials = ["", "acceso/", "agenda/", "explorar/", "pasaporte/", "guia/", ...ASSETS];
+    for (let i = 0; i < essentials.length; i += 8) {
+      await Promise.all(essentials.slice(i, i + 8).map(save));
+    }
+    const extras = [...routes.filter(path => !essentials.includes(path)), "icon.svg", "manifest.webmanifest", "calendario.ics"];
+    for (let i = 0; i < extras.length; i += 8) {
+      await Promise.allSettled(extras.slice(i, i + 8).map(save));
+    }
+    await self.skipWaiting();
+  })());
 });
 
-self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    (async () => {
-      const keys = await caches.keys();
-      await Promise.all(keys.filter((k) => k.startsWith("wcs-passport-v") && k !== VERSION).map((k) => caches.delete(k)));
-      await self.clients.claim();
-    })()
-  );
+self.addEventListener("activate", (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(k => k.startsWith("wcs-passport-v") && k !== VERSION).map(k => caches.delete(k)));
+    await self.clients.claim();
+  })());
 });
 
-const isStatic = (url) =>
-  url.pathname.includes("/_next/static/") || /\.(svg|png|jpg|webp|woff2?|css|js)$/.test(url.pathname);
-
-self.addEventListener("fetch", (e) => {
-  const { request } = e;
+self.addEventListener("fetch", (event) => {
+  const { request } = event;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
-  const sameOrigin = url.origin === self.location.origin;
-  if (!sameOrigin || !url.pathname.startsWith(BASE)) return;
-  if (isStatic(url)) {
-    e.respondWith(
-      caches.match(request).then(
-        (hit) =>
-          hit ||
-          fetch(request).then((res) => {
-            if (res.ok) {
-              const copy = res.clone();
-              caches.open(VERSION).then((c) => c.put(request, copy));
-            }
-            return res;
-          })
-      )
-    );
-    return;
-  }
+  if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
+  // Sin red no conocemos la última versión: nunca responder con la copia local.
+  if (url.pathname === BASE + "version.json") return;
 
-  e.respondWith(
-    fetch(request)
-      .then((res) => {
-        if (res.ok && !url.search) {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put(request, copy));
-        }
-        return res;
-      })
-      .catch(async () => (await caches.match(request, { ignoreSearch: request.mode === "navigate" })) || (request.mode === "navigate" && await caches.match(BASE)) || Response.error())
-  );
+  event.respondWith((async () => {
+    const cache = await caches.open(VERSION);
+    if (url.pathname.includes("/_next/static/")) {
+      const hit = await cache.match(request);
+      if (hit) return hit;
+    }
+    const page = request.mode === "navigate";
+    try {
+      const res = page ? await fetch(request, { cache: "no-store" }) : await fetch(request);
+      if (res.ok && (!url.search || page)) {
+        const key = page ? url.origin + url.pathname : request;
+        await cache.put(key, res.clone()).catch(() => {});
+      }
+      return res;
+    } catch {
+      return (await cache.match(request, { ignoreSearch: page })) ||
+        (page && await cache.match(BASE)) || Response.error();
+    }
+  })());
 });

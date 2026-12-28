@@ -26,6 +26,8 @@ interface PassportState {
   /** Confirmación de newsletter recordada en este navegador. La guía es de acceso directo. */
   activated: boolean;
   activate: () => void;
+  installNotice: "show" | "installed" | "dismissed";
+  setInstallNotice: (value: PassportState["installNotice"]) => void;
   lang: Lang;
   origin: OriginId;
   view: ViewMode;
@@ -73,6 +75,8 @@ export const usePassport = create<PassportState>()(
   persist(
     (set) => ({
       activated: false,
+      installNotice: "show",
+      setInstallNotice: (installNotice) => set({ installNotice }),
       activate: () => set({ activated: true }),
       lang: "es",
       origin: "madrid",
@@ -113,8 +117,9 @@ export const usePassport = create<PassportState>()(
       storage: createJSONStorage(() => safeStorage),
       // Se rehidrata tras el montaje (ver <Hydrator />) para no romper el HTML estático.
       skipHydration: true,
-      partialize: ({ activated, lang, origin, view, favorites, attended, checklist, budgets, calendar }) => ({
+      partialize: ({ activated, installNotice, lang, origin, view, favorites, attended, checklist, budgets, calendar }) => ({
         activated,
+        installNotice,
         lang,
         origin,
         view,

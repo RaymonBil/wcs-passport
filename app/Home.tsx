@@ -8,6 +8,7 @@ import { ArrowRight, BookOpen, ChevronDown, CalendarDays, Compass, Globe2, Heart
 import { FestivalCard } from "@/components/festival/FestivalCard";
 import { Countdown } from "@/components/festival/Countdown";
 import { Poster } from "@/components/festival/bits";
+import { UpdateCheck, useUpdates } from "@/components/shell/Updates";
 import { useInstall } from "@/components/shell/InstallPrompt";
 import { Manifesto } from "@/components/Manifesto";
 import { NewsletterCta } from "@/components/NewsletterCta";
@@ -26,6 +27,7 @@ export function Home() {
   const [q, setQ] = useState("");
   const confirmedHere = usePassport(s => s.activated);
   const favorites = usePassport((s) => s.favorites);
+  const { available } = useUpdates();
   const { canInstall, install } = useInstall();
 
   const next = upcoming(today);
@@ -224,7 +226,7 @@ export function Home() {
           </a>
         )}
 
-        {canInstall && (
+        {canInstall && !available && (
           <section className="glass flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-neon-cyan to-neon-magenta font-display text-sm font-black text-snow">WCS</span>
             <div className="flex-1">
@@ -234,6 +236,8 @@ export function Home() {
             <Button onClick={install}>{L("Añadir a inicio", "Add to home screen")}</Button>
           </section>
         )}
+
+        <UpdateCheck />
 
         <footer className="border-t border-white/10 pb-6 pt-6 text-center text-xs text-slate-500">
           <p className="font-display text-sm font-black uppercase tracking-widest text-slate-300">

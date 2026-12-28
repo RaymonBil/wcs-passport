@@ -108,6 +108,9 @@ for (const f of festivals) {
 }
 writeFileSync(join(publicDir, "calendario.ics"), calendar("WCS Passport 2027 · Festivales de West Coast Swing", festivals));
 
+// Un solo identificador para el cliente, la comprobación en red y la caché offline.
+writeFileSync(join(publicDir, "version.json"), JSON.stringify({ version: new Date().toISOString() }));
+
 const routes = ["", "agenda/", "explorar/", "pasaporte/", "guia/", "comunidad/", "unete/", "acceso/", "privacidad/", ...festivals.map((f) => `festival/${f.slug}/`)];
 writeFileSync(join(publicDir, "precache.json"), JSON.stringify(routes));
 

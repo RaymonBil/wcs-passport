@@ -6,6 +6,7 @@ import { AlignLeft, ChevronDown, Check, Download, PlusSquare, Share, X } from "l
 import { Button } from "@/components/ui/button";
 import { withBase } from "@/lib/base-path";
 import publicSite from "@/data/public-site.json";
+import { usePassport } from "@/lib/store";
 import { useLang } from "@/lib/i18n";
 
 interface BeforeInstallPromptEvent extends Event {
@@ -43,30 +44,44 @@ export function InstallProvider({ children }: { children: React.ReactNode }) {
   const [platform, setPlatform] = useState<Platform>("other");
   const isIOS = platform.startsWith("ios");
   const [standalone, setStandalone] = useState(true);
+  const notice = usePassport(s => s.installNotice);
+  const setNotice = usePassport(s => s.setInstallNotice);
   const [sheet, setSheet] = useState(false);
 
   useEffect(() => {
     setPlatform(detectPlatform());
-    setStandalone(
-      window.matchMedia("(display-mode: standalone)").matches ||
-        (navigator as Navigator & { standalone?: boolean }).standalone === true
-    );
-    const onPrompt = (e: Event) => {
-      e.preventDefault();
-      setDeferred(e as BeforeInstallPromptEvent);
-    };
+    const display = window.matchMedia("(display-mode: standalone), (display-mode: minimal-ui), (display-mode: window-controls-overlay)");
+    const inApp = () => display.matches ||
+      (navigator as Navigator & { standalone?: boolean }).standalone === true;
     const onInstalled = () => {
       setDeferred(null);
       setSheet(false);
-      setStandalone(true);
+      if (usePassport.getState().installNotice === "show") setNotice("installed");
     };
+    const syncMode = () => {
+      const installed = inApp();
+      setStandalone(installed);
+      if (installed) onInstalled();
+    };
+    const onPrompt = (e: Event) => {
+      e.preventDefault();
+      if (inApp() || usePassport.getState().installNotice === "dismissed") return;
+      // Chrome puede volver a ofrecer la instalación tras desinstalar la app.
+      if (usePassport.getState().installNotice === "installed") setNotice("show");
+      setDeferred(e as BeforeInstallPromptEvent);
+    };
+    syncMode();
+    display.addEventListener?.("change", syncMode);
+    window.addEventListener("pageshow", syncMode);
     window.addEventListener("beforeinstallprompt", onPrompt);
     window.addEventListener("appinstalled", onInstalled);
     return () => {
+      display.removeEventListener?.("change", syncMode);
+      window.removeEventListener("pageshow", syncMode);
       window.removeEventListener("beforeinstallprompt", onPrompt);
       window.removeEventListener("appinstalled", onInstalled);
     };
-  }, []);
+  }, [setNotice]);
 
   const install = useCallback(() => {
     if (deferred) {
@@ -81,12 +96,12 @@ export function InstallProvider({ children }: { children: React.ReactNode }) {
     }
   }, [deferred]);
 
-  const canInstall = !standalone && (!!deferred || isIOS || platform === "android");
+  const canInstall = notice === "show" && !standalone && (!!deferred || isIOS || platform === "android");
 
   return (
     <Ctx.Provider value={{ canInstall, isIOS, install }}>
       {children}
-      <InstallSheet open={sheet} onClose={() => setSheet(false)} platform={platform} />
+      <InstallSheet open={canInstall && sheet} onClose={() => setSheet(false)} platform={platform} />
     </Ctx.Provider>
   );
 }
@@ -133,6 +148,13 @@ function InstallSheet({ open, onClose, platform }: { open: boolean; onClose: () 
             <Button className="mt-3 w-full" onClick={onClose}>
               {platform.startsWith("ios") ? L("Volver a Passport", "Back to Passport") : L("Entendido", "Got it")}
             </Button>
+            <button type="button" className="mt-1 min-h-11 w-full text-sm text-slate-400 underline"
+              onClick={() => {
+                onClose();
+                usePassport.getState().setInstallNotice("dismissed");
+              }}>
+              {L("Ya lo tengo en inicio · Ocultar aviso", "Already on my home screen · Hide this reminder")}
+            </button>
           </motion.div>
         </motion.div>
       )}

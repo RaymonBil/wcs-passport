@@ -4,11 +4,13 @@ import Link from "next/link";
 import { Stamp, Users } from "lucide-react";
 import { useLang } from "@/lib/i18n";
 import { usePassport } from "@/lib/store";
+import { useUpdates } from "./Updates";
 import { InstallButton } from "./InstallPrompt";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function TopBar() {
   const { lang, L } = useLang();
+  const { available, apply, status } = useUpdates();
   const setLang = usePassport((s) => s.setLang);
 
   return (
@@ -22,7 +24,11 @@ export function TopBar() {
             Passport <span className="text-neon-gradient">2027</span>
           </span>
         </Link>
-        <InstallButton className="h-8 px-2 min-[365px]:px-3" />
+        {available
+          ? <button type="button" className="h-8 rounded-full bg-primary px-3 text-xs font-bold text-primary-foreground" onClick={apply} disabled={status === "checking" || status === "updating"}>
+              {status === "updating" ? L("Actualizando…", "Updating…") : L("Actualizar", "Update")}
+            </button>
+          : <InstallButton className="h-8 px-2 min-[365px]:px-3" />}
         <Link
           href="/comunidad/"
           className="flex h-8 w-8 items-center justify-center rounded-full text-slate-300 hover:bg-white/10 hover:text-white"
@@ -39,6 +45,9 @@ export function TopBar() {
           {lang === "es" ? "EN" : "ES"}
         </button>
       </div>
+      {available && status === "failed" && <p role="alert" className="px-3 pb-2 text-center text-sm">
+        {L("Revisa la conexión y vuelve a pulsar Actualizar.", "Check your connection and tap Update again.")}
+      </p>}
     </header>
   );
 }

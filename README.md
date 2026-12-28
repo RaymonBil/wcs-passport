@@ -77,3 +77,12 @@ El funcionamiento y el criterio de revisión están en [marketing](marketing/emb
 
 - `node herramientas/vigilar-festivales.mjs data --plan` muestra la selección mensual. Sin `--plan` lee las webs públicas. En entornos con proxy usa Node 24 con `--use-env-proxy`. Conserva la carpeta local salida para comparar ejecuciones.
 - `node herramientas/segmento-passport.mjs make.json --lista estados.json` cruza dos listas JSON en local. La primera contiene registros de Make (datos directos o bajo data). La segunda requiere email y estado actual activo/active, con baja y rebote booleanos opcionales. Cualquier estado contradictorio excluye al contacto. Incluye las bajas manuales por correo antes de cruzar. Guarda entradas y resultados solo en una ubicación privada, jamás en Git. No reimportes contactos dados de baja. Confirma la supresión también en Acumbamail justo antes de cada envío.
+
+
+## Cómo se actualiza una instalación
+
+Publica los cambios en `main` y mantén `npm run build` como comando de despliegue. El prebuild genera `version.json` y el postbuild prepara `out/sw.js` con el mismo identificador y los recursos de la nueva versión. No hay que editar la versión a mano.
+
+Passport comprueba la versión al abrirse, al volver a primer plano, al recuperar la conexión y cada 30 minutos mientras está visible. «Buscar actualizaciones» está al final de Inicio. Si se detecta una versión diferente, «Actualizar» recarga la página a petición de la persona. Las preferencias, favoritos y presupuestos se conservan en el almacenamiento local de esa instalación. Con la app cerrada no hay comprobaciones programadas.
+
+Tras publicar, comprueba que la versión de `/version.json` coincide con la de `/sw.js` y que al recargar la app se muestra «Ya tienes la última versión» en la comprobación manual.

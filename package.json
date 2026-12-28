@@ -7,6 +7,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/generate-static.mjs",
     "build": "next build",
+    "postbuild": "node scripts/version-worker.mjs",
     "start": "npx serve out",
     "lint": "next lint"
   },
