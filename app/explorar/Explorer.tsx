@@ -114,9 +114,9 @@ export function Explorer() {
   const cancellations = results.filter(f => f.cancelled).length;
   const quicks: { id: Quick; label: string }[] = [
     { id: "all", label: L("Todos", "All") },
-    { id: "espana", label: L("🇪🇸 España", "🇪🇸 Spain") },
-    { id: "europa", label: L("🌍 Europa", "🌍 Europe") },
-    { id: "favorites", label: L("❤️ Favoritos", "❤️ Favourites") },
+    { id: "espana", label: L("España", "Spain") },
+    { id: "europa", label: L("Europa", "Europe") },
+    { id: "favorites", label: L("Favoritos", "Favourites") },
   ];
 
   const activeFilters = [country, month, wsdc, onlyConfirmed ? "1" : "", showPast ? "1" : ""].filter(Boolean).length;
@@ -150,16 +150,16 @@ export function Explorer() {
       </p>
 
       {/* Buscador */}
-      <div className="sticky top-14 z-30 -mx-4 mt-5 border-b border-white/5 bg-slate-950/85 px-4 pb-3 pt-3 backdrop-blur-xl">
+      <div className="sticky top-[calc(3.5rem+env(safe-area-inset-top))] z-30 -mx-4 mt-5 border-b border-white/5 bg-slate-950/85 px-4 pb-3 pt-3 backdrop-blur-xl">
         <div className="flex gap-2">
-          <label className="relative flex-1">
-            <span className="sr-only">{L("Buscar festivales", "Search festivals")}</span>
+          <label className="relative min-w-0 flex-1">
+            <span className="sr-only">{L("Buscar por festival, ciudad, país o profesor", "Search by festival, city, country or teacher")}</span>
             <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder={L("Festival, ciudad, país, profesor…", "Festival, city, country, teacher…")}
+              placeholder={L("Festival o ciudad…", "Festival or city…")}
               className="h-11 w-full rounded-full border border-white/15 bg-white/5 pl-10 pr-10 text-base text-white placeholder:text-slate-500 focus:border-neon-cyan focus:outline-none"
             />
             {q && (
@@ -170,7 +170,7 @@ export function Explorer() {
           </label>
           <Button variant="outline" onClick={() => setPanel((p) => !p)} aria-expanded={panel} className="relative h-11 px-4">
             <SlidersHorizontal />
-            <span className="hidden sm:inline">{L("Filtros", "Filters")}</span>
+            <span className="sr-only sm:not-sr-only">{L("Filtros", "Filters")}</span>
             {activeFilters > 0 && (
               <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-neon-magenta text-[10px] font-bold text-snow">
                 {activeFilters}
@@ -178,14 +178,14 @@ export function Explorer() {
             )}
           </Button>
         </div>
-        <div className="mt-3 flex gap-2 overflow-x-auto pb-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="group" aria-label={L("Filtros rápidos", "Quick filters")}>
+        <div className="mt-2 flex flex-wrap gap-1 sm:gap-2" role="group" aria-label={L("Filtros rápidos", "Quick filters")}>
           {quicks.map((x) => (
             <button
               key={x.id}
               onClick={() => setQuick(x.id)}
               aria-pressed={quick === x.id}
               className={cn(
-                "shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors",
+                "min-h-11 flex-auto rounded-full border px-1 text-[13px] font-semibold transition-colors sm:flex-none sm:px-3.5 sm:text-sm",
                 quick === x.id ? "border-transparent bg-gradient-to-r from-neon-cyan to-neon-magenta text-snow" : "border-white/15 text-slate-300 hover:text-white"
               )}
             >

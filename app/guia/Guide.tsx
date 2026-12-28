@@ -1,5 +1,6 @@
 "use client";
 
+import { InstallGuide } from "@/components/shell/InstallPrompt";
 import Link from "next/link";
 import { BookOpen, ChevronDown, Clock, Gavel, Hash, HeartHandshake, Medal, PiggyBank, Shirt, Users } from "lucide-react";
 import { useLang } from "@/lib/i18n";
@@ -58,6 +59,7 @@ export function Guide() {
       </p>
 
       <div className="mt-6 space-y-3">
+        <div className="rounded-2xl border bg-card"><InstallGuide reference /></div>
         <Block icon={BookOpen} title={L("¿Qué es el WSDC?", "What is the WSDC?")} open>
           <p>{L(
             "El World Swing Dance Council (WSDC) mantiene un registro de puntos de West Coast Swing. Si quieres sumar puntos, comprueba el evento, la división y el rol en el que vas a competir.",

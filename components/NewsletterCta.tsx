@@ -10,9 +10,9 @@ export function NewsletterCta() {
   const { L } = useLang();
   const url = new URL("/unete/?origen=amigos", publicSite.origin).href;
   return (
-    <a className="glass flex items-center justify-center gap-3 rounded-2xl p-4 font-bold" target="_blank" rel="noopener noreferrer"
+    <a className="flex min-h-12 items-center justify-center gap-2 rounded-2xl px-2 py-2 text-center text-sm font-bold text-cyan-300 hover:bg-neon-cyan/5" title="WhatsApp" target="_blank" rel="noopener noreferrer"
       href={"https://wa.me/?text="+encodeURIComponent(L("¿Qué festival hacemos juntos? Este es el Passport 2027 de WCS Levante. ", "Which festival should we go to together? Here's WCS Levante’s Passport 2027. ")+url)}>
-      <Share2 size={18}/>{L("Invita a otro westie por WhatsApp","Invite a westie on WhatsApp")}
+      <Share2 size={17} className="shrink-0" aria-hidden />{L("Enviar Passport a otro westie","Send Passport to a fellow westie")}
     </a>
   );
 }

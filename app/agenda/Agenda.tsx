@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { CalendarCheck2, Check, Copy, Download, Heart } from "lucide-react";
+import { CalendarCheck2, ChevronDown, Check, Copy, Download, Heart } from "lucide-react";
 import { StatusBadges, WsdcBadge } from "@/components/festival/bits";
 import { Button } from "@/components/ui/button";
 import { seasonFeedUrls, seasonIcsPath } from "@/lib/calendar";
@@ -13,50 +13,63 @@ import { usePassport } from "@/lib/store";
 import { useToday } from "@/lib/use-today";
 import { cn } from "@/lib/utils";
 
-function SubscribeCard() {
+function CalendarOptions() {
   const { L } = useLang();
   const [urls, setUrls] = useState<ReturnType<typeof seasonFeedUrls> | null>(null);
   const [copied, setCopied] = useState(false);
+  const [manual, setManual] = useState(false);
   useEffect(() => setUrls(seasonFeedUrls()), []);
 
   return (
-    <section className="rounded-3xl border border-neon-cyan/30 bg-gradient-to-br from-neon-cyan/15 to-neon-magenta/10 p-5 sm:p-6">
-      <h2 className="flex items-center gap-2 font-display text-xl font-bold">
-        <CalendarCheck2 className="h-5 w-5 text-neon-cyan" /> {L("Toda la temporada en tu calendario", "The whole season in your calendar")}
-      </h2>
-      <p className="mt-2 text-sm text-slate-300">
-        {L(
-          "Suscríbete al calendario del Passport. Los cambios aparecerán cuando tu aplicación lo sincronice. Las fechas provisionales pueden cambiar.",
-          "Subscribe to the Passport calendar. Changes appear when your app syncs. Tentative dates may change."
+    <details className="group rounded-2xl border bg-card">
+      <summary className="flex min-h-12 cursor-pointer list-none items-center gap-2 px-4 text-sm font-bold text-cyan-300 [&::-webkit-details-marker]:hidden">
+        <CalendarCheck2 size={18} aria-hidden />
+        {L("Añadir a mi calendario", "Add to my calendar")}
+        <ChevronDown size={18} className="ml-auto group-open:rotate-180" aria-hidden />
+      </summary>
+      <div className="border-t px-3 pb-2 pt-1 sm:px-4">
+        <p className="mt-2 text-sm text-slate-300">
+          {L(
+            "Añade la temporada completa. Las fechas se actualizan cuando tu calendario se sincroniza. Las provisionales pueden cambiar.",
+            "Subscribe to the Passport calendar. Changes appear when your app syncs. Tentative dates may change."
+          )}
+        </p>
+        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
+          <Button asChild disabled={!urls}>
+            <a href={urls?.webcal ?? "#"}>{L("iPhone / Mac / Outlook", "iPhone / Mac / Outlook")}</a>
+          </Button>
+          <Button asChild variant="outline" disabled={!urls}>
+            <a href={urls?.google ?? "#"} target="_blank" rel="noopener noreferrer">
+              Google Calendar
+            </a>
+          </Button>
+          <Button
+            variant="outline"
+            onClick={async () => {
+              if (!urls) return;
+              try {
+                await navigator.clipboard.writeText(urls.https);
+                setManual(false);
+                setCopied(true);
+                setTimeout(() => setCopied(false), 2000);
+              } catch { setManual(true); }
+            }}
+          >
+            {copied ? <Check /> : <Copy />} {copied ? L("Copiado", "Copied") : L("Copiar enlace", "Copy link")}
+          </Button>
+        </div>
+        {manual && urls && (
+          <label className="mt-3 block text-sm">
+            {L("Mantén pulsado el enlace para copiarlo.", "Press and hold the link to copy it.")}
+            <input readOnly className="mt-1 h-11 w-full rounded-lg border bg-card px-2 text-base"
+              value={urls.https} onFocus={event => event.currentTarget.select()} />
+          </label>
         )}
-      </p>
-      <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-3">
-        <Button asChild disabled={!urls}>
-          <a href={urls?.webcal ?? "#"}>{L("iPhone / Mac / Outlook", "iPhone / Mac / Outlook")}</a>
-        </Button>
-        <Button asChild variant="outline" disabled={!urls}>
-          <a href={urls?.google ?? "#"} target="_blank" rel="noopener noreferrer">
-            Google Calendar
-          </a>
-        </Button>
-        <Button
-          variant="outline"
-          onClick={async () => {
-            if (!urls) return;
-            try {
-              await navigator.clipboard.writeText(urls.https);
-              setCopied(true);
-              setTimeout(() => setCopied(false), 2000);
-            } catch {}
-          }}
-        >
-          {copied ? <Check /> : <Copy />} {copied ? L("Copiado", "Copied") : L("Copiar enlace", "Copy link")}
-        </Button>
+        <a href={seasonIcsPath()} download className="mt-1 inline-flex min-h-11 items-center gap-1.5 text-sm text-slate-400 underline hover:text-white">
+          <Download className="h-3.5 w-3.5" /> {L("O descarga el .ics (sin actualizaciones)", "Or download the .ics (no updates)")}
+        </a>
       </div>
-      <a href={seasonIcsPath()} download className="mt-3 inline-flex items-center gap-1.5 text-xs text-slate-400 underline hover:text-white">
-        <Download className="h-3.5 w-3.5" /> {L("O descarga el .ics (sin actualizaciones)", "Or download the .ics (no updates)")}
-      </a>
-    </section>
+    </details>
   );
 }
 
@@ -79,34 +92,33 @@ export function Agenda() {
   }, [today, onlyFav, showPast, favorites]);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pt-6">
+    <div className="mx-auto max-w-3xl px-4 pt-4">
       <h1 className="font-display text-3xl font-black sm:text-4xl">
         {L("Agenda ", "Calendar ")}
         <span className="text-neon-gradient">2027</span>
       </h1>
-      <p className="mt-1 text-slate-400">{L("Mes a mes, de enero a diciembre.", "Month by month, January to December.")}</p>
 
-      <div className="mt-6">
-        <SubscribeCard />
+      <div className="mt-3">
+        <CalendarOptions />
       </div>
 
-      <div className="mt-6 flex flex-wrap gap-2">
+      <div className="mt-3 flex flex-wrap gap-2">
         <button
           onClick={() => setOnlyFav((v) => !v)}
           aria-pressed={onlyFav}
           className={cn(
-            "flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-semibold",
+            "flex items-center gap-1.5 min-h-11 rounded-full border px-3 py-1.5 text-sm font-semibold",
             onlyFav ? "border-neon-magenta bg-neon-magenta/15 text-neon-magenta" : "border-white/15 text-slate-300"
           )}
         >
-          <Heart className={cn("h-4 w-4", onlyFav && "fill-current")} /> {L("Solo mis favoritos", "My favourites only")}
+          <Heart className={cn("h-4 w-4", onlyFav && "fill-current")} /> {L("Favoritos", "Favourites")}
         </button>
         <button
           onClick={() => setShowPast((v) => !v)}
           aria-pressed={showPast}
-          className={cn("rounded-full border px-3.5 py-1.5 text-sm font-semibold", showPast ? "border-neon-cyan bg-neon-cyan/15 text-neon-cyan" : "border-white/15 text-slate-300")}
+          className={cn("min-h-11 rounded-full border px-3 py-1.5 text-sm font-semibold", showPast ? "border-neon-cyan bg-neon-cyan/15 text-neon-cyan" : "border-white/15 text-slate-300")}
         >
-          {L("Incluir finalizados", "Include finished")}
+          {L("Ver finalizados", "Include finished")}
         </button>
       </div>
 
@@ -116,10 +128,10 @@ export function Agenda() {
         </p>
       )}
 
-      <div className="mt-6 space-y-8">
+      <div className="mt-2 space-y-6">
         {groups.map(([month, list]) => (
           <section key={month} aria-labelledby={`m-${month}`}>
-            <h2 id={`m-${month}`} className="sticky top-14 z-20 -mx-4 bg-slate-950/90 px-4 py-2 font-display text-lg font-extrabold text-neon-cyan backdrop-blur">
+            <h2 id={`m-${month}`} className="sticky top-[calc(3.5rem+env(safe-area-inset-top))] z-20 -mx-4 bg-slate-950/90 px-4 py-2 font-display text-lg font-extrabold text-neon-cyan backdrop-blur">
               {formatMonth(month, lang)} <span className="text-sm font-semibold text-slate-500">· {list.length}</span>
             </h2>
             <ol className="relative mt-2 space-y-2 border-l border-white/10 pl-5">
@@ -130,7 +142,7 @@ export function Agenda() {
                 return (
                   <li key={f.slug} className="relative">
                     <span className={cn("absolute -left-[1.6rem] top-5 h-2.5 w-2.5 rounded-full ring-4 ring-slate-950", fav ? "bg-neon-magenta" : "bg-neon-cyan")} />
-                    <Link href={`/festival/${f.slug}/`} className="glass flex items-center gap-4 rounded-2xl p-3 hover:border-neon-cyan/40">
+                    <Link href={`/festival/${f.slug}/`} className="glass flex items-center gap-2 rounded-2xl p-3 sm:gap-4 hover:border-neon-cyan/40">
                       <div className="w-16 shrink-0 text-center">
                         {f.dateStatus === "tentative" ? (
                           <span className="font-display text-lg font-black text-amber-300">≈</span>
@@ -147,10 +159,10 @@ export function Agenda() {
                         )}
                       </div>
                       <div className="min-w-0 flex-1">
-                        <h3 className="truncate font-display font-bold">
+                        <h3 className="break-words font-display font-bold leading-tight">
                           {flagEmoji(f.countryCode)} {f.name}
                         </h3>
-                        <p className="truncate text-sm text-slate-400">
+                        <p className="break-words text-sm text-slate-400">
                           {getCity(f).name}, {f.country}
                         </p>
                         <div className="mt-1.5 flex flex-wrap gap-1.5">

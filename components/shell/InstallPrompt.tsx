@@ -1,8 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { AlignLeft, ChevronDown, Check, Download, PlusSquare, Share, X } from "lucide-react";
+import { AlignLeft, ChevronDown, Check, Download, PlusSquare, Share } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { withBase } from "@/lib/base-path";
 import publicSite from "@/data/public-site.json";
@@ -14,39 +13,34 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
 }
 
-interface InstallCtx {
-  canInstall: boolean;
-  isIOS: boolean;
-  install: () => void;
-}
-
-const Ctx = createContext<InstallCtx>({ canInstall: false, isIOS: false, install: () => {} });
-export const useInstall = () => useContext(Ctx);
-
-// En iOS, el menú Compartir del navegador es el único que puede añadir la app.
-// Para pasar a Chrome se usa la URL pública. Nunca se reenvía el enlace personal.
-const chromeURL = "googlechromes://" + new URL(publicSite.origin).host + "/acceso/";
-
-type Platform = "ios" | "ios-chrome" | "ios-legacy" | "android" | "other";
+type Device = "iPhone" | "Android" | "Windows" | "Mac";
+const devices: Device[] = ["iPhone", "Android", "Windows", "Mac"];
+type Platform = { device: Device; chromeIOS?: boolean; legacyIOS?: boolean };
 
 function detectPlatform(): Platform {
   const ua = navigator.userAgent;
   if (/iPad|iPhone|iPod/.test(ua) || (ua.includes("Mac") && navigator.maxTouchPoints > 1)) {
     const version = ua.match(/OS (\d+)[_.](\d+)/);
-    if (version && (+version[1] < 16 || (+version[1] === 16 && +version[2] < 4))) return "ios-legacy";
-    return /CriOS\//.test(ua) ? "ios-chrome" : "ios";
+    const legacyIOS = !!version && (+version[1] < 16 || (+version[1] === 16 && +version[2] < 4));
+    return { device: "iPhone", chromeIOS: !legacyIOS && /CriOS\//.test(ua), legacyIOS };
   }
-  return /Android/.test(ua) ? "android" : "other";
+  return { device: /Android/.test(ua) ? "Android" : /Mac/.test(ua) ? "Mac" : "Windows" };
 }
+
+const Ctx = createContext<{
+  platform: Platform | null;
+  canInstall: boolean;
+  install: (() => void) | null;
+}>({ platform: null, canInstall: false, install: null });
+
+const chromeURL = "googlechromes://" + new URL(publicSite.origin).host + "/";
 
 export function InstallProvider({ children }: { children: React.ReactNode }) {
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
-  const [platform, setPlatform] = useState<Platform>("other");
-  const isIOS = platform.startsWith("ios");
+  const [platform, setPlatform] = useState<Platform | null>(null);
   const [standalone, setStandalone] = useState(true);
   const notice = usePassport(s => s.installNotice);
   const setNotice = usePassport(s => s.setInstallNotice);
-  const [sheet, setSheet] = useState(false);
 
   useEffect(() => {
     setPlatform(detectPlatform());
@@ -55,7 +49,6 @@ export function InstallProvider({ children }: { children: React.ReactNode }) {
       (navigator as Navigator & { standalone?: boolean }).standalone === true;
     const onInstalled = () => {
       setDeferred(null);
-      setSheet(false);
       if (usePassport.getState().installNotice === "show") setNotice("installed");
     };
     const syncMode = () => {
@@ -84,113 +77,116 @@ export function InstallProvider({ children }: { children: React.ReactNode }) {
   }, [setNotice]);
 
   const install = useCallback(() => {
-    if (deferred) {
-      setDeferred(null);
-      try {
-        void deferred.prompt().then(() => deferred.userChoice).catch(() => setSheet(true));
-      } catch {
-        setSheet(true);
-      }
-    } else {
-      setSheet(true);
-    }
+    if (!deferred) return;
+    setDeferred(null);
+    // Si el navegador no abre el diálogo, las instrucciones siguen visibles.
+    void deferred.prompt().catch(() => {});
   }, [deferred]);
 
-  const canInstall = notice === "show" && !standalone && (!!deferred || isIOS || platform === "android");
-
+  const canInstall = notice === "show" && !standalone && !!platform;
   return (
-    <Ctx.Provider value={{ canInstall, isIOS, install }}>
+    <Ctx.Provider value={{ canInstall, platform, install: deferred && canInstall ? install : null }}>
       {children}
-      <InstallSheet open={canInstall && sheet} onClose={() => setSheet(false)} platform={platform} />
     </Ctx.Provider>
   );
 }
 
-function InstallSheet({ open, onClose, platform }: { open: boolean; onClose: () => void; platform: Platform }) {
+export function InstallGuide({ reference = false }: { reference?: boolean }) {
   const { L } = useLang();
+  const { canInstall, platform, install } = useContext(Ctx);
+  const [selected, setSelected] = useState<Device | null>(null);
+  const device = selected ?? platform?.device ?? "iPhone";
+  if (!reference && !canInstall) return null;
   return (
-    <AnimatePresence>
-      {open && (
-        <motion.div
-          className="fixed inset-0 z-[60] flex items-end justify-center bg-black/60 backdrop-blur-sm sm:items-center"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          onClick={onClose}
-        >
-          <motion.div
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="install-title"
-            className="glass max-h-[90svh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-slate-950/95 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:rounded-3xl"
-            initial={{ y: 80 }}
-            animate={{ y: 0 }}
-            exit={{ y: 80 }}
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="mb-4 flex items-start justify-between gap-4">
-              <h2 id="install-title" className="font-display text-xl font-bold">
-                {L("Añade Passport al inicio", "Add the Passport to your home screen")}
-              </h2>
-              <button onClick={onClose} aria-label={L("Cerrar", "Close")} className="rounded-full p-1 text-slate-400 hover:text-white">
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-            {platform.startsWith("ios") ? (
-              <IOSSteps platform={platform} />
-            ) : (
-              <p className="text-sm text-slate-300">
-                {platform === "android"
-                  ? L("En Chrome, toca ⋮ y elige «Añadir a pantalla de inicio». Después pulsa «Instalar» y confirma.", "In Chrome, tap ⋮ and choose “Add to Home screen”. Then tap “Install” and confirm.")
-                  : L("Abre el menú del navegador y elige «Instalar aplicación».", "Open the browser menu and choose “Install app”.")}
-              </p>
-            )}
-            <Button className="mt-3 w-full" onClick={onClose}>
-              {platform.startsWith("ios") ? L("Volver a Passport", "Back to Passport") : L("Entendido", "Got it")}
-            </Button>
-            <button type="button" className="mt-1 min-h-11 w-full text-sm text-slate-400 underline"
-              onClick={() => {
-                onClose();
-                usePassport.getState().setInstallNotice("dismissed");
-              }}>
-              {L("Ya lo tengo en inicio · Ocultar aviso", "Already on my home screen · Hide this reminder")}
+    <details className="group/install text-sm">
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-center gap-2 px-2 font-semibold text-slate-300 [&::-webkit-details-marker]:hidden">
+        <Download size={17} aria-hidden />
+        {reference ? L("Guía de instalación", "Installation guide") : L("Cómo instalar Passport", "How to install Passport")}
+        <ChevronDown size={16} aria-hidden className="transition-transform group-open/install:rotate-180" />
+      </summary>
+      <div className="border-t px-3 py-3 sm:px-5">
+        <div role="group" aria-label={L("Dispositivo", "Device")} className="mb-4 grid grid-cols-4 gap-1 rounded-xl bg-muted p-1">
+          {devices.map(name => (
+            <button type="button" key={name} onClick={() => setSelected(name)} aria-pressed={name === device}
+              className="min-h-11 rounded-lg text-xs font-bold aria-pressed:bg-card aria-pressed:text-cyan-300 aria-pressed:shadow-sm sm:text-sm">
+              {name}
             </button>
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+          ))}
+        </div>
+        {install && device === platform?.device && (
+          <Button className="mb-4 w-full" onClick={install}><Download />{L("Instalar Passport", "Install Passport")}</Button>
+        )}
+        {device === "iPhone"
+          ? <IOSSteps chrome={!!platform?.chromeIOS} legacy={!!platform?.legacyIOS} here={platform?.device === "iPhone"} />
+          : <DeviceSteps device={device} />}
+        {!reference && (
+          <button type="button" className="mt-2 min-h-11 w-full text-sm text-slate-400 underline"
+            onClick={() => usePassport.getState().setInstallNotice("dismissed")}>
+            {L("Ya lo tengo en inicio · Ocultar aviso", "Already on my home screen · Hide this reminder")}
+          </button>
+        )}
+      </div>
+    </details>
   );
 }
 
-function IOSSteps({ platform }: { platform: Platform }) {
+function DeviceSteps({ device }: { device: Exclude<Device, "iPhone"> }) {
+  const { L } = useLang();
+  const steps = {
+    Android: [
+      L("Abre Passport en Chrome y toca los tres puntos ⋮.", "Open Passport in Chrome and tap the three dots ⋮."),
+      L("Elige «Añadir a pantalla de inicio» o «Instalar aplicación».", "Choose “Add to Home screen” or “Install app”."),
+      L("Pulsa «Instalar» y confirma. Si solo aparece «Crear acceso directo», puedes usarlo para guardar el enlace.", "Tap “Install” and confirm. If you only see “Create shortcut”, use it to save the link."),
+    ],
+    Windows: [
+      L("Abre Passport en Chrome o Microsoft Edge.", "Open Passport in Chrome or Microsoft Edge."),
+      L("Pulsa el icono de instalación a la derecha de la barra de direcciones y confirma con «Instalar».", "Click the install icon on the right of the address bar, then “Install”."),
+      L("Si falta el icono, en Chrome abre ⋮ → «Enviar, guardar y compartir» → «Instalar página como aplicación». En Edge busca «Aplicaciones» en el menú ⋯.", "If the icon is missing, in Chrome choose ⋮ → “Cast, save and share” → “Install page as app”. In Edge, look for “Apps” in the ⋯ menu."),
+    ],
+    Mac: [
+      L("En macOS Sonoma 14 o posterior, abre Passport en Safari.", "On macOS Sonoma 14 or later, open Passport in Safari."),
+      L("Elige «Archivo» → «Añadir al Dock» y pulsa «Añadir».", "Choose “File” → “Add to Dock”, then “Add”."),
+      L("También puedes usar Chrome. Pulsa el icono de instalación en la barra de direcciones y confirma con «Instalar».", "You can also use Chrome. Click the install icon in the address bar and confirm with “Install”."),
+    ],
+  };
+  return <ol className="ml-5 list-decimal space-y-3 leading-relaxed text-slate-300 marker:font-bold marker:text-cyan-300">
+    {steps[device].map(step => <li key={step} className="pl-1">{step}</li>)}
+  </ol>;
+}
+
+function IOSSteps({ chrome, legacy, here }: { chrome: boolean; legacy: boolean; here: boolean }) {
   const { L, lang } = useLang();
-  const chrome = platform === "ios-chrome";
   const steps = [
     ...(!chrome ? [{
       Icon: AlignLeft,
-      text: L("En Safari, toca las tres líneas junto a la dirección. Si ves Compartir, empieza ahí.", "In Safari, tap the three lines beside the address. If you see Share, start there."),
+      text: L("Toca las tres líneas junto a la dirección si «Compartir» está oculto.", "In Safari, tap the three lines beside the address. If you see Share, start there."),
     }] : []),
     { Icon: Share, text: chrome
       ? L("Toca Compartir en la barra de Chrome.", "Tap Share in the Chrome toolbar.")
       : L("Toca «Compartir».", "Tap “Share”.") },
-    { Icon: ChevronDown, text: L("Toca «Ver más» si aparece al final de la fila de acciones.", "Tap “More” if shown at the end of the actions row.") },
+    { Icon: ChevronDown, text: L("Toca «Ver más» si aparece.", "Tap “More” if shown at the end of the actions row.") },
     { Icon: PlusSquare, text: L("Desliza hacia arriba y toca «Añadir a pantalla de inicio».", "Swipe up and tap “Add to Home Screen”.") },
     { Icon: Check, text: L("Activa «Abrir como app web» si aparece y toca «Añadir».", "Turn on “Open as Web App” if shown and tap “Add”.") },
   ];
   return <>
+    <h3 className="mb-2 font-bold">{chrome ? "Chrome" : "Safari"}</h3>
     <ol className="space-y-3 text-sm text-slate-300">
       {steps.map(({ Icon, text }, i) => <li key={i} className="flex items-start gap-3">
         <Icon className="h-5 w-5 shrink-0 text-neon-cyan" aria-hidden />
         <span><b>{i + 1}.</b> {text}</span>
       </li>)}
     </ol>
-    <div className="mt-4 border-t pt-3 text-sm text-slate-300">
-      {!chrome && lang === "es" && <a className="mb-2 inline-block py-1 font-bold text-neon-cyan underline"
+    <div className="mt-3 border-t text-sm text-slate-300">
+      {!chrome && !legacy && <details>
+        <summary className="min-h-11 cursor-pointer py-3 font-bold">{L("Usar Chrome en iPhone", "Use Chrome on iPhone")}</summary>
+        <p>{L("En iOS 16.4 o posterior, toca el icono Compartir en la barra de Chrome. Continúa desde el paso 3.", "In iOS 16.4 or later, tap Share in the Chrome toolbar. Continue from step 3.")}</p>
+      </details>}
+      {lang === "es" && <a className="inline-flex min-h-11 items-center font-bold text-neon-cyan underline"
         href={withBase("/guia-iphone.png")} target="_blank" rel="noopener noreferrer">Ver guía visual de Safari</a>}
       <details>
-        <summary className="cursor-pointer py-2 font-bold">{L("¿Falta «Añadir a pantalla de inicio»?", "Missing “Add to Home Screen”?")}</summary>
+        <summary className="min-h-11 cursor-pointer py-3 font-bold">{L("¿Falta «Añadir a pantalla de inicio»?", "Missing “Add to Home Screen”?")}</summary>
         <p>{L("Al final de la lista, toca «Editar acciones» y añade esa opción.", "At the bottom of the list, tap “Edit Actions” to add the option.")}</p>
-        {platform === "ios" && <>
+        {!chrome && !legacy && here && <>
           <p className="mt-2">{L("Si sigue sin aparecer y tienes Chrome, prueba allí.", "If it’s still missing and Chrome is installed, try it there.")}</p>
           <Button asChild className="mt-3 w-full">
             <a href={chromeURL}>{L("Abrir en Chrome", "Open in Chrome")}</a>
@@ -199,15 +195,4 @@ function IOSSteps({ platform }: { platform: Platform }) {
       </details>
     </div>
   </>;
-}
-
-export function InstallButton({ className }: { className?: string }) {
-  const { canInstall, isIOS, install } = useInstall();
-  const { L } = useLang();
-  if (!canInstall) return null;
-  return (
-    <Button size="sm" variant="outline" onClick={install} className={className}>
-      {isIOS ? L("Cómo instalar", "How to install") : <><Download /> {L("Instalar", "Install")}</>}
-    </Button>
-  );
 }

@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { AttendedButton, FavoriteButton, Poster, StatusBadges, WsdcBadge } from "@/components/festival/bits";
 import { BudgetCalculator } from "@/components/festival/BudgetCalculator";
-import { CalendarMenu, FlightsButton, QrButton, ShareButton, WebButton } from "@/components/festival/Actions";
+import { CalendarMenu, FlightsButton, WebButton } from "@/components/festival/Actions";
 import { Countdown } from "@/components/festival/Countdown";
 import { OriginSelect } from "@/components/OriginSelect";
 import { festivals, getCity, getFestival } from "@/lib/festivals";
@@ -134,12 +134,10 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <FavoriteButton slug={f.slug} withLabel />
         {!f.cancelled && <AttendedButton slug={f.slug} />}
         {!f.cancelled && <CalendarMenu festival={f} />}
-        <ShareButton title={`${f.name} ${f.edition}`} text={pick(lang, f.summary)} />
-        {f.website && <div className="col-span-2">
+        {!f.cancelled && <FlightsButton festival={f} />}
+        {f.website && <div className={f.cancelled ? "col-span-1" : "col-span-2 sm:col-span-4"}>
           <WebButton festival={f} />
         </div>}
-        {!f.cancelled && <FlightsButton festival={f} />}
-        <QrButton name={f.name} />
       </div>
 
       {!f.cancelled && f.start > today && f.dateStatus === "confirmed" && (
@@ -325,7 +323,7 @@ export function FestivalDetail({ slug }: { slug: string }) {
         <BudgetCalculator festival={f} />
         </>}
 
-        <NewsletterCta />
+        <div className="rounded-2xl border"><NewsletterCta /></div>
 
         <footer className="space-y-3 rounded-3xl border border-white/10 p-5 text-xs text-slate-500">
           <OrganizerNote />

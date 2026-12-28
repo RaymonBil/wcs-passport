@@ -13,7 +13,7 @@ self.addEventListener("install", (event) => {
     for (let i = 0; i < essentials.length; i += 8) {
       await Promise.all(essentials.slice(i, i + 8).map(save));
     }
-    const extras = [...routes.filter(path => !essentials.includes(path)), "icon.svg", "manifest.webmanifest", "calendario.ics"];
+    const extras = [...routes.filter(path => !essentials.includes(path)), "guia-iphone.png", "icon.svg", "manifest.webmanifest", "calendario.ics"];
     for (let i = 0; i < extras.length; i += 8) {
       await Promise.allSettled(extras.slice(i, i + 8).map(save));
     }

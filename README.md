@@ -12,8 +12,8 @@ Edición Especial Levante West Coast Swing · Asociación Cultural LOBAILAO.
 - **Agenda** mes a mes y **calendario suscribible** (`calendario.ics`) que se actualiza cuando la aplicación lo sincroniza. Botón «Al calendario» en las ediciones no canceladas (Google Calendar o `.ics`).
 - **Mi Pasaporte:** favoritos, sellos de festivales asistidos (con estadísticas), checklist de maleta y presupuesto de temporada. Se guarda en el dispositivo.
 - **Guía** para principiantes: WSDC, divisiones y puntos, primer Jack & Jill, ahorro, glosario.
-- **Comunidad:** manifiesto y carta del editor, también disponibles en Inicio, y códigos QR de la comunidad.
-- Español / inglés, compartir, QR por festival, instalable en el móvil y **funciona sin conexión**.
+- **Enviar Passport a otro westie** abre WhatsApp con la página de registro pública `/unete/?origen=amigos`, tanto desde Inicio como desde una ficha.
+- Español e inglés. La ayuda de instalación para iPhone, Android, Windows y Mac está en Inicio y Guía. Tras instalar, queda disponible en Guía.
 - **Datos abiertos** para otras apps e IAs: [`festivals.json`](https://passport.wcslevante.es/festivals.json) y [`llms.txt`](https://passport.wcslevante.es/llms.txt). Instrucciones para asistentes de código en [`AGENTS.md`](AGENTS.md).
 
 ## Editar los datos (sin tocar el diseño)
@@ -58,7 +58,7 @@ app/
   festival/[slug]/           Ficha de cada festival (una página estática por festival)
   pasaporte/                 Favoritos, sellos, maleta, presupuesto
   guia/                      Guía para principiantes
-  comunidad/                 Manifiesto, redes, apoyo
+  comunidad/                 Compatibilidad con enlaces antiguos a Inicio
 components/
   shell/                     Barra superior, navegación inferior, instalación PWA
   festival/                  Tarjetas, portada, mapa, acciones, presupuesto
@@ -71,7 +71,7 @@ public/sw.js                 Service worker (modo offline)
 
 ## Captación y acceso
 
-`/unete/` recibe solicitudes y enlaces personales y `/privacidad/` es pública. Make valida el enlace durante 48 horas. La guía vuelve a abrirse en el navegador activado mediante el estado local de Zustand. El acceso es una medida de captación. El repositorio, el catálogo público y los archivos estáticos de Cloudflare Pages son abiertos. Para confidencialidad o revocación por usuario haría falta servir el contenido desde un origen autenticado.
+`/unete/` recibe solicitudes de la newsletter. El enlace personal de `/acceso/` procesa la confirmación en segundo plano. La guía y las fichas son de acceso público.
 
 El funcionamiento y el criterio de revisión están en [marketing](marketing/embudo-passport-navidad.md). El contenido de `marketing/historico` se conserva solo como referencia.
 
